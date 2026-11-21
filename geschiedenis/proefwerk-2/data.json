@@ -2113,6 +2113,452 @@
    "bronTitle": "Boek en PPT blz. 112-119"
   },
   {
+   "id": "begr",
+   "nav": "Begrippen",
+   "title": "Alle begrippen van hoofdstuk 2",
+   "pages": "blz. 124-125",
+   "n": 41,
+   "bron": [
+    124,
+    125
+   ],
+   "doelen": [
+    "Je kent alle begrippen van hoofdstuk 2 en kunt bij elke omschrijving het juiste begrip noemen."
+   ],
+   "kern": [
+    "**2.1:** **ambacht** – beroep waarbij iemand producten maakt · **bloeiend** – als het heel goed gaat met iets · **handel** – kopen en verkopen · **irrigatielandbouw** – landbouw waarbij met behulp van kanalen en dammen water naar akkers wordt geleid · **landbouwoverschot** – oogst die een boer zelf niet nodig heeft · **landbouwstedelijke samenleving** – samenleving met steden waarin de meeste mensen op het platteland leven van landbouw en een minderheid in de stad woont en leeft van ambachten en handel · **markt** – plaats waar mensen handelen · **welvaart** – wanneer mensen genoeg middelen hebben om in hun belangrijkste behoeften te voorzien",
+    "**2.2:** **ambtenaar** – iemand in dienst van een bestuur · **belasting** – wat mensen moeten betalen aan het bestuur · **koninkrijk** – een staat met een koning · **onderdaan** – persoon die moet gehoorzamen aan een regering · **oudheid** – (tijd van Grieken en Romeinen) 2e periode (3000 v.C. – 500 n.C.) · **rijk** – grondgebied van een staat · **staat** – gebied met een eigen regering · **volk** – grote groep mensen met een gezamenlijke taal en/of cultuur · **vorst** – heerser over een staat of gebied · **wet** – regel waaraan mensen zich moeten houden",
+    "**2.3:** **beschaving** – ontwikkelde cultuur · **offer** – iets wat iemand aan een god geeft · **priester/priesteres** – mannen en vrouwen met godsdienstige taken · **reliëf** – beeldhouwwerk op een vlakke ondergrond · **techniek** – kennis en vaardigheid om iets te maken en te laten werken · **tempel** – gebouw waarin een God wordt vereerd · **traditie** – oud gebruik · **zuil** – pilaar, paal van steen of hout",
+    "**2.4:** **adel (edelen)** – groep aanzienlijke personen met voorrechten in de samenleving · **krijgsgevangene** – iemand die in een oorlog gevangen is genomen · **migrant** – iemand die in een ander gebied of andere staat gaat wonen · **slaaf/slaafgemaakte** – persoon die het bezit is van iemand anders en niet over zijn eigen leven mag beslissen · **slavernij** – systeem waarin mensen niet vrij zijn omdat ze het bezit zijn van iemand anders",
+    "**2.5:** **christendom** – godsdienst van christenen · **feit** – iets dat werkelijk zo is, iets waarvoor bewijs bestaat · **islam** – godsdienst van moslims · **jodendom** – godsdienst van joden · **Koran** – heilig boek van moslims · **mening** – wat je ergens van vindt · **monotheïstisch** – geloof in één god · **overlevering** – doorverteld verhaal · **polytheïstisch** – geloof in meer goden · **Tenach** – heilig boek van joden"
+   ],
+   "let": [
+    "Lijken op elkaar: **staat** (gebied met een eigen regering) · **rijk** (grondgebied van een staat) · **koninkrijk** (staat met een koning) · **volk** (groep met gezamenlijke taal en/of cultuur).",
+    "**polytheïstisch** = geloof in meer goden · **monotheïstisch** = geloof in één god.",
+    "**feit** (bewijs) · **overlevering** (doorverteld verhaal) · **mening** (wat je ergens van vindt)."
+   ],
+   "beg": [],
+   "qs": [
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Beroep waarbij iemand producten maakt",
+     "a": [
+      "ambacht"
+     ],
+     "show": "ambacht",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Als het heel goed gaat met iets",
+     "a": [
+      "bloeiend"
+     ],
+     "show": "bloeiend",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Kopen en verkopen",
+     "a": [
+      "handel"
+     ],
+     "show": "handel",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Landbouw waarbij met behulp van kanalen en dammen water naar akkers wordt geleid",
+     "a": [
+      "irrigatielandbouw"
+     ],
+     "show": "irrigatielandbouw",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Oogst die een boer zelf niet nodig heeft",
+     "a": [
+      "landbouwoverschot"
+     ],
+     "show": "landbouwoverschot",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Samenleving met steden waarin de meeste mensen op het platteland leven van landbouw en een minderheid in de stad woont en leeft van ambachten en handel",
+     "a": [
+      "landbouwstedelijke samenleving"
+     ],
+     "show": "landbouwstedelijke samenleving",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Plaats waar mensen handelen",
+     "a": [
+      "markt"
+     ],
+     "show": "markt",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Wanneer mensen genoeg middelen hebben om in hun belangrijkste behoeften te voorzien",
+     "a": [
+      "welvaart"
+     ],
+     "show": "welvaart",
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Iemand in dienst van een bestuur",
+     "a": [
+      "ambtenaar"
+     ],
+     "show": "ambtenaar",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Wat mensen moeten betalen aan het bestuur",
+     "a": [
+      "belasting"
+     ],
+     "show": "belasting",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Een staat met een koning",
+     "a": [
+      "koninkrijk"
+     ],
+     "show": "koninkrijk",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Persoon die moet gehoorzamen aan een regering",
+     "a": [
+      "onderdaan"
+     ],
+     "show": "onderdaan",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "(tijd van Grieken en Romeinen) 2e periode (3000 v.C. – 500 n.C.)",
+     "a": [
+      "oudheid"
+     ],
+     "show": "oudheid",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Grondgebied van een staat",
+     "a": [
+      "rijk"
+     ],
+     "show": "rijk",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Gebied met een eigen regering",
+     "a": [
+      "staat"
+     ],
+     "show": "staat",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Grote groep mensen met een gezamenlijke taal en/of cultuur",
+     "a": [
+      "volk"
+     ],
+     "show": "volk",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Heerser over een staat of gebied",
+     "a": [
+      "vorst"
+     ],
+     "show": "vorst",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Regel waaraan mensen zich moeten houden",
+     "a": [
+      "wet"
+     ],
+     "show": "wet",
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Ontwikkelde cultuur",
+     "a": [
+      "beschaving"
+     ],
+     "show": "beschaving",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Iets wat iemand aan een god geeft",
+     "a": [
+      "offer"
+     ],
+     "show": "offer",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Mannen en vrouwen met godsdienstige taken",
+     "a": [
+      "priester",
+      "priester/priesteres",
+      "priesteres"
+     ],
+     "show": "priester/priesteres",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Beeldhouwwerk op een vlakke ondergrond",
+     "a": [
+      "reliëf"
+     ],
+     "show": "reliëf",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Kennis en vaardigheid om iets te maken en te laten werken",
+     "a": [
+      "techniek"
+     ],
+     "show": "techniek",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Gebouw waarin een God wordt vereerd",
+     "a": [
+      "tempel"
+     ],
+     "show": "tempel",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Oud gebruik",
+     "a": [
+      "traditie"
+     ],
+     "show": "traditie",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Pilaar, paal van steen of hout",
+     "a": [
+      "zuil"
+     ],
+     "show": "zuil",
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Groep aanzienlijke personen met voorrechten in de samenleving",
+     "a": [
+      "adel",
+      "adel (edelen)",
+      "edelen"
+     ],
+     "show": "adel (edelen)",
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Iemand die in een oorlog gevangen is genomen",
+     "a": [
+      "krijgsgevangene"
+     ],
+     "show": "krijgsgevangene",
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Iemand die in een ander gebied of andere staat gaat wonen",
+     "a": [
+      "migrant"
+     ],
+     "show": "migrant",
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Persoon die het bezit is van iemand anders en niet over zijn eigen leven mag beslissen",
+     "a": [
+      "slaaf",
+      "slaaf/slaafgemaakte",
+      "slaafgemaakte"
+     ],
+     "show": "slaaf/slaafgemaakte",
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Systeem waarin mensen niet vrij zijn omdat ze het bezit zijn van iemand anders",
+     "a": [
+      "slavernij"
+     ],
+     "show": "slavernij",
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Godsdienst van christenen",
+     "a": [
+      "christendom"
+     ],
+     "show": "christendom",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Iets dat werkelijk zo is, iets waarvoor bewijs bestaat",
+     "a": [
+      "feit"
+     ],
+     "show": "feit",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Godsdienst van moslims",
+     "a": [
+      "islam"
+     ],
+     "show": "islam",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Godsdienst van joden",
+     "a": [
+      "jodendom"
+     ],
+     "show": "jodendom",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Heilig boek van moslims",
+     "a": [
+      "Koran"
+     ],
+     "show": "Koran",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Wat je ergens van vindt",
+     "a": [
+      "mening"
+     ],
+     "show": "mening",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Geloof in één god",
+     "a": [
+      "monotheïstisch"
+     ],
+     "show": "monotheïstisch",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Doorverteld verhaal",
+     "a": [
+      "overlevering"
+     ],
+     "show": "overlevering",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Geloof in meer goden",
+     "a": [
+      "polytheïstisch"
+     ],
+     "show": "polytheïstisch",
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "type",
+     "q": "Welk begrip hoort bij deze omschrijving?",
+     "ctx": "Heilig boek van joden",
+     "a": [
+      "Tenach"
+     ],
+     "show": "Tenach",
+     "bk": "blz. 125, 2.5"
+    }
+   ],
+   "bronTitle": "Boek en PPT blz. 124-125"
+  },
+  {
    "id": "tv",
    "nav": "Tijdvakken",
    "title": "De tien tijdvakken",

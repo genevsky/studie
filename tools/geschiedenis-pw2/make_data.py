@@ -219,6 +219,24 @@ topics.append({"id": "p5", "nav": "2.5", "title": "Israëlieten in Egypte", "pag
             "**Achnaton** (alleen Aton) ≠ **Toetanchamon** (herstelde het geloof in veel goden)."],
     "beg": B5, "qs": q5})
 
+# ================= alle begrippen (blz. 124-125): elk begrip één keer per ronde, definitie → begrip
+def term_alts(t):
+    import re
+    out = {t}
+    if "/" in t: out |= set(x.strip() for x in t.split("/"))
+    m = re.match(r"^(.*) \((.*)\)$", t)
+    if m: out |= {m.group(1), m.group(2)}
+    return sorted(out)
+ALLB = [("2.1", B1), ("2.2", B2), ("2.3", B3), ("2.4", B4), ("2.5", B5)]
+qb = [{"k": "type", "q": "Welk begrip hoort bij deze omschrijving?", "ctx": d[0].upper() + d[1:], "a": term_alts(t), "show": t, "bk": f"blz. {124 if par in ('2.1', '2.2') else 125}, {par}"}
+      for par, L in ALLB for t, d in L]
+topics.append({"id": "begr", "nav": "Begrippen", "title": "Alle begrippen van hoofdstuk 2", "pages": "blz. 124-125", "n": len(qb), "bron": [124, 125],
+    "doelen": ["Je kent alle begrippen van hoofdstuk 2 en kunt bij elke omschrijving het juiste begrip noemen."],
+    "kern": [f"**{par}:** " + " · ".join(f"**{t}** – {d}" for t, d in L) for par, L in ALLB],
+    "let": ["Lijken op elkaar: **staat** (gebied met een eigen regering) · **rijk** (grondgebied van een staat) · **koninkrijk** (staat met een koning) · **volk** (groep met gezamenlijke taal en/of cultuur).",
+            "**polytheïstisch** = geloof in meer goden · **monotheïstisch** = geloof in één god.", "**feit** (bewijs) · **overlevering** (doorverteld verhaal) · **mening** (wat je ergens van vindt)."],
+    "beg": [], "qs": qb})
+
 # ================= tien tijdvakken: alleen jaartallen en namen
 TV = [("Tijd van jagers en boeren", "tot 3000 v.C.", "-3000"), ("Tijd van Grieken en Romeinen", "3000 v.C. – 500", "3000vc-500"),
       ("Tijd van monniken en ridders", "500 – 1000", "500-1000"), ("Tijd van steden en staten", "1000 – 1500", "1000-1500"),
