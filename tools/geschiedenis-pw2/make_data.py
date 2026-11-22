@@ -237,6 +237,18 @@ topics.append({"id": "begr", "nav": "Begrippen", "title": "Alle begrippen van ho
             "**polytheïstisch** = geloof in meer goden · **monotheïstisch** = geloof in één god.", "**feit** (bewijs) · **overlevering** (doorverteld verhaal) · **mening** (wat je ergens van vindt)."],
     "beg": [], "qs": qb})
 
+# ================= begrip → omschrijving: zelf de omschrijving schrijven en nakijken met het boek
+qo = [{"k": "open", "q": f"Wat betekent **{t}**? Schrijf de omschrijving op.", "need": 1, "pts": [f"{t}: {d}"], "bk": f"blz. {124 if par in ('2.1', '2.2') else 125}, {par}"}
+      for par, L in ALLB for t, d in L]
+topics.append({"id": "begr2", "nav": "Begrip → uitleg", "title": "Begrippen omschrijven", "pages": "blz. 124-125", "n": len(qo), "bron": [124, 125],
+    "doelen": ["Je kunt bij elk begrip van hoofdstuk 2 in je eigen woorden de omschrijving geven."],
+    "kern": ["Je krijgt het **begrip** en schrijft zelf de **omschrijving** op. Daarna zie je de omschrijving uit het boek en vink je aan of jouw antwoord hetzelfde betekent.",
+             "Eerlijk nakijken: jouw zin hoeft niet woord voor woord hetzelfde te zijn, maar de **kern** moet erin zitten (bijv. *staat* = gebied **met een eigen regering**, niet alleen ‘een gebied’)."]
+            + [f"**{par}:** " + " · ".join(f"**{t}** – {d}" for t, d in L) for par, L in ALLB],
+    "let": ["Een omschrijving is pas goed als je het begrip ermee kunt onderscheiden van een begrip dat erop lijkt (staat ↔ rijk ↔ koninkrijk, feit ↔ overlevering ↔ mening).",
+            "Schrijf het eerst echt op voordat je op ‘Kijk na’ drukt: alleen zo onthoud je het."],
+    "beg": [], "qs": qo})
+
 # ================= tien tijdvakken: alleen jaartallen en namen
 TV = [("Tijd van jagers en boeren", "tot 3000 v.C.", "-3000"), ("Tijd van Grieken en Romeinen", "3000 v.C. – 500", "3000vc-500"),
       ("Tijd van monniken en ridders", "500 – 1000", "500-1000"), ("Tijd van steden en staten", "1000 – 1500", "1000-1500"),

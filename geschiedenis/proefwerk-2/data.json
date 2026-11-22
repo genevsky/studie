@@ -2559,6 +2559,406 @@
    "bronTitle": "Boek en PPT blz. 124-125"
   },
   {
+   "id": "begr2",
+   "nav": "Begrip → uitleg",
+   "title": "Begrippen omschrijven",
+   "pages": "blz. 124-125",
+   "n": 41,
+   "bron": [
+    124,
+    125
+   ],
+   "doelen": [
+    "Je kunt bij elk begrip van hoofdstuk 2 in je eigen woorden de omschrijving geven."
+   ],
+   "kern": [
+    "Je krijgt het **begrip** en schrijft zelf de **omschrijving** op. Daarna zie je de omschrijving uit het boek en vink je aan of jouw antwoord hetzelfde betekent.",
+    "Eerlijk nakijken: jouw zin hoeft niet woord voor woord hetzelfde te zijn, maar de **kern** moet erin zitten (bijv. *staat* = gebied **met een eigen regering**, niet alleen ‘een gebied’).",
+    "**2.1:** **ambacht** – beroep waarbij iemand producten maakt · **bloeiend** – als het heel goed gaat met iets · **handel** – kopen en verkopen · **irrigatielandbouw** – landbouw waarbij met behulp van kanalen en dammen water naar akkers wordt geleid · **landbouwoverschot** – oogst die een boer zelf niet nodig heeft · **landbouwstedelijke samenleving** – samenleving met steden waarin de meeste mensen op het platteland leven van landbouw en een minderheid in de stad woont en leeft van ambachten en handel · **markt** – plaats waar mensen handelen · **welvaart** – wanneer mensen genoeg middelen hebben om in hun belangrijkste behoeften te voorzien",
+    "**2.2:** **ambtenaar** – iemand in dienst van een bestuur · **belasting** – wat mensen moeten betalen aan het bestuur · **koninkrijk** – een staat met een koning · **onderdaan** – persoon die moet gehoorzamen aan een regering · **oudheid** – (tijd van Grieken en Romeinen) 2e periode (3000 v.C. – 500 n.C.) · **rijk** – grondgebied van een staat · **staat** – gebied met een eigen regering · **volk** – grote groep mensen met een gezamenlijke taal en/of cultuur · **vorst** – heerser over een staat of gebied · **wet** – regel waaraan mensen zich moeten houden",
+    "**2.3:** **beschaving** – ontwikkelde cultuur · **offer** – iets wat iemand aan een god geeft · **priester/priesteres** – mannen en vrouwen met godsdienstige taken · **reliëf** – beeldhouwwerk op een vlakke ondergrond · **techniek** – kennis en vaardigheid om iets te maken en te laten werken · **tempel** – gebouw waarin een God wordt vereerd · **traditie** – oud gebruik · **zuil** – pilaar, paal van steen of hout",
+    "**2.4:** **adel (edelen)** – groep aanzienlijke personen met voorrechten in de samenleving · **krijgsgevangene** – iemand die in een oorlog gevangen is genomen · **migrant** – iemand die in een ander gebied of andere staat gaat wonen · **slaaf/slaafgemaakte** – persoon die het bezit is van iemand anders en niet over zijn eigen leven mag beslissen · **slavernij** – systeem waarin mensen niet vrij zijn omdat ze het bezit zijn van iemand anders",
+    "**2.5:** **christendom** – godsdienst van christenen · **feit** – iets dat werkelijk zo is, iets waarvoor bewijs bestaat · **islam** – godsdienst van moslims · **jodendom** – godsdienst van joden · **Koran** – heilig boek van moslims · **mening** – wat je ergens van vindt · **monotheïstisch** – geloof in één god · **overlevering** – doorverteld verhaal · **polytheïstisch** – geloof in meer goden · **Tenach** – heilig boek van joden"
+   ],
+   "let": [
+    "Een omschrijving is pas goed als je het begrip ermee kunt onderscheiden van een begrip dat erop lijkt (staat ↔ rijk ↔ koninkrijk, feit ↔ overlevering ↔ mening).",
+    "Schrijf het eerst echt op voordat je op ‘Kijk na’ drukt: alleen zo onthoud je het."
+   ],
+   "beg": [],
+   "qs": [
+    {
+     "k": "open",
+     "q": "Wat betekent **ambacht**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "ambacht: beroep waarbij iemand producten maakt"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **bloeiend**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "bloeiend: als het heel goed gaat met iets"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **handel**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "handel: kopen en verkopen"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **irrigatielandbouw**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "irrigatielandbouw: landbouw waarbij met behulp van kanalen en dammen water naar akkers wordt geleid"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **landbouwoverschot**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "landbouwoverschot: oogst die een boer zelf niet nodig heeft"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **landbouwstedelijke samenleving**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "landbouwstedelijke samenleving: samenleving met steden waarin de meeste mensen op het platteland leven van landbouw en een minderheid in de stad woont en leeft van ambachten en handel"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **markt**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "markt: plaats waar mensen handelen"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **welvaart**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "welvaart: wanneer mensen genoeg middelen hebben om in hun belangrijkste behoeften te voorzien"
+     ],
+     "bk": "blz. 124, 2.1"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **ambtenaar**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "ambtenaar: iemand in dienst van een bestuur"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **belasting**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "belasting: wat mensen moeten betalen aan het bestuur"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **koninkrijk**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "koninkrijk: een staat met een koning"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **onderdaan**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "onderdaan: persoon die moet gehoorzamen aan een regering"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **oudheid**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "oudheid: (tijd van Grieken en Romeinen) 2e periode (3000 v.C. – 500 n.C.)"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **rijk**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "rijk: grondgebied van een staat"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **staat**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "staat: gebied met een eigen regering"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **volk**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "volk: grote groep mensen met een gezamenlijke taal en/of cultuur"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **vorst**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "vorst: heerser over een staat of gebied"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **wet**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "wet: regel waaraan mensen zich moeten houden"
+     ],
+     "bk": "blz. 124, 2.2"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **beschaving**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "beschaving: ontwikkelde cultuur"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **offer**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "offer: iets wat iemand aan een god geeft"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **priester/priesteres**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "priester/priesteres: mannen en vrouwen met godsdienstige taken"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **reliëf**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "reliëf: beeldhouwwerk op een vlakke ondergrond"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **techniek**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "techniek: kennis en vaardigheid om iets te maken en te laten werken"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **tempel**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "tempel: gebouw waarin een God wordt vereerd"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **traditie**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "traditie: oud gebruik"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **zuil**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "zuil: pilaar, paal van steen of hout"
+     ],
+     "bk": "blz. 125, 2.3"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **adel (edelen)**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "adel (edelen): groep aanzienlijke personen met voorrechten in de samenleving"
+     ],
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **krijgsgevangene**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "krijgsgevangene: iemand die in een oorlog gevangen is genomen"
+     ],
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **migrant**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "migrant: iemand die in een ander gebied of andere staat gaat wonen"
+     ],
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **slaaf/slaafgemaakte**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "slaaf/slaafgemaakte: persoon die het bezit is van iemand anders en niet over zijn eigen leven mag beslissen"
+     ],
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **slavernij**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "slavernij: systeem waarin mensen niet vrij zijn omdat ze het bezit zijn van iemand anders"
+     ],
+     "bk": "blz. 125, 2.4"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **christendom**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "christendom: godsdienst van christenen"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **feit**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "feit: iets dat werkelijk zo is, iets waarvoor bewijs bestaat"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **islam**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "islam: godsdienst van moslims"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **jodendom**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "jodendom: godsdienst van joden"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **Koran**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "Koran: heilig boek van moslims"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **mening**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "mening: wat je ergens van vindt"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **monotheïstisch**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "monotheïstisch: geloof in één god"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **overlevering**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "overlevering: doorverteld verhaal"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **polytheïstisch**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "polytheïstisch: geloof in meer goden"
+     ],
+     "bk": "blz. 125, 2.5"
+    },
+    {
+     "k": "open",
+     "q": "Wat betekent **Tenach**? Schrijf de omschrijving op.",
+     "need": 1,
+     "pts": [
+      "Tenach: heilig boek van joden"
+     ],
+     "bk": "blz. 125, 2.5"
+    }
+   ],
+   "bronTitle": "Boek en PPT blz. 124-125"
+  },
+  {
    "id": "tv",
    "nav": "Tijdvakken",
    "title": "De tien tijdvakken",
