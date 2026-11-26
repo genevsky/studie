@@ -213,6 +213,126 @@
      "zij vragen"
     ]
    ]
+  },
+  "manger": {
+   "title": "manger",
+   "rows": [
+    [
+     "je",
+     "mange",
+     ""
+    ],
+    [
+     "tu",
+     "manges",
+     ""
+    ],
+    [
+     "il / elle",
+     "mange",
+     ""
+    ],
+    [
+     "on",
+     "mange",
+     ""
+    ],
+    [
+     "nous",
+     "mangeons",
+     ""
+    ],
+    [
+     "vous",
+     "mangez",
+     ""
+    ],
+    [
+     "ils / elles",
+     "mangent",
+     ""
+    ]
+   ]
+  },
+  "commencer": {
+   "title": "commencer",
+   "rows": [
+    [
+     "je",
+     "commence",
+     ""
+    ],
+    [
+     "tu",
+     "commences",
+     ""
+    ],
+    [
+     "il / elle",
+     "commence",
+     ""
+    ],
+    [
+     "on",
+     "commence",
+     ""
+    ],
+    [
+     "nous",
+     "commençons",
+     ""
+    ],
+    [
+     "vous",
+     "commencez",
+     ""
+    ],
+    [
+     "ils / elles",
+     "commencent",
+     ""
+    ]
+   ]
+  },
+  "préférer": {
+   "title": "préférer",
+   "rows": [
+    [
+     "je",
+     "préfère",
+     ""
+    ],
+    [
+     "tu",
+     "préfères",
+     ""
+    ],
+    [
+     "il / elle",
+     "préfère",
+     ""
+    ],
+    [
+     "on",
+     "préfère",
+     ""
+    ],
+    [
+     "nous",
+     "préférons",
+     ""
+    ],
+    [
+     "vous",
+     "préférez",
+     ""
+    ],
+    [
+     "ils / elles",
+     "préfèrent",
+     ""
+    ]
+   ]
   }
  },
  "bronnen": {
@@ -2515,7 +2635,7 @@
    "let": [
     "Vergeet de **-s** bij *tu* niet (*tu aimes*) en de **-nt** bij *ils/elles* (*ils parlent*): je hoort ze niet, maar je moet ze wel schrijven.",
     "**je → j'** voor een klinker of stomme h: *j'aime*, niet *je aime*.",
-    "Een paar werkwoorden uit de woordenlijst hebben bij sommige vormen een kleine spellingsverandering: *nous mange**ons***, *nous commen**ç**ons*, *je préf**è**re* (maar *nous préférons*). Die horen niet bij de stof van D."
+    "Een paar werkwoorden uit de woordenlijst hebben bij sommige vormen een kleine spellingsverandering: *nous mange**ons***, *nous commen**ç**ons*, *je préf**è**re* (maar *nous préférons*). Die oefen je apart bij **Let op: spelling**."
    ],
    "qs": [
     {
@@ -4159,6 +4279,234 @@
      ],
      "a": 0,
      "bk": "blz. 72"
+    }
+   ]
+  },
+  {
+   "id": "spel",
+   "nav": "Let op: spelling",
+   "title": "Kleine spellingsveranderingen",
+   "pages": "woordenlijst A en B",
+   "bron": [
+    92
+   ],
+   "n": 10,
+   "doelen": [
+    "Je spelt de vormen van manger, commencer en préférer goed, ook waar ze een beetje van de regel afwijken."
+   ],
+   "kern": [
+    "De meeste vormen volgen gewoon de regel van D. Alleen hier verandert de spelling een beetje, zodat de **uitspraak** hetzelfde blijft:",
+    "**manger** → nous man**ge**ons (de e houdt de g zacht). De rest is gewoon: je mange, vous mangez, ils mangent.",
+    "**commencer** → nous commen**ç**ons (ç = s-klank). De rest is gewoon: je commence, ils commencent.",
+    "**préférer** → je préf**è**re, tu préf**è**res, il préf**è**re, ils préf**è**rent, maar nous préf**é**rons, vous préf**é**rez.",
+    "**payer** → je paye of je paie (allebei goed)."
+   ],
+   "let": [
+    "*nous mangons* en *nous commencons* zijn fout: de klank zou dan veranderen.",
+    "Bij **préférer**: è bij je/tu/il/ils, é bij nous/vous."
+   ],
+   "qs": [
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **manger**: **nous** …",
+     "a": [
+      "mangeons",
+      "nous mangeons"
+     ],
+     "show": "nous mangeons",
+     "tab": "manger",
+     "row": 4,
+     "xw": "Bij **nous** blijft de **e** staan, zodat de g zacht blijft: nous man**ge**ons.",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **manger**: **vous** …",
+     "a": [
+      "mangez",
+      "vous mangez"
+     ],
+     "show": "vous mangez",
+     "tab": "manger",
+     "row": 5,
+     "xw": "Bij **nous** blijft de **e** staan, zodat de g zacht blijft: nous man**ge**ons.",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **manger**: **je** …",
+     "a": [
+      "mange",
+      "je mange"
+     ],
+     "show": "je mange",
+     "tab": "manger",
+     "row": 0,
+     "xw": "Bij **nous** blijft de **e** staan, zodat de g zacht blijft: nous man**ge**ons.",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **commencer**: **nous** …",
+     "a": [
+      "commençons",
+      "nous commençons"
+     ],
+     "show": "nous commençons",
+     "tab": "commencer",
+     "row": 4,
+     "xw": "Bij **nous** wordt c → **ç**, zodat je een s blijft horen: nous commen**ç**ons.",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **commencer**: **ils / elles** …",
+     "a": [
+      "commencent",
+      "ils commencent",
+      "elles commencent"
+     ],
+     "show": "ils commencent",
+     "tab": "commencer",
+     "row": 6,
+     "xw": "Bij **nous** wordt c → **ç**, zodat je een s blijft horen: nous commen**ç**ons.",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **préférer**: **je** …",
+     "a": [
+      "préfère",
+      "je préfère"
+     ],
+     "show": "je préfère",
+     "tab": "préférer",
+     "row": 0,
+     "xw": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **préférer**: **tu** …",
+     "a": [
+      "préfères",
+      "tu préfères"
+     ],
+     "show": "tu préfères",
+     "tab": "préférer",
+     "row": 1,
+     "xw": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **préférer**: **ils / elles** …",
+     "a": [
+      "préfèrent",
+      "ils préfèrent",
+      "elles préfèrent"
+     ],
+     "show": "ils préfèrent",
+     "tab": "préférer",
+     "row": 6,
+     "xw": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **préférer**: **nous** …",
+     "a": [
+      "préférons",
+      "nous préférons"
+     ],
+     "show": "nous préférons",
+     "tab": "préférer",
+     "row": 4,
+     "xw": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "type",
+     "strict": true,
+     "q": "Vervoeg **préférer**: **vous** …",
+     "a": [
+      "préférez",
+      "vous préférez"
+     ],
+     "show": "vous préférez",
+     "tab": "préférer",
+     "row": 5,
+     "xw": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst A en B"
+    },
+    {
+     "k": "mc",
+     "q": "Welke vorm is goed?",
+     "opts": [
+      "nous mangeons",
+      "nous mangons",
+      "nous mangions"
+     ],
+     "a": 0,
+     "x": "Bij **nous** blijft de **e** staan, zodat de g zacht blijft: nous man**ge**ons.",
+     "bk": "woordenlijst A"
+    },
+    {
+     "k": "mc",
+     "q": "Welke vorm is goed?",
+     "opts": [
+      "nous commençons",
+      "nous commencons",
+      "nous commenceons"
+     ],
+     "a": 0,
+     "x": "Bij **nous** wordt c → **ç**, zodat je een s blijft horen: nous commen**ç**ons.",
+     "bk": "woordenlijst A"
+    },
+    {
+     "k": "mc",
+     "q": "Welke vorm is goed?",
+     "opts": [
+      "je préfère",
+      "je préfére",
+      "je prefere"
+     ],
+     "a": 0,
+     "x": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst B"
+    },
+    {
+     "k": "mc",
+     "q": "Welke vorm is goed?",
+     "opts": [
+      "nous préférons",
+      "nous préfèrons",
+      "nous preferons"
+     ],
+     "a": 0,
+     "x": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez).",
+     "bk": "woordenlijst B"
+    },
+    {
+     "k": "mc",
+     "q": "Max ___ l'addition. (payer)",
+     "opts": [
+      "paye of paie (allebei goed)",
+      "alleen paye",
+      "alleen paie"
+     ],
+     "a": 0,
+     "x": "Bij *payer* mag de y in je, tu, il en ils een i worden: je paye / je paie.",
+     "bk": "woordenlijst A"
     }
    ]
   },

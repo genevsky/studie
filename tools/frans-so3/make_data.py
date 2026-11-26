@@ -184,13 +184,37 @@ topics.append({"id": "gram", "nav": "Grammaire D", "title": "Het regelmatige wer
     "doelen": ["Je kunt de regelmatige werkwoorden op -er vervoegen en gebruiken."], "kern": KERN,
     "let": ["Vergeet de **-s** bij *tu* niet (*tu aimes*) en de **-nt** bij *ils/elles* (*ils parlent*): je hoort ze niet, maar je moet ze wel schrijven.",
             "**je → j'** voor een klinker of stomme h: *j'aime*, niet *je aime*.",
-            "Een paar werkwoorden uit de woordenlijst hebben bij sommige vormen een kleine spellingsverandering: *nous mange**ons***, *nous commen**ç**ons*, *je préf**è**re* (maar *nous préférons*). Die horen niet bij de stof van D."],
+            "Een paar werkwoorden uit de woordenlijst hebben bij sommige vormen een kleine spellingsverandering: *nous mange**ons***, *nous commen**ç**ons*, *je préf**è**re* (maar *nous préférons*). Die oefen je apart bij **Let op: spelling**."],
     "qs": g})
 topics.append({"id": "tabel", "nav": "Hele tabel", "title": "-er-werkwoorden: de hele vervoeging", "pages": "blz. 72-73, 95", "bron": [72, 95], "n": 2,
     "doelen": ["Je kunt de uitgangen en de hele vervoeging van een -er-werkwoord uit je hoofd opschrijven."], "kern": KERN[2:],
     "let": ["Schrijf eerst de **stam** (donn-, parl-, aim-, demand-) en zet er dan de uitgang achter.", "Bij **aimer**: *j'aime* (met j')."], "qs": CONJ})
 
-ORDER = ["a", "b", "e", "lidw", "gram", "tabel"]
+# ---------- extra: drie werkwoorden uit de woordenlijst met een kleine spellingsverandering (niet de regel van D)
+SPF = {"manger": ["mange", "manges", "mange", "mange", "mangeons", "mangez", "mangent"], "commencer": ["commence", "commences", "commence", "commence", "commençons", "commencez", "commencent"],
+       "préférer": ["préfère", "préfères", "préfère", "préfère", "préférons", "préférez", "préfèrent"]}
+for v, forms in SPF.items():
+    TABLES[v] = {"title": v, "rows": [[p, f, ""] for (p, _), f in zip(PR, forms)]}
+XW = {"manger": "Bij **nous** blijft de **e** staan, zodat de g zacht blijft: nous man**ge**ons.", "commencer": "Bij **nous** wordt c → **ç**, zodat je een s blijft horen: nous commen**ç**ons.",
+      "préférer": "**è** als de uitgang stom is (je, tu, il, ils: préf**è**re, préf**è**rent); **é** bij nous en vous (préf**é**rons, préf**é**rez)."}
+sp = []
+for v, i in [("manger", 4), ("manger", 5), ("manger", 0), ("commencer", 4), ("commencer", 6), ("préférer", 0), ("préférer", 1), ("préférer", 6), ("préférer", 4), ("préférer", 5)]:
+    f = SPF[v][i]; p = PR[i][0]; first = p.split(" / ")[0]
+    sp.append({"k": "type", "strict": True, "q": f"Vervoeg **{v}**: **{p}** …", "a": full(p, f), "show": f"{first} {f}", "tab": v, "row": i, "xw": XW[v], "bk": "woordenlijst A en B"})
+sp += [{"k": "mc", "q": "Welke vorm is goed?", "opts": ["nous mangeons", "nous mangons", "nous mangions"], "a": 0, "x": XW["manger"], "bk": "woordenlijst A"},
+       {"k": "mc", "q": "Welke vorm is goed?", "opts": ["nous commençons", "nous commencons", "nous commenceons"], "a": 0, "x": XW["commencer"], "bk": "woordenlijst A"},
+       {"k": "mc", "q": "Welke vorm is goed?", "opts": ["je préfère", "je préfére", "je prefere"], "a": 0, "x": XW["préférer"], "bk": "woordenlijst B"},
+       {"k": "mc", "q": "Welke vorm is goed?", "opts": ["nous préférons", "nous préfèrons", "nous preferons"], "a": 0, "x": XW["préférer"], "bk": "woordenlijst B"},
+       {"k": "mc", "q": "Max ___ l'addition. (payer)", "opts": ["paye of paie (allebei goed)", "alleen paye", "alleen paie"], "a": 0, "x": "Bij *payer* mag de y in je, tu, il en ils een i worden: je paye / je paie.", "bk": "woordenlijst A"}]
+topics.append({"id": "spel", "nav": "Let op: spelling", "title": "Kleine spellingsveranderingen", "pages": "woordenlijst A en B", "bron": [92], "n": 10,
+    "doelen": ["Je spelt de vormen van manger, commencer en préférer goed, ook waar ze een beetje van de regel afwijken."],
+    "kern": ["De meeste vormen volgen gewoon de regel van D. Alleen hier verandert de spelling een beetje, zodat de **uitspraak** hetzelfde blijft:",
+             "**manger** → nous man**ge**ons (de e houdt de g zacht). De rest is gewoon: je mange, vous mangez, ils mangent.",
+             "**commencer** → nous commen**ç**ons (ç = s-klank). De rest is gewoon: je commence, ils commencent.",
+             "**préférer** → je préf**è**re, tu préf**è**res, il préf**è**re, ils préf**è**rent, maar nous préf**é**rons, vous préf**é**rez.",
+             "**payer** → je paye of je paie (allebei goed)."],
+    "let": ["*nous mangons* en *nous commencons* zijn fout: de klank zou dan veranderen.", "Bij **préférer**: è bij je/tu/il/ils, é bij nous/vous."], "qs": sp})
+ORDER = ["a", "b", "e", "lidw", "gram", "spel", "tabel"]
 topics.sort(key=lambda t: ORDER.index(t["id"]))
 data = {
     "meta": {"id": "frans-so3", "type": "leer", "brand": "Frans", "sub": "SO · Chapitre 2", "title": "Frans SO chapitre 2", "toets": "SO", "lidw": "de", "examDate": "2026-12-02"},
