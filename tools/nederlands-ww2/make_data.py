@@ -308,7 +308,7 @@ topics.append({"id": "toets", "nav": "Oefentoetsen", "title": "Oefentoetsen van 
     "qs": oef})
 
 data = {
-    "meta": {"id": "nederlands-so-ww2", "type": "leer", "brand": "Nederlands", "sub": "SO werkwoordspelling", "title": "SO werkwoordspelling", "toets": "SO", "lidw": "de", "examDate": "2026-11-27", "acc": ["ë", "ü", "é", "ï"]},
+    "meta": {"id": "nederlands-so-ww2", "type": "leer", "brand": "Nederlands", "sub": "SO werkwoordspelling", "title": "SO werkwoordspelling", "toets": "SO", "lidw": "de", "examDate": "2026-12-01", "acc": ["ë", "ü", "é", "ï"]},
     "instructie": "Theorie van werkwoordspelling kennen en toepassen: H27-28-29, het schema, de PPT, Gespeld en de oefentoetsen.",
     "instructieVerbatim": "Leerstof: Je moet de theorie van werkwoordspelling kennen en kunnen toepassen.\nZie H27-28-29, stencil met uitleg theorie en PPT, oefenboekjes Gespeld en de oefentoetsen (met antwoorden en normering)",
     "C": "Deze oefenzin is zelf gemaakt bij de regel uit de PPT.",
