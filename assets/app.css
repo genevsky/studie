@@ -332,3 +332,16 @@ pre.instr{white-space:pre-wrap;font:inherit;background:var(--soft);border-radius
 .lr-conj{border-collapse:collapse;width:100%;margin-top:4px}.lr-conj th{text-align:left;padding:6px 8px 6px 0;font-weight:800;white-space:nowrap;width:1%}.lr-conj td{padding:4px 6px;vertical-align:middle}.lr-conj td:last-child{width:40%}
 .lr-conj input.ti{padding:8px 10px;font-size:1rem}.lr-conj input.yok{border-color:var(--good);background:var(--good-bg)}.lr-conj input.yno{border-color:var(--bad);background:var(--bad-bg)}
 .lr-conj.lr-show{background:var(--soft);border-radius:12px}.lr-conj.lr-show caption{text-align:left;font-weight:800;padding:8px 0 2px}.lr-conj tr.hl{background:var(--sun);color:var(--on-sun)}.lr-conj tr.hl td.mut{color:var(--on-sun)}
+/* topografie: kaartvragen (leer.js map / maplab) */
+.lr-map{position:relative;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#dfe7ef;touch-action:manipulation;cursor:pointer}
+.lr-map img{position:absolute;max-width:none;height:auto;display:block;pointer-events:none;user-select:none}
+.lr-map .mk{position:absolute;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none}
+.lr-map .mk.tgt{border:4px solid #f5b400;box-shadow:0 0 0 3px rgba(0,0,0,.55);animation:mkp 1.2s ease-in-out infinite}
+.lr-map .mk.ok{border:4px solid #1d9a4b;box-shadow:0 0 0 2px #fff}
+.lr-map .mk.no{border:4px solid #d63b3b;box-shadow:0 0 0 2px #fff}
+.lr-map .mk em{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:3px;white-space:nowrap;font-style:normal;font-weight:800;font-size:.78rem;background:rgba(255,255,255,.92);color:#222;padding:1px 5px;border-radius:6px}
+.lr-map .mk.num{width:auto;aspect-ratio:auto;border-radius:0;transform:translate(-50%,-115%)}
+.lr-map .mk.num b{display:block;min-width:20px;padding:0 4px;text-align:center;font-size:.75rem;line-height:18px;border-radius:9px;background:#1f3a5f;color:#fff;box-shadow:0 0 0 2px #fff}
+.lr-map .mk.num.ok,.lr-map .mk.num.no{border:0;box-shadow:none}.lr-map .mk.num.ok b{background:#1d9a4b}.lr-map .mk.num.no b{background:#d63b3b}
+@keyframes mkp{50%{transform:translate(-50%,-50%) scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.lr-map .mk.tgt{animation:none}}

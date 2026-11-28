@@ -78,7 +78,7 @@ V.start=function(){const P=plan();
   const step=(no,title,sub,btns)=>`<div class="lr-step"><span class="fno">${no}</span><div class="stack" style="gap:8px;flex:1"><div><b>${title}</b>${sub?`<p class="small mut">${sub}</p>`:''}</div><div class="btns">${btns}</div></div></div>`;
   let k=0;const steps=[...P.topics.map(t=>step(++k,esc(tname(t)),'Eerst de kern lezen, dan jezelf overhoren.',`<button class="btn ghost" data-go="leer:${t.id}">Lees</button><button class="btn" data-go="oef:${t.id}">Oefen</button>`)),
     P.rep?step(++k,'Herhalen','Vragen die je eerder fout had, door elkaar.',`<button class="btn" data-go="oef:mix">Herhaal</button>`):'',
-    P.pw?step(++k,'Oefen'+TOETS,'30 vragen over alles, met cijfer.',`<button class="btn" data-go="pw:go">Start</button>`):'',
+    P.pw?step(++k,'Oefen'+TOETS,PWN+' vragen over alles, met cijfer.',`<button class="btn" data-go="pw:go">Start</button>`):'',
     P.doneT.length||S.tday.mix===today()||S.tday.pw===today()?`<p class="small lr-done">✓ Vandaag al gedaan: ${[...P.doneT.map(t=>esc(t.nav)),...(S.tday.mix===today()?['herhalen']:[]),...(S.tday.pw===today()?['oefen'+esc(TOETS)]:[])].join(', ')}</p>`:''].join('');
   view.innerHTML=`<section class="hero"><h1>${esc(M.title)}</h1><p>${esc(D.instructie)}</p></section>
   <section class="card stack"><div class="eyebrow">Vandaag</div><p><b>${esc(P.msg)}</b></p>${steps||(P.last?'<div class="btns"><button class="btn" data-go="leer">Naar de kern</button></div>':'')}</section>
@@ -183,6 +183,25 @@ function part(p,box,done){
     $('#fr',box).onclick=()=>{pos=0;$$('.slot',box).forEach(s=>{s.textContent='';s.className='slot'});$$('[data-w]',box).forEach(b=>b.disabled=false)};
     $('#fk',box).onclick=()=>{const v=$$('.slot',box).map(s=>s.textContent),same=(a,b)=>a.slice().sort().join()===b.slice().sort().join(),g=same(v.slice(0,L.length),L)&&same(v.slice(L.length),R);
       $$('.slot',box).forEach((s,i)=>s.classList.add((i<L.length?L:R).includes(s.textContent)?'yok':'yno'));$('#fk',box).remove();$('#fr',box).remove();fb(g,g?'Goed!':'Het is: <b>'+esc(L.join(' + ')+' → '+R.join(' + '))+'</b>');done(g?1:0)};return}
+  /* kaartvragen (topografie): D.map={src,w,h,pts:{naam:{t,x,y}}}, p.view=[x0,y0,x1,y1] in kaartpixels.
+     map+mode 'name': plek is omcirkeld, kies de naam (p.opts, p.a) · map+mode 'tap': tik op p.a (p.cands = aantikbare plekken)
+     maplab: alle plekken p.ids genummerd, kies bij elk nummer de naam */
+  if(p.k==='map'||p.k==='maplab'){const MP=D.map,[x0,y0,x1,y1]=p.view,vw=x1-x0,vh=y1-y0,ty=n=>MP.pts[n].t;
+    const at=n=>`left:${(MP.pts[n].x-x0)/vw*100}%;top:${(MP.pts[n].y-y0)/vh*100}%`,sz=n=>`width:${(ty(n)==='p'?34:62)/vw*100}%`;
+    const ring=(n,c,lab)=>`<span class="mk ${c}" style="${at(n)};${sz(n)}">${lab?`<em>${esc(lab)}</em>`:''}</span>`;
+    const mapHtml=marks=>`<div class="lr-map" style="aspect-ratio:${vw}/${vh}"><img src="${esc(MP.src)}" alt="Kaart van Nederland" style="width:${MP.w/vw*100}%;left:${-x0/vw*100}%;top:${-y0/vh*100}%">${marks}</div>`;
+    if(p.k==='maplab'){const names=p.ids.slice().sort((a,b)=>a.localeCompare(b,'nl'));
+      box.innerHTML=`${Q}${mapHtml(p.ids.map((n,i)=>`<span class="mk num" style="${at(n)}"><b>${i+1}</b></span>`).join(''))}<div class="stack">${p.ids.map((n,i)=>`<div class="frow"><span><b>${i+1}</b></span><select data-i="${i}"><option value="">kies…</option>${names.map(o=>`<option>${esc(o)}</option>`).join('')}</select><span class="fres" id="fr${i}"></span></div>`).join('')}</div><button class="btn" id="fk">Controleer</button>`;
+      $('#fk',box).onclick=()=>{let ok=0;$$('select',box).forEach(s=>{const n=p.ids[+s.dataset.i],g=s.value===n;if(g)ok++;s.disabled=true;s.classList.add(g?'yok':'yno');$('#fr'+s.dataset.i,box).innerHTML=g?'✓':'✗ '+esc(n)});
+        $$('.mk.num',box).forEach((m,i)=>m.classList.add($$('select',box)[i].value===p.ids[i]?'ok':'no'));$('#fk',box).remove();fb(ok===p.ids.length,ok+' van de '+p.ids.length+' goed.');done(ok/p.ids.length)};return}
+    if(p.mode==='name'){const o=shuffle(p.opts.slice());box.innerHTML=`${Q}${mapHtml(ring(p.a,'tgt'))}<div class="opts">${o.map(t=>`<button class="opt" data-n="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
+      on('.opt',e=>{const g=e.dataset.n===p.a;$$('.opt',box).forEach(b=>{b.disabled=true;if(b.dataset.n===p.a)b.classList.add('right')});if(!g){e.classList.add('wrong');$('.lr-map',box).insertAdjacentHTML('beforeend',ring(e.dataset.n,'no',e.dataset.n))}
+        fb(g,(g?'Goed!':'Dit is <b>'+esc(p.a)+'</b>.'+(MP.pts[e.dataset.n]&&MP.pts[e.dataset.n].x>=x0&&MP.pts[e.dataset.n].x<=x1&&MP.pts[e.dataset.n].y>=y0&&MP.pts[e.dataset.n].y<=y1?' Het rode rondje is '+esc(e.dataset.n)+'.':''))+(!g&&p.xw?`<small>${md(p.xw)}</small>`:''));done(g?1:0)},box);return}
+    box.innerHTML=`${Q}<p class="small mut">Tik op de goede plek op de kaart.</p>${mapHtml('')}`;const mp=$('.lr-map',box);
+    mp.addEventListener('click',e=>{if(mp.dataset.done)return;const r=mp.getBoundingClientRect(),mx=x0+(e.clientX-r.left)/r.width*vw,my=y0+(e.clientY-r.top)/r.height*vh;
+      let best=null,bd=1e9;p.cands.forEach(n=>{const P=MP.pts[n],d=Math.hypot(P.x-mx,P.y-my);if(d<bd){bd=d;best=n}});if(bd>vw*.12)return;
+      mp.dataset.done=1;const g=best===p.a;mp.insertAdjacentHTML('beforeend',ring(p.a,g?'ok':'tgt',g?'':p.a)+(g?'':ring(best,'no',best)));
+      fb(g,g?'Goed!':'Jij tikte op <b>'+esc(best)+'</b>. '+esc(p.a)+' is het gele rondje.');done(g?1:0)});return}
   if(p.k==='paper'){box.innerHTML=`${Q}<p class="small mut">Pak papier en potlood. Klaar? Vink aan wat goed is.</p>${p.steps.map((x,i)=>`<label class="chk"><input type="checkbox" data-p="${i}"><span>${esc(x)}</span></label>`).join('')}<button class="btn" id="okb">Klaar</button>`;
     $('#okb',box).onclick=()=>{const n=$$('[data-p]:checked',box).length,sc=n/p.steps.length;$('#okb',box).remove();$$('[data-p]',box).forEach(c=>c.disabled=true);fb(sc===1?true:null,sc===1?'Netjes volgens de regels!':'Let bij de volgende tekening op de punten zonder vinkje.');done(sc)};return}
 }
@@ -221,16 +240,18 @@ function session(title,qs,tid){run(qs.slice(),{title,retry:true,onEnd:(p,res)=>{
   <div class="btns"><button class="btn" data-go="start">Terug naar vandaag</button>${tid!=='mix'?`<button class="btn ghost" data-go="leer:${tid}">Kern lezen</button>`:''}<button class="btn ghost" data-go="oef">Ander onderwerp</button></div>`;act()}})}
 
 /* ---- PROEFWERK: per onderwerp één begrip en twee vragen van verschillende soort, aangevuld tot 30, door elkaar ---- */
-function exam(){const qs=[];T.forEach(t=>{const it=scored(t.id),b=shuffle(it.filter(q=>q.beg)),r=shuffle(it.filter(q=>!q.beg));
+/* meta.pwN: aantal vragen (standaard 30); meta.pwKinds: alleen deze vraagsoorten in het oefenproefwerk */
+const PWN=D.meta.pwN||30,inPw=q=>!D.meta.pwKinds||D.meta.pwKinds.includes(q.mode?q.k+':'+q.mode:q.k);
+function exam(){const qs=[];T.forEach(t=>{const it=scored(t.id).filter(inPw),b=shuffle(it.filter(q=>q.beg)),r=shuffle(it.filter(q=>!q.beg));
     if(b[0])qs.push(b[0]);const kinds=new Set();r.forEach(q=>{if(kinds.size<2&&!kinds.has(q.k)){kinds.add(q.k);qs.push(q)}})});
-  const rest=shuffle(T.flatMap(t=>scored(t.id)).filter(q=>!qs.includes(q)));return shuffle(qs.concat(rest.slice(0,Math.max(0,30-qs.length))))}
+  const rest=shuffle(T.flatMap(t=>scored(t.id)).filter(q=>inPw(q)&&!qs.includes(q)));return shuffle(qs.concat(rest.slice(0,Math.max(0,PWN-qs.length)))).slice(0,PWN)}
 V.pw=function(arg){
   if(arg==='go')return run(exam(),{title:'Oefen'+TOETS,retry:false,onEnd:(p,res)=>{S.best.pw=Math.max(S.best.pw||0,p);S.tday.pw=today();save();
     const per=T.map(t=>{const r=res.filter(x=>x[0].tid===t.id);return{t,p:r.length?r.reduce((a,x)=>a+x[1],0)/r.length:1}}).sort((a,b)=>a.p-b.p);
     view.innerHTML=`<div class="card stack" style="text-align:center"><div class="eyebrow">Oefen${esc(TOETS)}</div><div class="score">${grade(p)}</div><p class="small mut">${String(Math.round(p*res.length*10)/10).replace('.',',')} van de ${res.length} punten. Cijfer ter indicatie.</p></div>
     <div class="card stack"><h3>Per onderwerp</h3>${per.map(x=>`<div class="lr-row"><span>${esc(tname(x.t))}</span><b>${Math.round(x.p*100)}%</b>${x.p<1?`<button class="btn ghost lr-sm" data-go="leer:${x.t.id}">Kern</button>`:''}</div>`).join('')}</div>
     <div class="btns"><button class="btn" data-go="oef:mix">Herhaal je fouten</button><button class="btn ghost" data-go="pw:go">Nieuw oefen${esc(TOETS)}</button></div>`;act()}});
-  view.innerHTML=`<h2>Oefen${esc(TOETS)}</h2><div class="card stack"><p>30 vragen over alle onderwerpen door elkaar, zoals op ${LW} echte ${esc(TOETS)}. Neem er de tijd voor (±30 minuten). Schrijf open antwoorden echt op en kijk ze daarna eerlijk na.</p>
+  view.innerHTML=`<h2>Oefen${esc(TOETS)}</h2><div class="card stack"><p>${PWN} vragen over alle onderwerpen door elkaar, zoals op ${LW} echte ${esc(TOETS)}. Neem er de tijd voor (±${PWN} minuten). Schrijf open antwoorden echt op en kijk ze daarna eerlijk na.</p>
   <p class="small mut">${S.best.pw!=null?'Je beste cijfer tot nu toe: <b>'+grade(S.best.pw)+'</b>. ':''}Tip: maak dit pas als je alle onderwerpen een keer geoefend hebt, en nog een keer op de dag vóór ${esc(HT)}.</p>
   <button class="btn" data-go="pw:go">Start</button></div>`;act()};
 

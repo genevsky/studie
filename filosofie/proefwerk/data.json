@@ -1,0 +1,1884 @@
+{
+ "meta": {
+  "id": "filosofie-pw",
+  "type": "leer",
+  "brand": "Filosofie",
+  "sub": "Proefwerk · Wat is filosofie?",
+  "title": "Filosofie proefwerk",
+  "toets": "proefwerk",
+  "lidw": "het",
+  "examDate": "2026-12-04"
+ },
+ "instructie": "Wat is filosofie, soorten vragen, vooronderstellingen, historische context, Socrates en Orunmila.",
+ "instructieVerbatim": "Leren voor deze toets:\n\n- Wat is filosofie?\n\n- Soorten vragen\n\n- Vooronderstellingen\n\n- Historische context\n\n- Historische context socrates\n\n- Historische context Orunmila",
+ "C": "Dit antwoord is niet uit de reader maar zelf geschreven of afgeleid. Check het met je reader of je docent.",
+ "extra": "Op het proefwerk moet je de antwoorden opschrijven: schrijf ze dus ook hier echt op.",
+ "bronLabel": "Reader en instructie",
+ "topics": [
+  {
+   "id": "wat",
+   "nav": "Wat is filosofie?",
+   "title": "Wat is filosofie?",
+   "pages": "reader blz. 2",
+   "bronTitle": "Reader blz. 2",
+   "bron": [
+    {
+     "src": "bronnen/vragen.jpg",
+     "cap": "Reader blz. 2: Vragen stellen en Wat is filosofie?"
+    }
+   ],
+   "doelen": [
+    "Je kunt uitleggen wat filosofie is en wat het niet is."
+   ],
+   "kern": [
+    "Filosofie is **niet informatief/wetenschappelijk**: het gaat niet om feitelijke informatie vinden. (Wie is de koning van Engeland? Wanneer heb jij ontbeten? Waarom is sneeuw wit?)",
+    "Filosofie is **niet zoeken naar een mening/opinie**. (Wat vond jij van die film? Wanneer wil je surfen? Vind je skydiven eng?)",
+    "**Filosofie**: het gaat niet om iets wat je zomaar kan aanwijzen of opzoeken zoals een dolfijn, koning of je gevoelens over surfen. Het gaat over **grote vragen die je alleen kan beantwoorden door te redeneren**. (Wat is geluk? Hoe lang ben je jong?)"
+   ],
+   "let": [
+    "Filosofie = **redeneren**: niet opzoeken, niet meten en ook niet zomaar je mening geven.",
+    "Bij een filosofische vraag is er niet één vaststaand antwoord, maar dat betekent niet dat elk antwoord even goed beredeneerd is."
+   ],
+   "qs": [
+    {
+     "k": "mc",
+     "q": "Hoe beantwoord je een filosofische vraag?",
+     "opts": [
+      "door te redeneren",
+      "door het op te zoeken",
+      "door het te meten",
+      "door je mening te geven"
+     ],
+     "a": 0,
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "pick",
+     "q": "Wat is filosofie **niet**?",
+     "opts": [
+      "feitelijke informatie vinden",
+      "zoeken naar een mening",
+      "nadenken over grote vragen",
+      "redeneren"
+     ],
+     "ok": [
+      "feitelijke informatie vinden",
+      "zoeken naar een mening"
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "sort",
+     "q": "Is dit filosofie?",
+     "cats": [
+      "filosofie",
+      "geen filosofie"
+     ],
+     "items": [
+      [
+       "Wat is geluk?",
+       "filosofie"
+      ],
+      [
+       "Hoe lang ben je jong?",
+       "filosofie"
+      ],
+      [
+       "Wie is de koning van Engeland?",
+       "geen filosofie"
+      ],
+      [
+       "Wanneer heb jij ontbeten?",
+       "geen filosofie"
+      ],
+      [
+       "Waarom is sneeuw wit?",
+       "geen filosofie"
+      ],
+      [
+       "Wat vond jij van die film?",
+       "geen filosofie"
+      ],
+      [
+       "Vind je skydiven eng?",
+       "geen filosofie"
+      ],
+      [
+       "Wanneer wil je surfen?",
+       "geen filosofie"
+      ]
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "open",
+     "q": "Leg uit wat filosofie is.",
+     "need": 2,
+     "pts": [
+      "Het gaat over grote vragen die je niet zomaar kan aanwijzen of opzoeken.",
+      "Je kunt die vragen alleen beantwoorden door te redeneren (het gaat niet om feiten of een mening)."
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "tf",
+     "q": "‘Waarom is sneeuw wit?’ is een filosofische vraag, omdat er ‘waarom’ in staat.",
+     "a": false,
+     "x": "Dit is een informatieve/wetenschappelijke vraag: je kunt het antwoord onderzoeken of opzoeken.",
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "open",
+     "q": "Waarom is ‘Vind je skydiven eng?’ geen filosofische vraag?",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "Het vraagt naar iemands mening of gevoel; je hoeft er niet over te redeneren."
+     ],
+     "bk": "reader blz. 2"
+    }
+   ]
+  },
+  {
+   "id": "soort",
+   "nav": "Soorten vragen",
+   "title": "Soorten vragen",
+   "pages": "reader blz. 2-3",
+   "bronTitle": "Reader blz. 2 en opdracht 1",
+   "bron": [
+    {
+     "src": "bronnen/vragen.jpg",
+     "cap": "Reader blz. 2: Vragen stellen en Wat is filosofie?"
+    },
+    {
+     "src": "bronnen/op1.jpg",
+     "cap": "Opdracht 1: soorten vragen"
+    }
+   ],
+   "n": 12,
+   "doelen": [
+    "Je kent de vier soorten vragen en kunt een vraag bij de juiste soort indelen."
+   ],
+   "kern": [
+    "**Feitelijke vragen**: bedoeld om **feitelijke informatie** te verzamelen. “Wat eten we vanavond?”, maar ook vragen waar je **onderzoek** voor moet doen, zoals “Hoeveel pootjes heeft een mier?”",
+    "**Opinievragen**: deze vragen vragen om iemands **mening** of standpunt. “Wat vind je van Rob Jetten?”",
+    "**Filosofische vragen**: je kunt het antwoord niet opzoeken of meten, maar het gaat ook niet om een mening. Ze gaan vaak over **ideeën** die niet waarneembaar zijn. Er is niet één vaststaand antwoord, er zijn **meerdere antwoorden mogelijk**. Je behandelt ze door te **redeneren**. “Wat is gelijkheid?”, “Wat is eerlijkheid?”",
+    "**Bovennatuurlijke vragen**: gaan over dingen die (mogelijk) buiten de natuurlijke, zichtbare wereld bestaan: dingen die je niet kunt meten, zien of bewijzen, en waarvan het antwoord meestal samenhangt met wat iemand **gelooft**. “Bestaat God (of goden)?”, “Is er een hiernamaals of leven na de dood?”"
+   ],
+   "let": [
+    "**Moeilijk te tellen is nog steeds feitelijk**: ‘Hoeveel zandkorrels liggen er in Scheveningen?’ heeft een feitelijk antwoord, ook al weet niemand het.",
+    "‘Vind je…’ of ‘Denk jij…’ wijst op een **mening**: ‘Denk jij dat iedereen gelijke rechten moet hebben?’ is een opinievraag, ‘Wat is gelijkheid?’ een filosofische vraag.",
+    "Soms past een vraag bij twee soorten. ‘Wat is tijd?’ en ‘Wie heeft de wereld gemaakt?’ zijn op het blad zowel filosofisch als bovennatuurlijk gemarkeerd."
+   ],
+   "beg": [
+    [
+     "feitelijke vraag",
+     "Een vraag die bedoeld is om feitelijke informatie te verzamelen."
+    ],
+    [
+     "opinievraag",
+     "Een vraag die vraagt om iemands mening of standpunt."
+    ],
+    [
+     "filosofische vraag",
+     "Een vraag over ideeën die niet waarneembaar zijn, die je niet kunt opzoeken of meten, met meerdere mogelijke antwoorden."
+    ],
+    [
+     "bovennatuurlijke vraag",
+     "Een vraag over dingen die (mogelijk) buiten de natuurlijke, zichtbare wereld bestaan; het antwoord hangt meestal samen met wat iemand gelooft."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "sort",
+     "q": "Welke soort vraag is dit?",
+     "cats": [
+      "feitelijke vraag",
+      "opinievraag",
+      "filosofische vraag",
+      "bovennatuurlijke vraag"
+     ],
+     "check": true,
+     "items": [
+      [
+       "Hoeveel leerlingen zitten er op Het Lyceum Rotterdam?",
+       "feitelijke vraag"
+      ],
+      [
+       "Is Het Lyceum Rotterdam een fijne school?",
+       "opinievraag"
+      ],
+      [
+       "Hoe laat is het?",
+       "feitelijke vraag"
+      ],
+      [
+       "Wanneer is Alexander de Grote geboren?",
+       "feitelijke vraag"
+      ],
+      [
+       "Wanneer is iemand familie van je?",
+       "filosofische vraag"
+      ],
+      [
+       "Wat is jouw lievelingskleur?",
+       "opinievraag"
+      ],
+      [
+       "Wat gebeurt er als ik geel met blauw meng?",
+       "feitelijke vraag"
+      ]
+     ],
+     "bk": "Opdracht 1"
+    },
+    {
+     "k": "sort",
+     "q": "Welke soort vraag is dit?",
+     "cats": [
+      "feitelijke vraag",
+      "opinievraag",
+      "filosofische vraag",
+      "bovennatuurlijke vraag"
+     ],
+     "check": true,
+     "items": [
+      [
+       "Wat is kleur?",
+       "filosofische vraag"
+      ],
+      [
+       "Denk jij dat iedereen gelijke rechten moet hebben?",
+       "opinievraag"
+      ],
+      [
+       "Wat is gelijkheid?",
+       "filosofische vraag"
+      ],
+      [
+       "Vind je het eerlijk dat mannen vaak meer verdienen dan vrouwen ook al hebben ze hetzelfde beroep?",
+       "opinievraag"
+      ],
+      [
+       "Kan je van een robot houden?",
+       "filosofische vraag"
+      ],
+      [
+       "Hoe werkt elektriciteit?",
+       "feitelijke vraag"
+      ],
+      [
+       "Hoeveel zandkorrels liggen er in Scheveningen?",
+       "feitelijke vraag"
+      ],
+      [
+       "Wat eten we vanavond?",
+       "feitelijke vraag"
+      ]
+     ],
+     "bk": "Opdracht 1"
+    },
+    {
+     "k": "sort",
+     "q": "Welke soort vraag is dit?",
+     "cats": [
+      "feitelijke vraag",
+      "opinievraag",
+      "filosofische vraag",
+      "bovennatuurlijke vraag"
+     ],
+     "items": [
+      [
+       "Hoeveel pootjes heeft een mier?",
+       "feitelijke vraag"
+      ],
+      [
+       "Wat vind je van Rob Jetten?",
+       "opinievraag"
+      ],
+      [
+       "Wat is eerlijkheid?",
+       "filosofische vraag"
+      ],
+      [
+       "Bestaat God (of goden)?",
+       "bovennatuurlijke vraag"
+      ],
+      [
+       "Is er een hiernamaals of leven na de dood?",
+       "bovennatuurlijke vraag"
+      ],
+      [
+       "Wat is geluk?",
+       "filosofische vraag"
+      ],
+      [
+       "Hoe is het universum precies ontstaan: was er een schepper, of niet?",
+       "bovennatuurlijke vraag"
+      ]
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "mc",
+     "q": "Welke soort vraag is: ‘Mag je vrienden zijn met je leraren?’",
+     "opts": [
+      "feitelijke vraag",
+      "opinievraag",
+      "filosofische vraag",
+      "bovennatuurlijke vraag"
+     ],
+     "a": 1,
+     "x": "Op het blad is dit in rood verbeterd naar mening.",
+     "check": true,
+     "bk": "Opdracht 1, vraag 4"
+    },
+    {
+     "k": "mc",
+     "q": "Welke soort vraag is: ‘Als mijn hond deze appel in een andere kleur ziet dan ik, kunnen we dan wel zeggen dat deze appel groen van zichzelf is?’",
+     "opts": [
+      "feitelijke vraag",
+      "opinievraag",
+      "filosofische vraag",
+      "bovennatuurlijke vraag"
+     ],
+     "a": 2,
+     "check": true,
+     "bk": "Opdracht 1, vraag 14"
+    },
+    {
+     "k": "open",
+     "q": "Wat is kenmerkend voor een filosofische vraag? Noem er drie dingen van.",
+     "need": 3,
+     "pts": [
+      "Je kunt het antwoord niet opzoeken of meten, en het gaat ook niet om een mening.",
+      "Ze gaat vaak over ideeën die niet waarneembaar zijn.",
+      "Er is niet één vaststaand antwoord: er zijn meerdere antwoorden mogelijk.",
+      "Je behandelt de vraag door te redeneren."
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "open",
+     "q": "Wat is het verschil tussen een filosofische en een bovennatuurlijke vraag?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "Een filosofische vraag behandel je door te redeneren (bijvoorbeeld over een idee als gelijkheid).",
+      "Een bovennatuurlijke vraag gaat over dingen buiten de natuurlijke wereld, die je niet kunt meten, zien of bewijzen; het antwoord hangt meestal samen met wat iemand gelooft."
+     ],
+     "bk": "reader blz. 2"
+    },
+    {
+     "k": "open",
+     "q": "Waarom is ‘Wat is gelijkheid?’ een filosofische vraag en ‘Denk jij dat iedereen gelijke rechten moet hebben?’ een opinievraag?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "‘Wat is gelijkheid?’ gaat over een idee dat je niet kunt opzoeken of meten, en dat je door redeneren behandelt.",
+      "De tweede vraag vraagt wat jij ervan vindt: je mening."
+     ],
+     "bk": "Opdracht 1"
+    }
+   ]
+  },
+  {
+   "id": "extra",
+   "nav": "Goede vragen",
+   "title": "Vragen stellen - extra",
+   "pages": "reader blz. 4",
+   "bronTitle": "Reader blz. 4",
+   "bron": [
+    {
+     "src": "bronnen/extra.jpg",
+     "cap": "Reader blz. 4: Vragen stellen - extra"
+    }
+   ],
+   "n": 10,
+   "doelen": [
+    "Je weet dat je met elk vraagwoord filosofische én niet-filosofische vragen kunt stellen.",
+    "Je kunt bij een grote vraag nadenken over eigenschappen, onderdelen en relaties."
+   ],
+   "kern": [
+    "In de filosofie onderzoeken we moeilijke vragen, en moeilijke vragen betekenen vaak ook moeilijke antwoorden. Omdat we niet zomaar kunnen zeggen wat geluk is, is het zoeken naar dit antwoord heel belangrijk. **Een échte filosoof kan daarom vooral goede vragen stellen!**",
+    "**Vraagwoorden**: wie, wat, welk(e), wat voor, waar, wanneer, waarmee, hoe, waarom, hoeveel. Al deze woorden proberen iets specifieks uit te vinden. **Je kan met elk vraagwoord zowel filosofische als niet filosofische vragen stellen**: Hoeveel dierensoorten bestaan er? / Hoeveel vrijheid moeten mensen hebben? Wanneer is het zomer? / Wanneer ben je verliefd?",
+    "Wat maakt een goede filosofische vraag? Het gaat dus niet per se om **hoe** je iets vraagt, maar **waar** je naar vraagt.",
+    "Voorbeeld “Wanneer ben je verliefd?” **Eigenschappen**: “wat is een eigenschap van verliefd zijn?” Het is een goed gevoel over iemand, het maakt je blij, het is soms moeilijk.",
+    "**Onderdelen**: “waaruit bestaat verliefdheid?” Je kan iemand heel grappig vinden, je kan iemand knap vinden, je wil graag bij die persoon zijn.",
+    "**Relaties**: “waarmee is verliefdheid verbonden?” Het heeft met andere mensen te maken, het heeft met je gevoelens te maken, het kan andere gevoelens opbrengen zoals nerveus zijn of jaloezie.",
+    "Als je zo een grote vraag wil onderzoeken, kan je nadenken over **eigenschappen, onderdelen en relaties** om je te helpen deze moeilijke antwoorden te zoeken."
+   ],
+   "let": [
+    "Het **vraagwoord** bepaalt niet of een vraag filosofisch is: ‘Hoeveel dierensoorten…’ is feitelijk, ‘Hoeveel vrijheid…’ is filosofisch.",
+    "**Eigenschap** = hoe is het? **Onderdeel** = waaruit bestaat het? **Relatie** = waarmee is het verbonden?"
+   ],
+   "beg": [
+    [
+     "eigenschappen",
+     "Bij een grote vraag: wat is een eigenschap van het onderwerp? (‘wat is een eigenschap van verliefd zijn?’)"
+    ],
+    [
+     "onderdelen",
+     "Bij een grote vraag: waaruit bestaat het onderwerp? (‘waaruit bestaat verliefdheid?’)"
+    ],
+    [
+     "relaties",
+     "Bij een grote vraag: waarmee is het onderwerp verbonden? (‘waarmee is verliefdheid verbonden?’)"
+    ]
+   ],
+   "qs": [
+    {
+     "k": "mc",
+     "q": "Wat kan een échte filosoof volgens de reader vooral goed?",
+     "opts": [
+      "goede vragen stellen",
+      "de juiste antwoorden opzoeken",
+      "zijn mening verdedigen",
+      "dingen meten"
+     ],
+     "a": 0,
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "tf",
+     "q": "Met het vraagwoord ‘hoeveel’ kun je alleen feitelijke vragen stellen.",
+     "a": false,
+     "x": "Met elk vraagwoord kun je filosofische én niet-filosofische vragen stellen: ‘Hoeveel vrijheid moeten mensen hebben?’ is filosofisch.",
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "sort",
+     "q": "Filosofisch of niet filosofisch?",
+     "cats": [
+      "filosofisch",
+      "niet filosofisch"
+     ],
+     "items": [
+      [
+       "Hoeveel dierensoorten bestaan er?",
+       "niet filosofisch"
+      ],
+      [
+       "Hoeveel vrijheid moeten mensen hebben?",
+       "filosofisch"
+      ],
+      [
+       "Wanneer is het zomer?",
+       "niet filosofisch"
+      ],
+      [
+       "Wanneer ben je verliefd?",
+       "filosofisch"
+      ]
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "mc",
+     "q": "Wat maakt een goede filosofische vraag?",
+     "opts": [
+      "niet per se hoe je iets vraagt, maar waar je naar vraagt",
+      "dat je het vraagwoord ‘waarom’ gebruikt",
+      "dat de vraag heel lang is",
+      "dat iedereen hetzelfde antwoord geeft"
+     ],
+     "a": 0,
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "pick",
+     "q": "Waarover kun je nadenken als je een grote vraag wil onderzoeken?",
+     "opts": [
+      "eigenschappen",
+      "onderdelen",
+      "relaties",
+      "meningen",
+      "feiten"
+     ],
+     "ok": [
+      "eigenschappen",
+      "onderdelen",
+      "relaties"
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "fill",
+     "q": "‘Wanneer ben je verliefd?’ Is dit een eigenschap, onderdeel of relatie?",
+     "opts": [
+      "eigenschap",
+      "onderdeel",
+      "relatie"
+     ],
+     "items": [
+      [
+       "Het is een goed gevoel over iemand.",
+       "eigenschap"
+      ],
+      [
+       "Het maakt je blij.",
+       "eigenschap"
+      ],
+      [
+       "Het is soms moeilijk.",
+       "eigenschap"
+      ],
+      [
+       "Je kan iemand heel grappig vinden.",
+       "onderdeel"
+      ],
+      [
+       "Je kan iemand knap vinden.",
+       "onderdeel"
+      ],
+      [
+       "Je wil graag bij die persoon zijn.",
+       "onderdeel"
+      ],
+      [
+       "Het heeft met andere mensen te maken.",
+       "relatie"
+      ],
+      [
+       "Het heeft met je gevoelens te maken.",
+       "relatie"
+      ],
+      [
+       "Het kan andere gevoelens opbrengen zoals nerveus zijn of jaloezie.",
+       "relatie"
+      ]
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "fill",
+     "q": "Welke vraag hoort bij welk hulpmiddel?",
+     "opts": [
+      "eigenschap",
+      "onderdeel",
+      "relatie"
+     ],
+     "items": [
+      [
+       "Wat is een eigenschap van verliefd zijn?",
+       "eigenschap"
+      ],
+      [
+       "Waaruit bestaat verliefdheid?",
+       "onderdeel"
+      ],
+      [
+       "Waarmee is verliefdheid verbonden?",
+       "relatie"
+      ]
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "fill",
+     "q": "Je onderzoekt de vraag ‘Wat is vriendschap?’. Hoort deze vraag bij eigenschappen, onderdelen of relaties?",
+     "opts": [
+      "eigenschap",
+      "onderdeel",
+      "relatie"
+     ],
+     "check": true,
+     "items": [
+      [
+       "Waaruit bestaat vriendschap?",
+       "onderdeel"
+      ],
+      [
+       "Waarmee is vriendschap verbonden?",
+       "relatie"
+      ],
+      [
+       "Wat is een eigenschap van vriendschap?",
+       "eigenschap"
+      ]
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "open",
+     "q": "Je wilt de grote vraag ‘Wat is geluk?’ onderzoeken. Hoe kun je dat aanpakken volgens de reader?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "Nadenken over eigenschappen, onderdelen en relaties van geluk.",
+      "Bijvoorbeeld: wat is een eigenschap van geluk, waaruit bestaat geluk, waarmee is geluk verbonden?"
+     ],
+     "bk": "reader blz. 4"
+    },
+    {
+     "k": "open",
+     "q": "Waarom is het zoeken naar een antwoord op ‘Wat is geluk?’ heel belangrijk, ook al is het moeilijk?",
+     "need": 1,
+     "pts": [
+      "Omdat we niet zomaar kunnen zeggen wat geluk is: moeilijke vragen betekenen vaak ook moeilijke antwoorden."
+     ],
+     "bk": "reader blz. 4"
+    }
+   ]
+  },
+  {
+   "id": "voor",
+   "nav": "Aannames",
+   "title": "Vooronderstellingen (aannames)",
+   "pages": "reader blz. 6-7",
+   "bronTitle": "Reader blz. 6 en opdrachten 2-3",
+   "bron": [
+    {
+     "src": "bronnen/voor.jpg",
+     "cap": "Reader blz. 6: Vooronderstellingen"
+    },
+    {
+     "src": "bronnen/op2.jpg",
+     "cap": "Opdracht 2: vooronderstellingen"
+    },
+    {
+     "src": "bronnen/op3.jpg",
+     "cap": "Opdracht 3: verdiepingsvragen"
+    }
+   ],
+   "n": 12,
+   "doelen": [
+    "Je kunt uitleggen wat een vooronderstelling is.",
+    "Je kunt de vooronderstellingen in een uitspraak of vraag benoemen."
+   ],
+   "kern": [
+    "Een **vooronderstelling** is iets waar je vanuit gaat wanneer je iets zegt. Je neemt dan iets aan, zonder dat je dit uitspreekt. Deze vooronderstelling kan **goed of fout** zijn. Vooronderstelling = iets waar je vanuit gaat = **aanname**.",
+    "Een docent zegt: “Tegenwoordig zijn alle brugklassers verslaafd aan hun telefoon”. De docent gaat ervan uit: dat een telefoon iets is waar je verslaafd aan kan zijn; dat alle brugklassers een telefoon hebben; dat er een tijd was dat brugklassers niet verslaafd waren aan hun telefoon; (moeilijker:) dat een telefoon iets is dat je kan bezitten.",
+    "“Willen jullie ook een kop lekkere koffie?” Vooronderstelling: dat jullie koffie lekker vinden; dat koffie iets is dat je lekker kan vinden; dat ‘jullie’ iets kunnen willen.",
+    "(Moeilijker) “Vrouwen kunnen minder goed beslissingen nemen dan mannen, omdat ze zich laten leiden door hun emoties.” Vooronderstelling: dat je niet goed beslissingen kan nemen op basis van emoties; dat het mogelijk is beslissingen te nemen zonder je te laten leiden door emoties.",
+    "**Extra: prealabele vragen.** Soms zit er een aanname in de vraag. Je moet dan eerst een andere vraag stellen, voordat je de daadwerkelijke vraag kunt beantwoorden: de **prealabele vraag**. “Waarom vertrouwen mensen elkaar?” Prealabele vragen: Wat is vertrouwen? Vertrouwen mensen elkaar? “Is de mens een sociaal wezen?” Prealabele vraag: Wat is sociaal?"
+   ],
+   "let": [
+    "Schrijf een vooronderstelling op als **‘dat …’**: het is iets wat **niet** letterlijk wordt gezegd, maar wel wordt aangenomen.",
+    "Een aanname is geen feit: hij kan **goed of fout** zijn.",
+    "Vraag je af: **wat moet waar zijn** om deze zin of vraag te kunnen zeggen?"
+   ],
+   "beg": [
+    [
+     "vooronderstelling",
+     "Iets waar je vanuit gaat wanneer je iets zegt, zonder dat je dit uitspreekt (ander woord: aanname)."
+    ],
+    [
+     "prealabele vraag",
+     "Een vraag die je eerst moet stellen, voordat je de daadwerkelijke vraag kunt beantwoorden."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "tf",
+     "q": "Een vooronderstelling is altijd waar.",
+     "a": false,
+     "x": "Een vooronderstelling kan goed of fout zijn.",
+     "bk": "reader blz. 6"
+    },
+    {
+     "k": "mc",
+     "q": "Welk ander woord betekent hetzelfde als vooronderstelling?",
+     "opts": [
+      "aanname",
+      "mening",
+      "feit",
+      "vraag"
+     ],
+     "a": 0,
+     "bk": "reader blz. 6"
+    },
+    {
+     "k": "pick",
+     "q": "“Tegenwoordig zijn alle brugklassers verslaafd aan hun telefoon.” Welke aannames doet de docent?",
+     "opts": [
+      "dat een telefoon iets is waar je verslaafd aan kan zijn",
+      "dat alle brugklassers een telefoon hebben",
+      "dat er een tijd was dat brugklassers niet verslaafd waren aan hun telefoon",
+      "dat telefoons verboden moeten worden",
+      "dat de docent zelf geen telefoon heeft"
+     ],
+     "ok": [
+      "dat een telefoon iets is waar je verslaafd aan kan zijn",
+      "dat alle brugklassers een telefoon hebben",
+      "dat er een tijd was dat brugklassers niet verslaafd waren aan hun telefoon"
+     ],
+     "bk": "reader blz. 6"
+    },
+    {
+     "k": "pick",
+     "q": "“Willen jullie ook een kop lekkere koffie?” Welke vooronderstellingen zitten hierin?",
+     "opts": [
+      "dat jullie koffie lekker vinden",
+      "dat koffie iets is dat je lekker kan vinden",
+      "dat ‘jullie’ iets kunnen willen",
+      "dat koffie ongezond is",
+      "dat er geen thee meer is"
+     ],
+     "ok": [
+      "dat jullie koffie lekker vinden",
+      "dat koffie iets is dat je lekker kan vinden",
+      "dat ‘jullie’ iets kunnen willen"
+     ],
+     "bk": "reader blz. 6"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstellingen op: “Sla jij je zusje nog steeds?”",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "dat je een zusje hebt",
+      "dat je je zusje ooit sloeg"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstelling op: “Wanneer geef jij je verjaardagsfeest?”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat je een verjaardagsfeest geeft"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf een vooronderstelling op: “Meisjes hebben meer aanleg voor wiskunde dan jongens.”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat wiskunde iets is waar je aanleg voor kan hebben"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstelling op: “Roken is slecht, want het is ongezond.”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat iets wat ongezond is, slecht is"
+     ],
+     "x": "Op het blad staat ook: dat roken iets is wat je kan doen.",
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstelling op: “Heb je je huiswerk al gemaakt?”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat je huiswerk hebt"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstelling op: “Waar ga jij naartoe op vakantie?”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat je op vakantie gaat"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Schrijf de vooronderstelling op: “Waar heeft u het moordwapen verborgen?”",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "dat u een moord hebt gepleegd (en het wapen hebt verborgen)"
+     ],
+     "bk": "Opdracht 2"
+    },
+    {
+     "k": "open",
+     "q": "Waarom zijn aannames anders dan feiten?",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "Van een aanname weet je niet zeker of hij klopt: hij kan goed of fout zijn."
+     ],
+     "bk": "Opdracht 3"
+    },
+    {
+     "k": "open",
+     "q": "Waarom moet je voorzichtig zijn met het doen van aannames?",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "Een aanname kan fout zijn, en dan kun je een verkeerde conclusie trekken."
+     ],
+     "bk": "Opdracht 3"
+    },
+    {
+     "k": "open",
+     "q": "Wat doen filosofen met aannames?",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "Ze stellen er vragen over en laten je eraan twijfelen, om te onderzoeken of ze wel kloppen."
+     ],
+     "bk": "Opdracht 3"
+    },
+    {
+     "k": "mc",
+     "q": "Welke prealabele vraag moet je eerst stellen bij: ‘Is de mens een sociaal wezen?’",
+     "opts": [
+      "Wat is sociaal?",
+      "Hoeveel mensen zijn er?",
+      "Vind jij mensen aardig?"
+     ],
+     "a": 0,
+     "bk": "reader blz. 6"
+    },
+    {
+     "k": "pick",
+     "q": "Welke twee prealabele vragen horen bij: ‘Waarom vertrouwen mensen elkaar?’",
+     "opts": [
+      "Wat is vertrouwen?",
+      "Vertrouwen mensen elkaar?",
+      "Hoeveel mensen vertrouw jij?",
+      "Wanneer is vertrouwen uitgevonden?"
+     ],
+     "ok": [
+      "Wat is vertrouwen?",
+      "Vertrouwen mensen elkaar?"
+     ],
+     "bk": "reader blz. 6"
+    }
+   ]
+  },
+  {
+   "id": "hist",
+   "nav": "Hist. context",
+   "title": "Historische context",
+   "pages": "reader blz. 8",
+   "bronTitle": "Reader blz. 8",
+   "bron": [
+    {
+     "src": "bronnen/hist.jpg",
+     "cap": "Reader blz. 8: Historische context algemeen"
+    }
+   ],
+   "n": 10,
+   "doelen": [
+    "Je kunt uitleggen wat historische context is en waarom je die nodig hebt.",
+    "Je kent de vragen waarmee je de historische context van een persoon bepaalt."
+   ],
+   "kern": [
+    "Met **historisch** bedoelen wij iets dat in het verleden ligt, meestal een **‘ver verleden’** (de tijd van de Grieken en Romeinen) of **ingrijpende gebeurtenissen** (de tweede wereldoorlog).",
+    "Met **context** [contextere = **samenweven**] bedoelen wij alles wat te maken heeft met datgene waar wij over praten: de situatie of de omstandigheden die belangrijk zijn. De context gebruiken wij vaak **om iets beter te begrijpen**.",
+    "De **historische context** is de tijd en omgeving die het denken, de keuzes en de daden van een individu hebben gevormd. Je kunt kijken naar de **politieke, economische, sociale, culturele en religieuze** omstandigheden waarin een persoon leefde.",
+    "Om een historisch persoon écht te begrijpen, mag je diegene **niet beoordelen met de normen en waarden van nu**: je moet kijken naar wat in hun eigen tijd normaal was. Bedenk ook wat er toen allemaal **niet** was: tijdens het leven van Socrates was er nog geen Christendom of Google.",
+    "Vragen om de historische context te bepalen: 1 Waar en wanneer leefde deze persoon? 2 Wat zijn kenmerken van deze tijd en plaats? (dagelijks leven, wie aan de macht was, wonen, kleding, werk, school, verschillen tussen mannen en vrouwen) 3 Welke belangrijke gebeurtenissen vonden plaats in deze tijd? 4 Welke invloed zouden deze gebeurtenissen kunnen hebben op het denken van de persoon? 5 Wat is de afkomst van deze persoon? (rijke/arme ouders, geloof, cultuur) 6 Wat was er niet in de tijd/plaats waarin deze persoon leefde?"
+   ],
+   "fig": [
+    [
+     "fig/avocado.jpg",
+     "Kern en context: de context zit om de kern heen, en helpt je de kern te begrijpen."
+    ]
+   ],
+   "let": [
+    "Beoordeel een persoon **niet met de normen van nu**, maar kijk wat in die tijd normaal was.",
+    "Vergeet vraag 6 niet: ook wat er toen **niet** was hoort bij de context (geen Christendom, geen Google)."
+   ],
+   "beg": [
+    [
+     "historische context",
+     "De tijd en omgeving die het denken, de keuzes en de daden van een individu hebben gevormd."
+    ],
+    [
+     "context",
+     "Alles wat te maken heeft met datgene waar wij over praten: de situatie of omstandigheden (contextere = samenweven)."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "pick",
+     "q": "Naar welke omstandigheden kun je kijken bij de historische context?",
+     "opts": [
+      "politieke",
+      "economische",
+      "sociale",
+      "culturele",
+      "religieuze",
+      "digitale"
+     ],
+     "ok": [
+      "politieke",
+      "economische",
+      "sociale",
+      "culturele",
+      "religieuze"
+     ],
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "open",
+     "q": "Waarom mag je een historisch persoon niet beoordelen met de normen en waarden van nu?",
+     "need": 1,
+     "pts": [
+      "Om iemand écht te begrijpen, moet je kijken naar wat in hun eigen tijd normaal was."
+     ],
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "pick",
+     "q": "Welke vragen helpen om de historische context van een persoon te bepalen?",
+     "opts": [
+      "Waar en wanneer leefde deze persoon?",
+      "Welke belangrijke gebeurtenissen vonden plaats in deze tijd?",
+      "Wat is de afkomst van deze persoon?",
+      "Wat was er niet in de tijd/plaats waarin deze persoon leefde?",
+      "Wat is jouw mening over deze persoon?"
+     ],
+     "ok": [
+      "Waar en wanneer leefde deze persoon?",
+      "Welke belangrijke gebeurtenissen vonden plaats in deze tijd?",
+      "Wat is de afkomst van deze persoon?",
+      "Wat was er niet in de tijd/plaats waarin deze persoon leefde?"
+     ],
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "open",
+     "q": "Leg met de avocado uit wat kern en context met elkaar te maken hebben.",
+     "img": "fig/avocado.jpg",
+     "need": 1,
+     "check": true,
+     "pts": [
+      "De kern (waar het om gaat) zit in de context (de omgeving, de omstandigheden); de context helpt je de kern beter te begrijpen."
+     ],
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "mc",
+     "q": "Wat betekent het Latijnse ‘contextere’?",
+     "opts": [
+      "samenweven",
+      "terugkijken",
+      "begrijpen",
+      "verleden"
+     ],
+     "a": 0,
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "mc",
+     "q": "Waarvoor gebruiken wij de context vaak?",
+     "opts": [
+      "om iets beter te begrijpen",
+      "om iemand te beoordelen",
+      "om feiten op te zoeken"
+     ],
+     "a": 0,
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "open",
+     "q": "Wat is de historische context? Geef de omschrijving.",
+     "need": 1,
+     "pts": [
+      "De tijd en omgeving die het denken, de keuzes en de daden van een individu hebben gevormd."
+     ],
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "mc",
+     "q": "Wat bedoelen wij meestal met ‘historisch’?",
+     "opts": [
+      "een ver verleden of ingrijpende gebeurtenissen",
+      "alles wat gisteren gebeurde",
+      "iets wat in de toekomst gebeurt"
+     ],
+     "a": 0,
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "mc",
+     "q": "Wat was er tijdens het leven van Socrates nog niet?",
+     "opts": [
+      "het Christendom en Google",
+      "democratie",
+      "oorlog"
+     ],
+     "a": 0,
+     "bk": "reader blz. 8"
+    },
+    {
+     "k": "fill",
+     "q": "Bij welke vraag over de historische context hoort dit?",
+     "opts": [
+      "Wat zijn kenmerken van deze tijd en plaats?",
+      "Wat is de afkomst van deze persoon?",
+      "Wat was er niet in deze tijd/plaats?"
+     ],
+     "items": [
+      [
+       "Hoe kleedden mensen zich?",
+       "Wat zijn kenmerken van deze tijd en plaats?"
+      ],
+      [
+       "Wie was er aan de macht?",
+       "Wat zijn kenmerken van deze tijd en plaats?"
+      ],
+      [
+       "Had hij rijke of arme ouders?",
+       "Wat is de afkomst van deze persoon?"
+      ],
+      [
+       "Welk geloof had zijn familie?",
+       "Wat is de afkomst van deze persoon?"
+      ],
+      [
+       "Bestond Google al?",
+       "Wat was er niet in deze tijd/plaats?"
+      ]
+     ],
+     "bk": "reader blz. 8"
+    }
+   ]
+  },
+  {
+   "id": "athene",
+   "nav": "Context Socrates",
+   "title": "Historische context Socrates",
+   "pages": "reader blz. 9",
+   "bronTitle": "Reader blz. 9",
+   "bron": [
+    {
+     "src": "bronnen/histb.jpg",
+     "cap": "Reader blz. 9: Historische context Socrates"
+    },
+    {
+     "src": "bronnen/soc.jpg",
+     "cap": "Reader blz. 9: Socrates"
+    }
+   ],
+   "n": 12,
+   "doelen": [
+    "Je kent de belangrijkste kenmerken van de tijd en plaats waarin Socrates leefde.",
+    "Je kunt uitleggen hoe die context zijn leven en zijn veroordeling beïnvloedde."
+   ],
+   "kern": [
+    "Socrates leefde van **470 tot 399 voor Christus, in Athene** in Griekenland, in de tijd van de Grieken en Romeinen.",
+    "**Athene** werd een rijke en machtige stad na haar belangrijke rol in de overwinning van de **Perzische oorlog**. Athene was beroemd om haar **handel** met andere landen en was een van de eerste steden met een **democratie**: burgers beslisten via de **volksvergadering** zelf mee.",
+    "De volksvergadering vond plaats op de **Agora**, een centraal gelegen marktplaats. Socrates was daar regelmatig te vinden om mensen lastig te vallen met zijn ingewikkelde vragen.",
+    "**Man en vrouw waren niet gelijk**: vrouwen in Athene mochten niet naar school, niet aan sport doen en niet meepraten met de mannen. Vrouwen uit rijkere families mochten niet eens alleen over straat. Men dacht dat alleen mannen wijs konden zijn. Enkele vrouwen werden ondanks de tegenwerking toch filosofen (Theano, Aspasia, Hipparchia en Hypatia). **Socrates steunde de vrouwen**: “aanleg is gelijk over beide geslachten verdeeld”. In **Sparta** waren vrouwen juist geschoold en relatief vrij.",
+    "**Peloponnesische Oorlog** (431-404 v.Chr.): een gevolg van het jarenlange wederzijdse **wantrouwen tussen Athene en Sparta**, deels door een verschil in cultuur, dat zich uitte in de opvoeding. Socrates vocht mee en schijnt erg moedig te zijn geweest.",
+    "Tijdens de oorlog ging het minder goed met Athene: door een **pestepidemie** verloor Athene naar schatting een kwart van zijn bevolking. Aan het eind van de oorlog kwamen **Dertig Tirannen** aan de macht: tijdelijk **geen democratie** meer. Socrates had enkele van de Tirannen onderwezen, een **mogelijke reden voor zijn veroordeling** tot de dood."
+   ],
+   "let": [
+    "**Athene en Sparta verschilden**: in Athene hadden vrouwen weinig vrijheid, in Sparta waren ze geschoold en relatief vrij.",
+    "De democratie was er **tijdelijk niet** onder de Dertig Tirannen, aan het eind van de oorlog.",
+    "Socrates had enkele **Tirannen onderwezen**: dat kan meegespeeld hebben bij zijn veroordeling."
+   ],
+   "beg": [
+    [
+     "democratie",
+     "Een bestuursvorm waarbij burgers (in Athene via de volksvergadering) zelf meebeslissen."
+    ],
+    [
+     "Agora",
+     "Een centraal gelegen marktplaats in Athene, waar de volksvergadering plaatsvond."
+    ],
+    [
+     "Peloponnesische Oorlog",
+     "De oorlog tussen Athene en Sparta (431-404 v.Chr.)."
+    ],
+    [
+     "Dertig Tirannen",
+     "Kwamen aan het eind van de Peloponnesische Oorlog aan de macht in Athene, waardoor er tijdelijk geen democratie meer was."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "mc",
+     "q": "Waar en wanneer leefde Socrates?",
+     "opts": [
+      "in Athene, van 470 tot 399 voor Christus",
+      "in Sparta, van 470 tot 399 voor Christus",
+      "in Athene, van 399 tot 470 na Christus",
+      "in Ile-Ife, rond 500 voor Christus"
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Waardoor werd Athene een rijke en machtige stad?",
+     "opts": [
+      "door haar belangrijke rol in de overwinning van de Perzische oorlog",
+      "door de Peloponnesische Oorlog te winnen",
+      "door de Dertig Tirannen"
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Wat gebeurde er op de Agora?",
+     "opts": [
+      "Daar vond de volksvergadering plaats, op de centrale marktplaats.",
+      "Daar werden soldaten opgeleid.",
+      "Daar woonden de Dertig Tirannen."
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Wat is democratie in het Athene van Socrates?",
+     "need": 1,
+     "pts": [
+      "Burgers beslisten via de volksvergadering zelf mee."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "sort",
+     "q": "Athene of Sparta?",
+     "cats": [
+      "Athene",
+      "Sparta"
+     ],
+     "items": [
+      [
+       "vrouwen waren juist geschoold en relatief vrij",
+       "Sparta"
+      ],
+      [
+       "een van de eerste steden met een democratie",
+       "Athene"
+      ],
+      [
+       "vrouwen mochten niet naar school",
+       "Athene"
+      ],
+      [
+       "de Agora",
+       "Athene"
+      ],
+      [
+       "beroemd om de handel met andere landen",
+       "Athene"
+      ],
+      [
+       "vrouwen uit rijkere families mochten niet alleen over straat",
+       "Athene"
+      ]
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "pick",
+     "q": "Wat mochten vrouwen in Athene niet?",
+     "opts": [
+      "naar school",
+      "aan sport doen",
+      "meepraten met de mannen",
+      "koken",
+      "voor de kinderen zorgen"
+     ],
+     "ok": [
+      "naar school",
+      "aan sport doen",
+      "meepraten met de mannen"
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Hoe dacht Socrates over vrouwen?",
+     "opts": [
+      "Hij steunde de vrouwen: aanleg is gelijk over beide geslachten verdeeld.",
+      "Hij vond dat alleen mannen wijs konden zijn.",
+      "Hij vond dat vrouwen niet mochten meepraten."
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Wat was een oorzaak van de Peloponnesische Oorlog?",
+     "opts": [
+      "jarenlang wederzijds wantrouwen tussen Athene en Sparta",
+      "de pestepidemie",
+      "de veroordeling van Socrates"
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Waarop was het wantrouwen tussen Athene en Sparta deels gebaseerd?",
+     "opts": [
+      "op een verschil in cultuur, dat zich uitte in de opvoeding",
+      "op een verschil in geloof",
+      "op een ruzie over de Agora"
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "order",
+     "q": "Zet in de goede volgorde.",
+     "check": true,
+     "items": [
+      "Athene wordt rijk en machtig na de overwinning in de Perzische oorlog.",
+      "De Peloponnesische Oorlog tussen Athene en Sparta begint.",
+      "Een pestepidemie treft Athene tijdens de oorlog.",
+      "Aan het eind van de oorlog komen de Dertig Tirannen aan de macht.",
+      "Socrates wordt ter dood veroordeeld."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Wat gebeurde er met Athene tijdens de oorlog? Noem twee dingen.",
+     "need": 2,
+     "pts": [
+      "Een pestepidemie: Athene verloor naar schatting een kwart van zijn bevolking.",
+      "Dertig Tirannen kwamen aan de macht, waardoor er tijdelijk geen democratie meer was."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Wat zou een mogelijke reden zijn voor de veroordeling van Socrates die met de Dertig Tirannen te maken heeft?",
+     "need": 1,
+     "pts": [
+      "Socrates had enkele van de Tirannen onderwezen."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "tf",
+     "q": "Socrates vocht mee in de Peloponnesische Oorlog.",
+     "a": true,
+     "x": "Hij vocht mee en schijnt erg moedig te zijn geweest.",
+     "bk": "reader blz. 9"
+    }
+   ]
+  },
+  {
+   "id": "soc",
+   "nav": "Socrates",
+   "title": "Socrates: wie was hij en hoe vroeg hij door?",
+   "pages": "reader blz. 9-11",
+   "bronTitle": "Reader: Socrates en Lysis",
+   "bron": [
+    {
+     "src": "bronnen/soc.jpg",
+     "cap": "Reader blz. 9: Socrates"
+    },
+    {
+     "src": "bronnen/dialoog.jpg",
+     "cap": "Reader: Vragen stellen als Socrates"
+    },
+    {
+     "src": "bronnen/lysis1.jpg",
+     "cap": "Primaire tekst Plato: Lysis (1)"
+    },
+    {
+     "src": "bronnen/lysis2.jpg",
+     "cap": "Primaire tekst Plato: Lysis (2)"
+    }
+   ],
+   "n": 12,
+   "doelen": [
+    "Je kunt vertellen wie Socrates was, hoe hij filosofeerde en waarom hij ter dood werd veroordeeld.",
+    "Je kunt uitleggen hoe je vragen stelt als Socrates en dat herkennen in de Lysis."
+   ],
+   "kern": [
+    "Socrates wordt gezien als **de eerste grote filosoof in de westerse filosofie**. Hij zag er niet uit als een wijze man met een lange baard en dure kleren: hij liep vaak op **blote voeten**, droeg **simpele kleding** en had volgens overleveringen een nogal lelijk gezicht. Zelf maakte hij daar grapjes over.",
+    "Hij werkte eerst als **beeldhouwer**, het beroep van zijn **vader**. In de filosofie zag hij het beroep van zijn **moeder** terug: zoals een **vroedvrouw** helpt om kinderen te baren, zo hielp hij anderen om **ideeën te baren** (**maieutiek**).",
+    "Socrates **schreef zelf niets op**: alles wat we van hem weten, komt van zijn leerlingen, vooral van **Plato**.",
+    "Hij sprak met iedereen in Athene: politici, handelaars, jonge mensen. **Hij deed alsof hij zelf niets wist** en stelde steeds vragen door, tot bleek dat de ander eigenlijk ook niet precies wist waar hij het over had (bijvoorbeeld over wat ‘moed’ was).",
+    "Veel mensen voelden zich voor gek gezet. Op 70-jarige leeftijd werd hij aangeklaagd: hij zou **de goden van de stad niet vereren** en **de jeugd bederven** met zijn vragen en ideeën. Een jury van gewone Atheense burgers veroordeelde hem **ter dood**: hij stierf liever dan te stoppen met filosoferen.",
+    "**De horzel**: Socrates vergelijkt Athene met een groot, sterk maar traag en suf paard. Zelf is hij een **horzel**: een klein, irritant insect dat het paard prikt om het wakker en actief te houden. De Atheners zijn geneigd hem dood te slaan, maar doen zichzelf daarmee tekort: dan verliezen ze degene die hen scherp houdt.",
+    "**Vragen stellen als Socrates:** I vraag stellen (Waarom eten mensen bananen?) → II uitleg vragen bij een genoemd woord (Wat bedoel je precies met ‘lekker’?) → III vragen naar een ander onderdeel van het antwoord (Kun je kenmerken noemen van iets dat gezond is?) → IV vragen naar een voorbeeld → VI terug naar de hoofdvraag → VII samenvatten en kijken of het klopt.",
+    "**Plato, Lysis (over ouders, vrijheid en kennis):** Socrates vraagt Lysis waarom zijn ouders hem niet laten doen wat hij wil. Lysis zegt eerst: ‘omdat ik nog niet oud genoeg ben’. Door door te vragen (lezen, schrijven en de lier stemmen mag hij wél) ontdekt Lysis zelf de echte reden: **het ligt niet aan zijn leeftijd, maar aan kennis**. Waar je verstand van hebt, laten anderen je je gang gaan. Conclusie: wie **wijs** wordt, is nuttig en goed, en heeft vrienden; als je nog een leraar nodig hebt, kun je geen hoge dunk van jezelf hebben."
+   ],
+   "fig": [
+    [
+     "fig/dialoog.jpg",
+     "Vragen stellen als Socrates."
+    ]
+   ],
+   "let": [
+    "**Vroedvrouw = moeder, beeldhouwer = vader.** Maieutiek: Socrates helpt anderen hun eigen ideeën te ‘baren’; hij geeft ze niet zelf.",
+    "Socrates schreef **zelf niets**: we kennen hem via **Plato**.",
+    "De twee aanklachten: **goden niet vereren** en **de jeugd bederven**.",
+    "In de Lysis geeft Socrates het antwoord niet: hij laat **Lysis het zelf ontdekken** door vragen te stellen."
+   ],
+   "beg": [
+    [
+     "maieutiek",
+     "Anderen helpen om ideeën te baren, zoals een vroedvrouw helpt om kinderen te baren."
+    ],
+    [
+     "horzel",
+     "Klein, irritant insect waarmee Socrates zichzelf vergelijkt: het prikt een log paard om het wakker te houden."
+    ],
+    [
+     "vroedvrouw",
+     "Iemand die helpt om kinderen te baren; het beroep van de moeder van Socrates."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "open",
+     "q": "Leg uit waarom Socrates zichzelf met een vroedvrouw vergelijkt.",
+     "need": 2,
+     "pts": [
+      "Een vroedvrouw helpt om kinderen te baren (het beroep van zijn moeder).",
+      "Zo hielp Socrates anderen om ideeën te baren (maieutiek)."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Hoe weten we wat Socrates dacht?",
+     "opts": [
+      "via zijn leerlingen, vooral Plato",
+      "uit de boeken die hij zelf schreef",
+      "uit de verslagen van de Dertig Tirannen"
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Beschrijf de manier waarop Socrates met mensen praatte.",
+     "need": 2,
+     "pts": [
+      "Hij deed alsof hij zelf niets wist.",
+      "Hij stelde steeds vragen door, tot bleek dat de ander ook niet precies wist waar hij het over had."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "pick",
+     "q": "Waarvan werd Socrates beschuldigd?",
+     "opts": [
+      "hij zou de goden van de stad niet vereren",
+      "hij zou de jeugd bederven",
+      "hij zou geld hebben gestolen",
+      "hij zou de oorlog hebben veroorzaakt"
+     ],
+     "ok": [
+      "hij zou de goden van de stad niet vereren",
+      "hij zou de jeugd bederven"
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Waarom vonden veel Atheners Socrates vervelend?",
+     "need": 1,
+     "pts": [
+      "Ze voelden zich voor gek gezet door zijn vragen, zeker belangrijke Atheners die dachten dat ze veel wisten."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Wat deed Socrates tijdens de rechtszaak?",
+     "opts": [
+      "Hij weigerde zijn manier van leven op te geven: hij stierf liever dan te stoppen met filosoferen.",
+      "Hij beloofde te stoppen met filosoferen.",
+      "Hij vluchtte naar Sparta."
+     ],
+     "a": 0,
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "open",
+     "q": "Leg de vergelijking met de horzel en het paard uit.",
+     "need": 3,
+     "pts": [
+      "De stad Athene is het grote, sterke paard dat traag en suf is geworden.",
+      "Socrates is de horzel: een klein, irritant insect dat het paard prikt.",
+      "Met zijn vragen houdt hij de mensen wakker en scherp; als ze hem doden, doen ze zichzelf tekort."
+     ],
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "order",
+     "q": "Zet de stappen van ‘vragen stellen als Socrates’ in de goede volgorde.",
+     "items": [
+      "Vraag stellen.",
+      "Uitleg vragen bij een genoemd woord.",
+      "Vragen naar een ander onderdeel van het antwoord.",
+      "Vragen naar een voorbeeld.",
+      "Terug naar de hoofdvraag.",
+      "Samenvatten en kijken of het klopt."
+     ],
+     "bk": "reader blz. 11"
+    },
+    {
+     "k": "fill",
+     "q": "Welke stap is dit in het gesprek over bananen?",
+     "opts": [
+      "uitleg vragen bij een genoemd woord",
+      "vragen naar een ander onderdeel van het antwoord",
+      "vragen naar een voorbeeld",
+      "terug naar de hoofdvraag"
+     ],
+     "items": [
+      [
+       "Wat bedoel je precies met ‘lekker’?",
+       "uitleg vragen bij een genoemd woord"
+      ],
+      [
+       "Je zei net ook dat het gezond is. Kun je kenmerken noemen van iets dat gezond is?",
+       "vragen naar een ander onderdeel van het antwoord"
+      ],
+      [
+       "Kun je een voorbeeld geven wanneer mensen een banaan eten?",
+       "vragen naar een voorbeeld"
+      ],
+      [
+       "Waarom eten mensen bananen? (nog een keer)",
+       "terug naar de hoofdvraag"
+      ]
+     ],
+     "bk": "reader blz. 11"
+    },
+    {
+     "k": "tf",
+     "q": "Socrates zag eruit als een wijze man met een lange baard en dure kleren.",
+     "a": false,
+     "x": "Integendeel: hij liep vaak op blote voeten en droeg simpele kleding.",
+     "bk": "reader blz. 9"
+    },
+    {
+     "k": "mc",
+     "q": "Lysis: welke reden geeft Lysis eerst waarom zijn ouders hem niet laten doen wat hij wil?",
+     "opts": [
+      "omdat hij nog niet oud genoeg is",
+      "omdat hij slecht is voor zijn ouders",
+      "omdat zijn ouders niet van hem houden",
+      "omdat hij geen leraren heeft"
+     ],
+     "a": 0,
+     "bk": "Lysis"
+    },
+    {
+     "k": "mc",
+     "q": "Lysis: wat is volgens Socrates de echte reden?",
+     "opts": [
+      "Lysis mist de kennis: het ligt niet aan zijn leeftijd.",
+      "Lysis is te jong.",
+      "Zijn ouders willen niet dat hij gelukkig is.",
+      "Zijn leraren zijn te streng."
+     ],
+     "a": 0,
+     "bk": "Lysis"
+    },
+    {
+     "k": "open",
+     "q": "Lysis: welke dingen mag Lysis wél doen zoals hij wil, en waarom juist die?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "Lezen en schrijven (wat hij wil), en de snaren van de lier bespelen zoals hij wil.",
+      "Omdat hij die dingen begrijpt (er verstand van heeft)."
+     ],
+     "bk": "Lysis"
+    },
+    {
+     "k": "open",
+     "q": "Lysis: welke voorbeelden gebruikt Socrates om te laten zien dat mensen je vertrouwen als je ergens verstand van hebt? Noem er twee.",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "De buurman laat je zijn huishouden regelen als je er meer verstand van hebt.",
+      "Het Atheense volk laat je de staat besturen als je wijs genoeg bent.",
+      "De Perzische koning laat je de soep maken als je beter kunt koken dan zijn zoon."
+     ],
+     "bk": "Lysis"
+    },
+    {
+     "k": "open",
+     "q": "Lysis: hoe herken je de manier van Socrates in dit gesprek?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "Socrates geeft het antwoord niet zelf, maar stelt steeds vragen door.",
+      "Lysis ontdekt zelf dat zijn eerste antwoord (te jong) niet klopt: Socrates helpt hem het idee te ‘baren’ (maieutiek)."
+     ],
+     "bk": "Lysis"
+    },
+    {
+     "k": "tf",
+     "q": "Lysis: aan het eind is Lysis het eens dat je geen hoge dunk van jezelf kunt hebben als je nog niet verstandig bent.",
+     "a": true,
+     "x": "Lysis: ‘Nee, Socrates, dat lijkt me niet.’ Als je een leraar nodig hebt, heb je er nog geen verstand van.",
+     "bk": "Lysis"
+    }
+   ]
+  },
+  {
+   "id": "orun",
+   "nav": "Orunmila",
+   "title": "Historische context Orunmila",
+   "pages": "reader blz. 10",
+   "bronTitle": "Reader blz. 10",
+   "bron": [
+    {
+     "src": "bronnen/orun.jpg",
+     "cap": "Reader blz. 10: Historische context Orunmila"
+    }
+   ],
+   "n": 12,
+   "doelen": [
+    "Je kunt vertellen wie Orunmila was, waar en wanneer hij leefde.",
+    "Je kent de historische context van Orunmila (de Nok, welvaart, klassen, afkomst).",
+    "Je kunt Orunmila en Socrates met elkaar vergelijken."
+   ],
+   "kern": [
+    "Orunmila was geboren in de stad **Ile-Ife rond 500 v. Chr.**, in het huidige **Nigeria**. Hij was een filosoof die hemelse status heeft bereikt en stond bekend als de **“beschermer van wijsheid”**. Hij wordt gezien als **de eerste grote filosoof van Afrika**.",
+    "**Net als Socrates** begon wijsheid voor hem met **het twijfelen aan wat je denkt te weten**.",
+    "In de tijd van Orunmila was er een enorme ontwikkeling in Nigeria, te zien in de sporen die de **Nok** mensen hebben achtergelaten. Zij waren uitgebreid bezig met **landbouw**, gebruikten **ijzeren gereedschap** en maakten veel **kunst**. Dit zorgde voor een **economische en culturele groei** waarin kennis en ideeën uitgewisseld werden.",
+    "De periode van Orunmila was zo welvarend dat er in Nigeria **klassen** ontstonden: **politici, krijgers, kunstenaars en filosofen**.",
+    "Orunmila's **vader was steenhouwer** en zijn **moeder was een soort priester**.",
+    "Orunmila was zelf ook **heel rijk** en kon daardoor **al zijn tijd besteden aan de wijsheid zoeken** en zijn volgelingen onderwijzen. Hij kon met zijn geld een grote familie en zijn volgelingen voorzien van eten en spullen.",
+    "Toen kolonisten Orunmila, die de **“wijsheid van god”** had, leerden kennen, hebben ze een **vertaalfout** gemaakt. Zij dachten dat hij de **“god van wijsheid”** was. Hierdoor werd er heel lang gedacht dat Orunmila een **mythisch figuur** was in plaats van een **echte filosoof**!"
+   ],
+   "fig": [
+    [
+     "fig/nok.jpg",
+     "Orunmila en het gebied van de Nok in Nigeria."
+    ]
+   ],
+   "let": [
+    "**Socrates** = eerste grote filosoof van de **westerse** filosofie; **Orunmila** = eerste grote filosoof van **Afrika**.",
+    "**Vertaalfout**: hij hád de ‘wijsheid van god’, maar kolonisten maakten er de ‘god van wijsheid’ van. Daardoor dacht men lang dat hij een mythisch figuur was.",
+    "Ouders niet verwarren: Orunmila: vader **steenhouwer**, moeder **soort priester**. Socrates: vader **beeldhouwer**, moeder **vroedvrouw**.",
+    "Orunmila was **heel rijk**; Socrates liep op blote voeten in simpele kleding."
+   ],
+   "beg": [
+    [
+     "Nok",
+     "Mensen in Nigeria in de tijd van Orunmila: uitgebreid bezig met landbouw, ijzeren gereedschap en veel kunst."
+    ],
+    [
+     "beschermer van wijsheid",
+     "Waar Orunmila om bekend stond."
+    ],
+    [
+     "Orunmila",
+     "De eerste grote filosoof van Afrika, geboren in Ile-Ife rond 500 v. Chr."
+    ]
+   ],
+   "qs": [
+    {
+     "k": "mc",
+     "q": "Waar en wanneer werd Orunmila geboren?",
+     "opts": [
+      "in Ile-Ife, rond 500 v. Chr., in het huidige Nigeria",
+      "in Athene, rond 470 v. Chr.",
+      "in Ile-Ife, rond 500 na Christus",
+      "in Sparta, rond 500 v. Chr."
+     ],
+     "a": 0,
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "mc",
+     "q": "Waarom staat Orunmila bekend?",
+     "opts": [
+      "als de “beschermer van wijsheid” en de eerste grote filosoof van Afrika",
+      "als de eerste grote filosoof van de westerse filosofie",
+      "als koning van de Nok",
+      "als leraar van Socrates"
+     ],
+     "a": 0,
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "open",
+     "q": "Waarmee begon wijsheid voor Orunmila, net als voor Socrates?",
+     "need": 1,
+     "pts": [
+      "Met het twijfelen aan wat je denkt te weten."
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "pick",
+     "q": "Waarmee waren de Nok mensen uitgebreid bezig?",
+     "opts": [
+      "landbouw",
+      "ijzeren gereedschap gebruiken",
+      "veel kunst maken",
+      "democratie",
+      "schrijven van boeken"
+     ],
+     "ok": [
+      "landbouw",
+      "ijzeren gereedschap gebruiken",
+      "veel kunst maken"
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "open",
+     "q": "Wat was het gevolg van de ontwikkeling van de Nok (landbouw, ijzer, kunst)?",
+     "need": 1,
+     "pts": [
+      "Een economische en culturele groei waarin kennis en ideeën uitgewisseld werden."
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "pick",
+     "q": "Welke klassen ontstonden er in Nigeria in de welvarende periode van Orunmila?",
+     "opts": [
+      "politici",
+      "krijgers",
+      "kunstenaars",
+      "filosofen",
+      "slaven",
+      "handelaars"
+     ],
+     "ok": [
+      "politici",
+      "krijgers",
+      "kunstenaars",
+      "filosofen"
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "mc",
+     "q": "Waardoor ontstonden er in Nigeria klassen?",
+     "opts": [
+      "De periode was zo welvarend.",
+      "Er was een oorlog met de kolonisten.",
+      "Er kwam een pestepidemie.",
+      "Orunmila verdeelde de mensen."
+     ],
+     "a": 0,
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "fill",
+     "q": "Wat was het beroep van de ouders?",
+     "opts": [
+      "steenhouwer",
+      "soort priester",
+      "beeldhouwer",
+      "vroedvrouw"
+     ],
+     "items": [
+      [
+       "vader van Orunmila",
+       "steenhouwer"
+      ],
+      [
+       "moeder van Orunmila",
+       "soort priester"
+      ],
+      [
+       "vader van Socrates",
+       "beeldhouwer"
+      ],
+      [
+       "moeder van Socrates",
+       "vroedvrouw"
+      ]
+     ],
+     "bk": "reader blz. 9-10"
+    },
+    {
+     "k": "open",
+     "q": "Leg uit hoe het kwam dat Orunmila al zijn tijd aan de wijsheid kon besteden.",
+     "need": 2,
+     "pts": [
+      "Hij was zelf heel rijk.",
+      "Daardoor hoefde hij niet te werken: met zijn geld kon hij een grote familie en zijn volgelingen voorzien van eten en spullen."
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "mc",
+     "q": "Welke vertaalfout maakten de kolonisten?",
+     "opts": [
+      "Ze dachten dat hij de “god van wijsheid” was, terwijl hij de “wijsheid van god” had.",
+      "Ze dachten dat hij uit Griekenland kwam.",
+      "Ze vertaalden ‘Nok’ als ‘koning’.",
+      "Ze dachten dat hij een krijger was."
+     ],
+     "a": 0,
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "open",
+     "q": "Wat was het gevolg van de vertaalfout van de kolonisten?",
+     "need": 1,
+     "pts": [
+      "Er werd heel lang gedacht dat Orunmila een mythisch figuur was in plaats van een echte filosoof."
+     ],
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "sort",
+     "q": "Socrates, Orunmila of allebei?",
+     "cats": [
+      "Socrates",
+      "Orunmila",
+      "allebei"
+     ],
+     "items": [
+      [
+       "eerste grote filosoof van de westerse filosofie",
+       "Socrates"
+      ],
+      [
+       "eerste grote filosoof van Afrika",
+       "Orunmila"
+      ],
+      [
+       "wijsheid begon met twijfelen aan wat je denkt te weten",
+       "allebei"
+      ],
+      [
+       "was heel rijk",
+       "Orunmila"
+      ],
+      [
+       "liep op blote voeten in simpele kleding",
+       "Socrates"
+      ],
+      [
+       "geboren in Ile-Ife",
+       "Orunmila"
+      ],
+      [
+       "leefde in Athene",
+       "Socrates"
+      ],
+      [
+       "werd ter dood veroordeeld",
+       "Socrates"
+      ],
+      [
+       "werd lang gezien als mythisch figuur",
+       "Orunmila"
+      ],
+      [
+       "onderwees volgelingen of leerlingen",
+       "allebei"
+      ]
+     ],
+     "check": true,
+     "bk": "reader blz. 9-10"
+    },
+    {
+     "k": "open",
+     "q": "Gebruik de vragen voor historische context: wat zijn kenmerken van de tijd en plaats waarin Orunmila leefde? Noem er drie.",
+     "need": 3,
+     "check": true,
+     "pts": [
+      "Een enorme ontwikkeling in Nigeria (de Nok): landbouw, ijzeren gereedschap en veel kunst.",
+      "Economische en culturele groei: kennis en ideeën werden uitgewisseld.",
+      "Het was zo welvarend dat er klassen ontstonden: politici, krijgers, kunstenaars en filosofen."
+     ],
+     "bk": "reader blz. 8 en 10"
+    },
+    {
+     "k": "open",
+     "q": "Welke invloed kan de historische context gehad hebben op het denken van Orunmila?",
+     "need": 2,
+     "check": true,
+     "pts": [
+      "In een welvarende tijd met groei werden kennis en ideeën uitgewisseld, en er waren filosofen als aparte klasse.",
+      "Door zijn rijkdom kon hij al zijn tijd besteden aan de wijsheid zoeken en volgelingen onderwijzen."
+     ],
+     "bk": "reader blz. 8 en 10"
+    },
+    {
+     "k": "tf",
+     "q": "Orunmila was een mythisch figuur en geen echte filosoof.",
+     "a": false,
+     "x": "Dat dacht men lang door een vertaalfout van kolonisten, maar hij was een echte filosoof.",
+     "bk": "reader blz. 10"
+    },
+    {
+     "k": "mc",
+     "q": "In welk land ligt Ile-Ife tegenwoordig?",
+     "opts": [
+      "Nigeria",
+      "Griekenland",
+      "Egypte",
+      "Ethiopië"
+     ],
+     "a": 0,
+     "bk": "reader blz. 10"
+    }
+   ]
+  }
+ ],
+ "bronnen": {
+  "pages": [
+   {
+    "src": "bronnen/vragen.jpg",
+    "cap": "Reader blz. 2: Vragen stellen en Wat is filosofie?"
+   },
+   {
+    "src": "bronnen/extra.jpg",
+    "cap": "Reader blz. 4: Vragen stellen - extra"
+   },
+   {
+    "src": "bronnen/op1.jpg",
+    "cap": "Opdracht 1: soorten vragen"
+   },
+   {
+    "src": "bronnen/voor.jpg",
+    "cap": "Reader blz. 6: Vooronderstellingen"
+   },
+   {
+    "src": "bronnen/op2.jpg",
+    "cap": "Opdracht 2: vooronderstellingen"
+   },
+   {
+    "src": "bronnen/op3.jpg",
+    "cap": "Opdracht 3: verdiepingsvragen"
+   },
+   {
+    "src": "bronnen/hist.jpg",
+    "cap": "Reader blz. 8: Historische context algemeen"
+   },
+   {
+    "src": "bronnen/soc.jpg",
+    "cap": "Reader blz. 9: Socrates"
+   },
+   {
+    "src": "bronnen/histb.jpg",
+    "cap": "Reader blz. 9: Historische context Socrates"
+   },
+   {
+    "src": "bronnen/orun.jpg",
+    "cap": "Reader blz. 10: Historische context Orunmila"
+   },
+   {
+    "src": "bronnen/dialoog.jpg",
+    "cap": "Reader: Vragen stellen als Socrates"
+   },
+   {
+    "src": "bronnen/lysis1.jpg",
+    "cap": "Primaire tekst Plato: Lysis (1)"
+   },
+   {
+    "src": "bronnen/lysis2.jpg",
+    "cap": "Primaire tekst Plato: Lysis (2)"
+   }
+  ]
+ }
+}

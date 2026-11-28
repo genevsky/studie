@@ -44,6 +44,17 @@ def answer(pg, q, wrong=False):
     elif k == 'formula':
         for w in q['left'] + q['right']: pg.locator(f'#pb [data-w={json.dumps(w, ensure_ascii=False)}]').click()
         pg.click('#fk')
+    elif k == 'map' and q['mode'] == 'name':
+        n = q['a'] if not wrong else [o for o in q['opts'] if o != q['a']][0]
+        pg.locator(f'#pb .opt[data-n={json.dumps(n, ensure_ascii=False)}]').click()
+    elif k == 'map':
+        n = q['a'] if not wrong else [o for o in q['cands'] if o != q['a']][0]
+        P, (x0, y0, x1, y1) = D['map']['pts'][n], q['view']
+        m = pg.locator('#pb .lr-map'); m.scroll_into_view_if_needed(); bb = m.bounding_box()
+        pg.mouse.click(bb['x'] + (P['x'] - x0) / (x1 - x0) * bb['width'], bb['y'] + (P['y'] - y0) / (y1 - y0) * bb['height'])
+    elif k == 'maplab':
+        for i, n in enumerate(q['ids']): pg.select_option(f'#pb select[data-i="{i}"]', n)
+        pg.click('#fk')
     pg.wait_for_selector('#pb .fb')
 
 def _click_opt(pg, text):
@@ -57,7 +68,7 @@ def play(pg, wrong_first=False):
     n, wrong_done = 0, False
     while True:
         q = cur(pg)
-        w = wrong_first and not wrong_done and q['k'] in ('mc', 'tf', 'type', 'calc')
+        w = wrong_first and not wrong_done and q['k'] in ('mc', 'tf', 'type', 'calc', 'map')
         try: answer(pg, q, wrong=w)
         except Exception: print('VRAAG:', json.dumps(q, ensure_ascii=False)[:400]); pg.screenshot(path=f'{OUT}/{tag}-fout.png', full_page=True); raise
         if w: assert pg.locator('#pb .fb.bad').count(), 'geen foutmelding'; wrong_done = True
@@ -93,7 +104,7 @@ with sync_playwright() as p:
     pg.goto(URL); pg.evaluate("location.hash='oef:mix'"); pg.reload(); pg.wait_for_selector('#pb')
     print('herhalen', *play(pg))
     pg.goto(URL); pg.evaluate("location.hash='pw'"); pg.reload(); pg.click('[data-go="pw:go"]'); pg.wait_for_selector('#pb')
-    n, sc = play(pg); print('oefentoets', n, 'vragen, cijfer', sc); assert n == 30 and sc == '10,0'
+    n, sc = play(pg); print('oefentoets', n, 'vragen, cijfer', sc); assert n == D['meta'].get('pwN', 30) and sc == '10,0'
     pg.screenshot(path=f'{OUT}/{tag}-4-toets.png', full_page=True)
     pg.goto(URL); pg.wait_for_timeout(200); pg.screenshot(path=f'{OUT}/{tag}-5-vandaag-na.png', full_page=True)
     b.close()

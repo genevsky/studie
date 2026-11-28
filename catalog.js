@@ -5,5 +5,11 @@ window.CATALOG=[
  ]},
  {vak:"Frans",emoji:"🥐",hue:240,toetsen:[
   {id:"frans-so3",datum:"2026-12-02",instr:"LEREN!!!\n\n* VOCABULAIRE: A, B en E.\n\n* GRAMMAIRE: D.",titel:"SO · Chapitre 2",sub:"Vocabulaire A, B en E · werkwoorden op -er",url:"frans/so-3/index.html"}
+ ]},
+ {vak:"Filosofie",emoji:"🤔",hue:280,toetsen:[
+  {id:"filosofie-pw",datum:"2026-12-04",instr:"Leren voor deze toets:\n\n- Wat is filosofie?\n\n- Soorten vragen\n\n- Vooronderstellingen\n\n- Historische context\n\n- Historische context socrates\n\n- Historische context Orunmila",titel:"Proefwerk · Wat is filosofie?",sub:"Soorten vragen, aannames, Socrates en Orunmila",url:"filosofie/proefwerk/index.html"}
+ ]},
+ {vak:"Aardrijkskunde",emoji:"🌍",hue:170,toetsen:[
+  {id:"aardrijkskunde-so-topo",datum:"2026-12-09",instr:"Je krijgt een schriftelijke overhoring over de topografie van Nederland.\n\nEr worden 25 plaatsen, wateren en gebieden getoetst door middel van meerkeuzevragen.\n\nJe kunt dit oefenen op topografieindeklas.nl > cito100 > nederland",titel:"SO · Topografie Nederland",sub:"100 plekken op de kaart van de docent",url:"aardrijkskunde/so-topo/index.html"}
  ]}
 ];
