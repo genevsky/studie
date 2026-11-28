@@ -20,6 +20,7 @@ for t in d['topics']:
             assert all(n in P for n in ids), where
             show = q['ids'] if q['k'] == 'maplab' else [q['a']] + q.get('cands', [])
             assert all(x0 <= P[n]['x'] <= x1 and y0 <= P[n]['y'] <= y1 for n in show), where
+            if q.get('mode') == 'type': assert isinstance(q.get('alts', []), list), where
             if q.get('mode') == 'tap': assert q['a'] in q['cands'], where
             if q.get('mode') == 'name': assert q['a'] in q['opts'] and len(set(q['opts'])) == len(q['opts']), where
         if q.get('txt'): assert q['txt'] in d.get('texts', {}), where

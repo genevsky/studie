@@ -66,9 +66,9 @@ TYPEQ = {'p': 'Welke plaats is dit?', 'v': 'Welke provincie is dit?', 'w': 'Welk
 TAPQ = {'p': 'Waar ligt de plaats **{}**?', 'v': 'Waar ligt de provincie **{}**?', 'w': 'Waar ligt **{}**?', 'g': 'Waar ligt **{}**?'}
 font = lambda s: ImageFont.truetype(FONT, s)
 kaart = Image.open(f"{MOD}/kaart.jpg").convert("RGB")
-T = []
+T = []; VIEWS = {}
 for rid, nav, title, names, let in R:
-    v = view_of(names)
+    v = view_of(names); VIEWS[rid] = v
     qs = []
     for n in names:
         t = PT[n]['t']
@@ -107,6 +107,24 @@ for rid, nav, title, names, let in R:
               "kern": kern + ["Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."],
               "fig": [[f"fig/{rid}.jpg", f"{title}: alle plekken met hun naam. Bedek de namen en zeg ze hardop."]],
               "let": let, "bron": [{"src": "kaart.jpg", "cap": "De kaart zonder namen"}], "bronTitle": "Lege kaart", "qs": qs})
+
+# Typ de naam: elke plek omcirkeld op de kaart van zijn gebied, de naam zelf intypen (ook goed: gangbare andere schrijfwijzen)
+ALTS = {"Groningen (stad)": ["Groningen", "Groningen stad", "stad Groningen"], "Groningen (prov.)": ["Groningen", "Groningen provincie", "provincie Groningen"],
+        "Utrecht (stad)": ["Utrecht", "Utrecht stad", "stad Utrecht"], "Utrecht (prov.)": ["Utrecht", "Utrecht provincie", "provincie Utrecht"],
+        "Fryslân (Friesland)": ["Fryslân", "Friesland"], "Alphen a.d. Rijn": ["Alphen aan den Rijn", "Alphen aan de Rijn", "Alphen ad Rijn", "Alphen"],
+        "'s-Hertogenbosch": ["Den Bosch", "'s Hertogenbosch", "s-Hertogenbosch", "Hertogenbosch"], "Amsterdam-Rijnkanaal": ["Amsterdam Rijnkanaal", "Amsterdam-Rijn-kanaal"],
+        "Neder-Rijn": ["Nederrijn", "Neder Rijn"], "Zeeuws-Vlaanderen": ["Zeeuws Vlaanderen"], "Den Haag": ["'s-Gravenhage", "s-Gravenhage"]}
+tq = []
+for rid, nav, title, names, let in R:
+    for n in names:
+        tq.append({"k": "map", "mode": "type", "view": COUNTRY if PT[n]['t'] == 'v' else VIEWS[rid], "q": TYPEQ[PT[n]['t']] + " Typ de naam.", "a": n, "alts": ALTS.get(n, []),
+                   "xw": f"Het is een {SOORT[PT[n]['t']]} in {nav}."})
+T.append({"id": "typ", "nav": "Typ de naam", "title": "Typ de naam", "pages": "alle 100 plekken", "n": 15,
+          "doelen": ["Je weet van elke plek op de kaart de naam zelf, zonder keuzes."],
+          "kern": ["Een plek op de kaart is omcirkeld: **typ zelf de naam**. Zo weet je het echt, en is de meerkeuze op de SO makkelijk.",
+                   "Eén tikfout en accenten tellen niet. *Groningen*, *Utrecht* en *Den Bosch* mag je zo schrijven."],
+          "let": ["Lukt het niet? Kijk dan eerst bij **Leren** naar de kaart van dat gebied, en oefen daarna opnieuw."],
+          "bron": [{"src": "kaart.jpg", "cap": "De kaart zonder namen"}], "bronTitle": "Lege kaart", "qs": tq})
 
 # bronnen: lijst en de originele foto (rechtgedraaid)
 for src, dst, rot in ((LIJST, "lijst", 0), (KAARTFOTO, "kaart-foto", 180)):

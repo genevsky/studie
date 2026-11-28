@@ -5471,6 +5471,1472 @@
 ]
 }
 ]
+},
+{
+"id": "typ",
+"nav": "Typ de naam",
+"title": "Typ de naam",
+"pages": "alle 100 plekken",
+"n": 15,
+"doelen": [
+"Je weet van elke plek op de kaart de naam zelf, zonder keuzes."
+],
+"kern": [
+"Een plek op de kaart is omcirkeld: **typ zelf de naam**. Zo weet je het echt, en is de meerkeuze op de SO makkelijk.",
+"Eén tikfout en accenten tellen niet. *Groningen*, *Utrecht* en *Den Bosch* mag je zo schrijven."
+],
+"let": [
+"Lukt het niet? Kijk dan eerst bij **Leren** naar de kaart van dat gebied, en oefen daarna opnieuw."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Texel",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Vlieland",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Terschelling",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Ameland",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Schiermonnikoog",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waddenzee",
+"alts": [],
+"xw": "Het is een water in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Afsluitdijk",
+"alts": [],
+"xw": "Het is een gebied in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJsselmeer",
+"alts": [],
+"xw": "Het is een water in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Fryslân (Friesland)",
+"alts": [
+"Fryslân",
+"Friesland"
+],
+"xw": "Het is een provincie in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Leeuwarden",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Sneek",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Drachten",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Heerenveen",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Groningen (prov.)",
+"alts": [
+"Groningen",
+"Groningen provincie",
+"provincie Groningen"
+],
+"xw": "Het is een provincie in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Groningen (stad)",
+"alts": [
+"Groningen",
+"Groningen stad",
+"stad Groningen"
+],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Delfzijl",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Veendam",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Drenthe",
+"alts": [],
+"xw": "Het is een provincie in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Assen",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Emmen",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hoogeveen",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+635,
+144,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Meppel",
+"alts": [],
+"xw": "Het is een plaats in Noord."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Noord-Holland",
+"alts": [],
+"xw": "Het is een provincie in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Den Helder",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Alkmaar",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Enkhuizen",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Purmerend",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zaandam",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Haarlem",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amsterdam",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amstelveen",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Schiphol",
+"alts": [],
+"xw": "Het is een gebied in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Haarlemmermeer",
+"alts": [],
+"xw": "Het is een gebied in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Noordzeekanaal",
+"alts": [],
+"xw": "Het is een water in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Markermeer",
+"alts": [],
+"xw": "Het is een water in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Amsterdam-Rijnkanaal",
+"alts": [
+"Amsterdam Rijnkanaal",
+"Amsterdam-Rijn-kanaal"
+],
+"xw": "Het is een water in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hilversum",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Utrecht (prov.)",
+"alts": [
+"Utrecht",
+"Utrecht provincie",
+"provincie Utrecht"
+],
+"xw": "Het is een provincie in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Utrecht (stad)",
+"alts": [
+"Utrecht",
+"Utrecht stad",
+"stad Utrecht"
+],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+535,
+804,
+1078,
+1640
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amersfoort",
+"alts": [],
+"xw": "Het is een plaats in Noord-Holland en Utrecht."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Zuid-Holland",
+"alts": [],
+"xw": "Het is een provincie in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Leiden",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Den Haag",
+"alts": [
+"'s-Gravenhage",
+"s-Gravenhage"
+],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zoetermeer",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Delft",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Alphen a.d. Rijn",
+"alts": [
+"Alphen aan den Rijn",
+"Alphen aan de Rijn",
+"Alphen ad Rijn",
+"Alphen"
+],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Gouda",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Rotterdam",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Dordrecht",
+"alts": [],
+"xw": "Het is een plaats in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Randstad",
+"alts": [],
+"xw": "Het is een gebied in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Rijnmond",
+"alts": [],
+"xw": "Het is een gebied in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Biesbosch",
+"alts": [],
+"xw": "Het is een gebied in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Nieuwe Waterweg",
+"alts": [],
+"xw": "Het is een water in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Lek",
+"alts": [],
+"xw": "Het is een water in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waal",
+"alts": [],
+"xw": "Het is een water in Zuid-Holland."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Flevoland",
+"alts": [],
+"xw": "Het is een provincie in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Emmeloord",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Lelystad",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Almere",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Overijssel",
+"alts": [],
+"xw": "Het is een provincie in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Kampen",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zwolle",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Deventer",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Almelo",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hengelo",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Enschede",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Twente",
+"alts": [],
+"xw": "Het is een gebied in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJssel",
+"alts": [],
+"xw": "Het is een water in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Gelderland",
+"alts": [],
+"xw": "Het is een provincie in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Apeldoorn",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zutphen",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Arnhem",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Wageningen",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Doetinchem",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Nijmegen",
+"alts": [],
+"xw": "Het is een plaats in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Veluwe",
+"alts": [],
+"xw": "Het is een gebied in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+991,
+1741,
+1823
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Neder-Rijn",
+"alts": [
+"Nederrijn",
+"Neder Rijn"
+],
+"xw": "Het is een water in Oost."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Zeeland",
+"alts": [],
+"xw": "Het is een provincie in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Middelburg",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Vlissingen",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Terneuzen",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Zeeuws-Vlaanderen",
+"alts": [
+"Zeeuws Vlaanderen"
+],
+"xw": "Het is een gebied in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Oosterschelde",
+"alts": [],
+"xw": "Het is een water in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Westerschelde",
+"alts": [],
+"xw": "Het is een water in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Noord-Brabant",
+"alts": [],
+"xw": "Het is een provincie in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Bergen op Zoom",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Roosendaal",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Breda",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Tilburg",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "'s-Hertogenbosch",
+"alts": [
+"Den Bosch",
+"'s Hertogenbosch",
+"s-Hertogenbosch",
+"Hertogenbosch"
+],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Oss",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Eindhoven",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1684,
+1182,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Helmond",
+"alts": [],
+"xw": "Het is een plaats in Zeeland en Brabant."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Limburg",
+"alts": [],
+"xw": "Het is een provincie in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Venlo",
+"alts": [],
+"xw": "Het is een plaats in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Roermond",
+"alts": [],
+"xw": "Het is een plaats in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Maastricht",
+"alts": [],
+"xw": "Het is een plaats in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Heerlen",
+"alts": [],
+"xw": "Het is een plaats in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Maas",
+"alts": [],
+"xw": "Het is een water in Limburg."
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Vaalserberg",
+"alts": [],
+"xw": "Het is een gebied in Limburg."
+}
+]
 }
 ],
 "bronnen": {

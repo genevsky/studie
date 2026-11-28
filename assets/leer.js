@@ -197,6 +197,11 @@ function part(p,box,done){
     if(p.mode==='name'){const o=shuffle(p.opts.slice());box.innerHTML=`${Q}${mapHtml(ring(p.a,'tgt'))}<div class="opts">${o.map(t=>`<button class="opt" data-n="${esc(t)}">${esc(t)}</button>`).join('')}</div>`;
       on('.opt',e=>{const g=e.dataset.n===p.a;$$('.opt',box).forEach(b=>{b.disabled=true;if(b.dataset.n===p.a)b.classList.add('right')});if(!g){e.classList.add('wrong');$('.lr-map',box).insertAdjacentHTML('beforeend',ring(e.dataset.n,'no',e.dataset.n))}
         fb(g,(g?'Goed!':'Dit is <b>'+esc(p.a)+'</b>.'+(MP.pts[e.dataset.n]&&MP.pts[e.dataset.n].x>=x0&&MP.pts[e.dataset.n].x<=x1&&MP.pts[e.dataset.n].y>=y0&&MP.pts[e.dataset.n].y<=y1?' Het rode rondje is '+esc(e.dataset.n)+'.':''))+(!g&&p.xw?`<small>${md(p.xw)}</small>`:''));done(g?1:0)},box);return}
+    /* type: de plek is omcirkeld, typ de naam (p.alts = ook goed; 1 tikfout en accenten tellen niet) */
+    if(p.mode==='type'){box.innerHTML=`${Q}${mapHtml(ring(p.a,'tgt'))}<div class="btns"><input type="text" class="ti" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="naam" style="flex:1 1 160px"><button class="btn" id="tk">Controleer</button></div>`;
+      const inp=$('.ti',box),ck=()=>{if(!$('#tk',box)||!inp.value.trim())return;const g=near(deacc(inp.value),[p.a].concat(p.alts||[]).map(deacc));
+        inp.readOnly=true;$('#tk',box).remove();fb(g,(g?'Goed! ':'Het goede antwoord: ')+'<b>'+esc(p.a)+'</b>'+(!g&&p.xw?`<small>${md(p.xw)}</small>`:''));done(g?1:0)};
+      $('#tk',box).onclick=ck;inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();ck()}});return}
     box.innerHTML=`${Q}<p class="small mut">Tik op de goede plek op de kaart.</p>${mapHtml('')}`;const mp=$('.lr-map',box);
     mp.addEventListener('click',e=>{if(mp.dataset.done)return;const r=mp.getBoundingClientRect(),mx=x0+(e.clientX-r.left)/r.width*vw,my=y0+(e.clientY-r.top)/r.height*vh;
       let best=null,bd=1e9;p.cands.forEach(n=>{const P=MP.pts[n],d=Math.hypot(P.x-mx,P.y-my);if(d<bd){bd=d;best=n}});if(bd>vw*.12)return;

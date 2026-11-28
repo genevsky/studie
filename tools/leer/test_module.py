@@ -44,6 +44,8 @@ def answer(pg, q, wrong=False):
     elif k == 'formula':
         for w in q['left'] + q['right']: pg.locator(f'#pb [data-w={json.dumps(w, ensure_ascii=False)}]').click()
         pg.click('#fk')
+    elif k == 'map' and q['mode'] == 'type':
+        pg.fill('#pb input.ti', 'xyz' if wrong else q['a']); pg.click('#tk')
     elif k == 'map' and q['mode'] == 'name':
         n = q['a'] if not wrong else [o for o in q['opts'] if o != q['a']][0]
         pg.locator(f'#pb .opt[data-n={json.dumps(n, ensure_ascii=False)}]').click()
