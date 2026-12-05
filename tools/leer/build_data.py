@@ -2,7 +2,7 @@
 import json, sys, os
 mod = sys.argv[1]
 d = json.load(open(f'{mod}/data.json'))
-kinds = {'mc', 'tf', 'type', 'pick', 'order', 'sort', 'fill', 'open', 'num', 'formula', 'paper', 'calc', 'gen', 'conj', 'map', 'maplab'}
+kinds = {'mc', 'tf', 'type', 'pick', 'order', 'sort', 'fill', 'open', 'num', 'formula', 'paper', 'calc', 'gen', 'conj', 'map', 'maplab', 'rko'}
 def bsrc(b): return f'bronnen/p{b}.jpg' if isinstance(b, int) else b['src']
 for t in d['topics']:
     assert t['id'] not in ('mix', 'go'), f"onderwerp-id {t['id']} is gereserveerd door leer.js"
@@ -23,6 +23,12 @@ for t in d['topics']:
             if q.get('mode') == 'type': assert isinstance(q.get('alts', []), list), where
             if q.get('mode') == 'tap': assert q['a'] in q['cands'], where
             if q.get('mode') == 'name': assert q['a'] in q['opts'] and len(set(q['opts'])) == len(q['opts']), where
+        if q['k'] == 'rko':
+            Z = q['s'].split(' / '); OF = {'pv': ['pv'], 'ow': ['ow'], 'wg': ['pv', 'wg'], 'lv': ['lv'], 'mv': ['mv'], 'bwb': ['bwb'], 'arg': ['ow', 'lv', 'mv'], 'adj': ['bwb'], 'split': []}
+            assert len(Z) == len(q['l']) and all(z.strip() == z and z for z in Z), where
+            assert all(l in ('pv', 'ow', 'wg', 'lv', 'mv', 'bwb', 'x') for l in q['l']) and q['steps'] and all(st in OF for st in q['steps']), where
+            for st in ('pv', 'wg', 'arg'):
+                if st in q['steps']: assert any(l in OF[st] for l in q['l']), where + ' (geen ' + st + ')'
         if q.get('txt'): assert q['txt'] in d.get('texts', {}), where
         if q.get('tab'): assert q['tab'] in d.get('tables', {}), where
         for f in [q.get('img')] + [x[0] for x in t.get('fig', [])]:

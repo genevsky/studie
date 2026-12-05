@@ -1,0 +1,7208 @@
+{
+"meta": {
+"id": "nederlands-pw-rko",
+"type": "leer",
+"brand": "Nederlands",
+"sub": "Proefwerk · Redekundig ontleden",
+"title": "Proefwerk grammatica",
+"toets": "proefwerk",
+"lidw": "het",
+"examDate": "2026-12-11",
+"acc": false
+},
+"instructie": "Redekundig ontleden: persoonsvorm, onderwerp, werkwoordelijk gezegde, lijdend en meewerkend voorwerp, bijwoordelijke bepaling, plus predicatie, valentie, argumenten en adjuncten.",
+"instructieVerbatim": "Toets grammatica (RKO):H5 H20  H21.2 H22 H37.2 + reader\n\n\n\nDeze toets gaat over:\n\n(H5) grammatica en het nut van grammatica (lezen)\nH20: persoonsvorm en onderwerp\nH21.2: werkwoordelijk gezegde\nH22: lijdend voorwerp en meewerkend voorwerp\nH37.2: bijwoordelijke bepaling\nReader: predicatie, werkwoordelijk en naamwoordelijk gezegde, valentie, argumenten, adjuncten\nLeer de stof via je lesboek, de reader, je eigen aantekeningen en de PPT!\n\nZorg er ook voor dat je voldoende geoefend hebt via de opdrachten die in de lessen zijn gemaakt en besproken.",
+"C": "Dit antwoord komt niet uit een antwoordenboek. Twijfel je? Vraag het je docent.",
+"extra": "Maak ook de opdrachten uit de les nog eens, en de oefenbladen of de oefentoets als je die hebt.",
+"bkLabel": "Bron",
+"bronLabel": "Boek, reader, PPT en instructie",
+"topics": [
+{
+"id": "gram",
+"nav": "H5",
+"title": "Grammatica en het nut ervan",
+"pages": "PPT + reader blz. 3",
+"bron": [
+{
+"src": "slides/s03.jpg",
+"cap": "PPT dia 3"
+},
+{
+"src": "slides/s04.jpg",
+"cap": "PPT dia 4"
+},
+{
+"src": "slides/s05.jpg",
+"cap": "PPT dia 5"
+},
+{
+"src": "slides/s06.jpg",
+"cap": "PPT dia 6"
+},
+{
+"src": "bronnen/r3.jpg",
+"cap": "Reader blz. 3"
+}
+],
+"doelen": [
+"Je weet wat grammatica is en waarom grammatica nuttig is.",
+"Je kent het verschil tussen taalkundig en redekundig ontleden.",
+"Je weet wat metaconcepten zijn en welke je dit jaar leert."
+],
+"kern": [
+"De regels van een taal noem je **grammatica**. Alle talen hebben regels en dus grammatica. Dit zijn **afspraken** die we met elkaar gemaakt hebben over hoe je de taal gebruikt.",
+"Het Nederlands heeft bv. regels over de **volgorde** waarin je woorden moet gebruiken: *Hij geeft haar een boek.* (niet: *Hij geeft een boek haar*). *De moeder roept het kind.* heeft een andere betekenis dan *Het kind roept de moeder.*",
+"Het **nut** van grammatica: grammatica leert je hoe het hoort in de taal; grammatica leert je beter lezen, schrijven en spreken; grammatica vertelt je ook iets over de cultuur van een land en de taal in het algemeen.",
+"**Taalkundig ontleden (TKO)** = woordsoorten benoemen. **Redekundig ontleden (RKO)** = zinsontleding.",
+"Op de basisschool leer je vaak ontleedtrucjes zoals *wie/wat + onderwerp + gezegde = lijdend voorwerp*. Maar om een taal echt te snappen, moet je verder kijken: naar **metaconcepten**.",
+"**Metaconcepten** = begrippen op een hoger niveau die verbanden leggen, bijvoorbeeld tussen het onderwerp, het lijdend voorwerp en de persoonsvorm. Je leert: **predicatie, valentie, argumenten en adjuncten**.",
+"Met metaconcepten ga je de taal Nederlands beter begrijpen, en ook andere talen (Engels, Duits, Frans) beter begrijpen."
+],
+"let": [
+"Een **zinsdeel** (RKO) is iets anders dan een **woordsoort** (TKO): *De kleine man* is één zinsdeel, maar het zijn drie woorden met elk een woordsoort (lidwoord, bijvoeglijk naamwoord, zelfstandig naamwoord).",
+"Grammaticaregels zijn **afspraken**, geen natuurwetten."
+],
+"beg": [
+[
+"grammatica",
+"De regels van een taal."
+],
+[
+"taalkundig ontleden",
+"Woordsoorten benoemen (TKO)."
+],
+[
+"redekundig ontleden",
+"Zinsontleding: de zin verdelen in zinsdelen en die benoemen (RKO)."
+],
+[
+"metaconcepten",
+"Begrippen op een hoger niveau die verbanden leggen, bijvoorbeeld tussen het onderwerp, het lijdend voorwerp en de persoonsvorm."
+]
+],
+"qs": [
+{
+"k": "mc",
+"q": "Wat is grammatica?",
+"opts": [
+"De regels van een taal",
+"Alle woorden van een taal",
+"De uitspraak van een taal",
+"De spelling van moeilijke woorden"
+],
+"a": 0,
+"bk": "PPT dia 3"
+},
+{
+"k": "tf",
+"q": "Alle talen hebben grammatica.",
+"a": true,
+"x": "Alle talen hebben regels en dus grammatica."
+},
+{
+"k": "tf",
+"q": "Grammaticaregels zijn natuurwetten: niemand heeft ze bedacht.",
+"a": false,
+"x": "Het zijn afspraken die we met elkaar gemaakt hebben over hoe je de taal gebruikt."
+},
+{
+"k": "mc",
+"q": "Wat laat dit voorbeeld zien?",
+"opts": [
+"De volgorde van de woorden bepaalt de betekenis",
+"Beide zinnen betekenen hetzelfde",
+"De tweede zin is ongrammaticaal",
+"Het werkwoord staat in een andere tijd"
+],
+"a": 0,
+"ctx": "*De moeder roept het kind.* — *Het kind roept de moeder.*",
+"bk": "PPT dia 3"
+},
+{
+"k": "mc",
+"q": "Welke zin volgt de regels van het Nederlands?",
+"opts": [
+"Hij geeft haar een boek.",
+"Hij geeft een boek haar."
+],
+"a": 0,
+"x": "Het Nederlands heeft regels over de volgorde van de woorden.",
+"bk": "PPT dia 3",
+"keep": true
+},
+{
+"k": "pick",
+"q": "Wat is het nut van grammatica? Kies er drie.",
+"opts": [
+"Je leert hoe het hoort in de taal",
+"Je leert beter lezen, schrijven en spreken",
+"Het vertelt iets over de cultuur van een land en de taal in het algemeen",
+"Je hoeft geen woordjes meer te leren",
+"Je spelt dan vanzelf alles goed"
+],
+"ok": [
+"Je leert hoe het hoort in de taal",
+"Je leert beter lezen, schrijven en spreken",
+"Het vertelt iets over de cultuur van een land en de taal in het algemeen"
+]
+},
+{
+"k": "mc",
+"q": "Woordsoorten benoemen heet …",
+"opts": [
+"taalkundig ontleden (TKO)",
+"redekundig ontleden (RKO)",
+"predicatie",
+"valentie"
+],
+"a": 0,
+"bk": "PPT dia 5"
+},
+{
+"k": "mc",
+"q": "Een zin verdelen in zinsdelen en die benoemen heet …",
+"opts": [
+"redekundig ontleden (RKO)",
+"taalkundig ontleden (TKO)",
+"congruentie",
+"valentie"
+],
+"a": 0,
+"bk": "PPT dia 5"
+},
+{
+"k": "sort",
+"q": "Hoort dit bij taalkundig ontleden (woordsoort) of redekundig ontleden (zinsdeel)?",
+"cats": [
+"TKO: woordsoort",
+"RKO: zinsdeel"
+],
+"items": [
+[
+"zelfstandig naamwoord",
+"TKO: woordsoort"
+],
+[
+"lidwoord",
+"TKO: woordsoort"
+],
+[
+"bijvoeglijk naamwoord",
+"TKO: woordsoort"
+],
+[
+"voorzetsel",
+"TKO: woordsoort"
+],
+[
+"onderwerp",
+"RKO: zinsdeel"
+],
+[
+"lijdend voorwerp",
+"RKO: zinsdeel"
+],
+[
+"meewerkend voorwerp",
+"RKO: zinsdeel"
+],
+[
+"bijwoordelijke bepaling",
+"RKO: zinsdeel"
+]
+],
+"check": true
+},
+{
+"k": "pick",
+"q": "Welke metaconcepten leer je dit schooljaar? Kies er vier.",
+"opts": [
+"predicatie",
+"valentie",
+"argumenten",
+"adjuncten",
+"congruentie",
+"spelling"
+],
+"ok": [
+"predicatie",
+"valentie",
+"argumenten",
+"adjuncten"
+]
+},
+{
+"k": "mc",
+"q": "Wat zijn metaconcepten?",
+"opts": [
+"Begrippen op een hoger niveau die verbanden leggen",
+"Ontleedtrucjes van de basisschool",
+"Regels voor de spelling van werkwoorden",
+"Woorden die uit een andere taal komen"
+],
+"a": 0,
+"bk": "PPT dia 6"
+},
+{
+"k": "pick",
+"q": "Waarom leer je met metaconcepten werken? Kies er twee.",
+"opts": [
+"Je gaat het Nederlands beter begrijpen",
+"Je gaat andere talen (Engels, Duits, Frans) beter begrijpen",
+"Je hoeft dan geen zinnen meer te ontleden",
+"Je hoeft geen regels meer te leren"
+],
+"ok": [
+"Je gaat het Nederlands beter begrijpen",
+"Je gaat andere talen (Engels, Duits, Frans) beter begrijpen"
+]
+},
+{
+"k": "mc",
+"q": "*De kleine man stond op de stoep.* Hoeveel zinsdelen heeft deze zin?",
+"opts": [
+"3",
+"4",
+"6",
+"7"
+],
+"a": 0,
+"x": "*De kleine man / stond / op de stoep.* De zin heeft wel 7 woorden.",
+"bk": "PPT dia 5",
+"check": true,
+"keep": true
+}
+]
+},
+{
+"id": "pv",
+"nav": "H20",
+"title": "Persoonsvorm",
+"pages": "Lesboek blz. 82-83",
+"bron": [
+{
+"src": "bronnen/b82.jpg",
+"cap": "Lesboek blz. 82"
+},
+{
+"src": "bronnen/b83.jpg",
+"cap": "Lesboek blz. 83"
+},
+{
+"src": "slides/s07.jpg",
+"cap": "PPT dia 7"
+},
+{
+"src": "slides/s08.jpg",
+"cap": "PPT dia 8"
+}
+],
+"doelen": [
+"Je leert hoe je de persoonsvorm en het onderwerp herkent in een zin."
+],
+"kern": [
+"De persoonsvorm is een werkwoordsvorm die hoort bij de belangrijkste ‘persoon’ in een zin: het onderwerp. De persoonsvorm vertelt wat het onderwerp ‘doet’: ‘Urk *ligt* in Flevoland’.",
+"Als de ‘persoon’ (het onderwerp) verandert, verandert in het enkelvoud de uitgang van de persoonsvorm: ik *werk*, jij *werkt*, hij *werkt*; wij, jullie, zij *werken*.",
+"Aan de persoonsvorm zie je of de zin in de **tegenwoordige tijd** of **verleden tijd** staat: Ik *kijk* nooit tv. / Ik *keek* nooit tv.",
+"Als het onderwerp meervoud is, moet de persoonsvorm dat ook zijn. Dat noem je **congruentie**: De politie *patrouilleert* voortdurend. / De agenten *patrouilleren* voortdurend.",
+"**Zo herken je de persoonsvorm:** verander de zin van **tijd** (Een schone keuken *leidt* → *leidde* tot gezonder eten) of verander het onderwerp van **enkelvoud naar meervoud** of andersom (De directies *bespreken* → De directie *bespreekt* de fusie). Het werkwoord dat verandert, is de pv.",
+"Trucje: maak de zin **vragend**; de persoonsvorm staat dan vooraan (*Is* zitten het nieuwe roken?). Let op: de vraagproef werkt niet altijd. Een zin kan meerdere persoonsvormen hebben (samengestelde zinnen). Gebruik daarom altijd de **tijd- of getalproef**."
+],
+"let": [
+"*Hoe laat ga je morgen naar het zwembad?* Tijdproef: *ga → ging*. De pv is **ga**.",
+"In spreektaal, slogans en reclame staat soms **geen persoonsvorm**: *Geen idee! Allemaal aan de kant!*",
+"Kijk bij congruentie naar het hele onderwerp: *Een groot deel van de vluchtelingen **maakt** …* (deel = enkelvoud), *De data **werden** …* (data = meervoud)."
+],
+"beg": [
+[
+"persoonsvorm",
+"Een werkwoordsvorm die hoort bij de belangrijkste ‘persoon’ in een zin: het onderwerp."
+],
+[
+"congruentie",
+"Overeenstemming in vorm: als het onderwerp meervoud is, moet de persoonsvorm dat ook zijn."
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "De nieuwe maaltijdservice / zag / het aantal bestellingen met 40 procent groeien.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Je / valt / met je neus in de boter.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1b",
+"check": true
+},
+{
+"k": "rko",
+"s": "In het Groningse gasbevingsgebied / moeten / alle tot nu toe 1.450 geïnspecteerde panden / worden versterkt.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De brug / werd / gesloten / voor al het zware verkeer.",
+"l": [
+"ow",
+"pv",
+"wg",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een portie vis per week / verlaagt / het risico op dementie.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Elk afzonderlijk / hebben / jullie / je eigen vragen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / doe / onderzoek / naar het ontstaan van leven op aarde.",
+"l": [
+"ow",
+"pv",
+"x",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een onderdeel van 60 euro / verpestte / de Formule-1 race van Ferrari.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De aarde / warmt / op / als gevolg van menselijk handelen.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Gisteren / heeft / de politie / een inval / gedaan / in een hennepkwekerij.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De data / werden / razendsnel / geanalyseerd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De hersenen van dementerenden / zijn / in kaart gebracht / door artsen van het UMCG.",
+"l": [
+"ow",
+"pv",
+"wg",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een groot deel van de vluchtelingen / maakt / weinig kans op asiel.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een massa voetbalsupporters / gooide / vuurwerkbommen / op het veld.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zijn verzameling oldtimers / is / een paar miljoen waard.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Afrika / is / het gemiddeld aantal kinderen per vrouw / enorm / gedaald.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De kleinere stenen van Stonehenge / blijken / afkomstig uit steengroeves in Wales.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Op maandag / zijn / alle musea / gesloten.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6j",
+"check": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 1,
+"ctx": "De nieuwe maaltijdservice zag het aantal bestellingen met 40 procent groeien.",
+"x": "De persoonsvorm is **zag**.",
+"bk": "Lesboek H20 opdr. 1a",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 0,
+"ctx": "Je valt met je neus in de boter.",
+"x": "De persoonsvorm is **valt**.",
+"bk": "Lesboek H20 opdr. 1b",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 0,
+"ctx": "In het Groningse gasbevingsgebied moeten alle tot nu toe 1.450 geïnspecteerde panden worden versterkt.",
+"x": "De persoonsvorm is **moeten**.",
+"bk": "Lesboek H20 opdr. 1c",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 1,
+"ctx": "De brug werd gesloten voor al het zware verkeer.",
+"x": "De persoonsvorm is **werd**.",
+"bk": "Lesboek H20 opdr. 1d",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 0,
+"ctx": "Een portie vis per week verlaagt het risico op dementie.",
+"x": "De persoonsvorm is **verlaagt**.",
+"bk": "Lesboek H20 opdr. 1e",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 0,
+"ctx": "Elk afzonderlijk hebben jullie je eigen vragen.",
+"x": "De persoonsvorm is **hebben**.",
+"bk": "Lesboek H20 opdr. 1f",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 0,
+"ctx": "Ik doe onderzoek naar het ontstaan van leven op aarde.",
+"x": "De persoonsvorm is **doe**.",
+"bk": "Lesboek H20 opdr. 1g",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "In welke tijd staat de zin?",
+"opts": [
+"tegenwoordige tijd",
+"verleden tijd"
+],
+"a": 1,
+"ctx": "Een onderdeel van 60 euro verpestte de Formule-1 race van Ferrari.",
+"x": "De persoonsvorm is **verpestte**.",
+"bk": "Lesboek H20 opdr. 1h",
+"check": true,
+"keep": true
+},
+{
+"k": "rko",
+"s": "Hoe laat / ga / je / morgen / naar het zwembad?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 7",
+"why": {
+"pv": "Tijdproef: *Hoe laat **ging** je …?* Getalproef: *Hoe laat **gaan** jullie …?* De pv is **ga**."
+}
+},
+{
+"k": "rko",
+"s": "Een schone keuken / leidt / tot gezonder eten.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "rko",
+"s": "Zitten / is / het nieuwe roken.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 82",
+"why": {
+"pv": "Vraagproef: ***Is** zitten het nieuwe roken?* Tijdproef: *Zitten **was** …* De pv is **is**; *zitten* is hier het onderwerp."
+}
+},
+{
+"k": "mc",
+"q": "Welke proef kun je het best gebruiken om de persoonsvorm te vinden?",
+"opts": [
+"De tijdproef of de getalproef",
+"De vraagproef",
+"Het eerste werkwoord van de zin nemen",
+"Het laatste werkwoord van de zin nemen"
+],
+"a": 0,
+"x": "De vraagproef werkt niet altijd, bijvoorbeeld als een zin meer persoonsvormen heeft (samengestelde zin).",
+"bk": "PPT dia 8"
+},
+{
+"k": "mc",
+"q": "Welke proef is dit?",
+"opts": [
+"tijdproef",
+"getalproef",
+"vraagproef"
+],
+"a": 0,
+"ctx": "Een schone keuken **leidt** tot gezonder eten. → Een schone keuken **leidde** tot gezonder eten.",
+"bk": "Lesboek blz. 82",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke proef is dit?",
+"opts": [
+"getalproef",
+"tijdproef",
+"vraagproef"
+],
+"a": 0,
+"ctx": "De directies **bespreken** de fusie. → De directie **bespreekt** de fusie.",
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "mc",
+"q": "Welke proef is dit?",
+"opts": [
+"vraagproef",
+"tijdproef",
+"getalproef"
+],
+"a": 0,
+"ctx": "Zitten **is** het nieuwe roken. → **Is** zitten het nieuwe roken?",
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "tf",
+"q": "Elke zin heeft een persoonsvorm.",
+"a": false,
+"x": "In spreektaal, slogans en reclame staat soms geen persoonsvorm: *Geen idee! Een beetje vreemd, maar wel lekker.*"
+},
+{
+"k": "mc",
+"q": "Kies de goede persoonsvorm.",
+"opts": [
+"maakt",
+"maken"
+],
+"a": 0,
+"ctx": "Een groot deel van de vluchtelingen ___ weinig kans op asiel.",
+"x": "Het onderwerp is *een groot deel* (enkelvoud), dus de pv is enkelvoud: congruentie.",
+"bk": "Lesboek H20 opdr. 6e",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Kies de goede persoonsvorm.",
+"opts": [
+"werden",
+"werd"
+],
+"a": 0,
+"ctx": "De data ___ razendsnel geanalyseerd.",
+"x": "*Data* is meervoud (de gegevens), dus de pv is meervoud.",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat betekent **congruentie**?",
+"opts": [
+"Het onderwerp en de persoonsvorm zijn allebei enkelvoud of allebei meervoud",
+"De persoonsvorm staat altijd vooraan",
+"Een zin heeft altijd een onderwerp",
+"Een zin staat in de verleden tijd"
+],
+"a": 0,
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "mc",
+"q": "Wat zie je aan de persoonsvorm?",
+"opts": [
+"De tijd (tt of vt) en het getal (ev of mv)",
+"Of er een lijdend voorwerp is",
+"Hoeveel zinsdelen de zin heeft",
+"Of het een doen- of zijn-zin is"
+],
+"a": 0,
+"bk": "PPT dia 7"
+}
+],
+"n": 12
+},
+{
+"id": "zd",
+"nav": "H20",
+"title": "Zinsdelen",
+"pages": "Lesboek blz. 82 + PPT",
+"bron": [
+{
+"src": "bronnen/b82.jpg",
+"cap": "Lesboek blz. 82"
+},
+{
+"src": "slides/s09.jpg",
+"cap": "PPT dia 9"
+},
+{
+"src": "slides/s10.jpg",
+"cap": "PPT dia 10"
+},
+{
+"src": "slides/s11.jpg",
+"cap": "PPT dia 11"
+}
+],
+"doelen": [
+"Je kunt een zin verdelen in zinsdelen."
+],
+"kern": [
+"**Redekundig ontleden** = ontleden met zinsdelen. **Zinsdeel** = één woord of een groepje woorden.",
+"Hoe vind je een zinsdeel? **Elk zinsdeel kan voor de persoonsvorm staan**: *Ik / wil / met jou / wandelen / op vakantie.* → *Met jou / wil / ik / wandelen / op vakantie.* → *Op vakantie / wil / ik / wandelen / met jou.*",
+"De persoonsvorm helpt je bij het bepalen van de grenzen van zinsdelen. Alles wat je in gedachten vóór de persoonsvorm kunt plaatsen, is één zinsdeel. Je moet dit stuk zo lang mogelijk maken, maar wel een correcte zin overhouden: *In Nederland / mag / je / bijna alles / zeggen.*",
+"Zinsdelen hebben een betekenis/functie en geven antwoord op een wwwwh-vraag: *Nadja* (wie?) / *kocht* (handeling) / *gisteren* (wanneer?) / *een nieuwe broek* (wat?) / *bij de H&M in Rotterdam* (waar?)."
+],
+"let": [
+"*De leerlingen / zijn / erg goed / in basketballen.* *Erg goed in basketballen* niet als één zinsdeel aanstrepen, want het zijn twee betekenissen/functies (hoe? en waarin?).",
+"De persoonsvorm is altijd een zinsdeel op zichzelf. Woordjes als *niet*, *soms* en *altijd* zijn ook elk een apart zinsdeel."
+],
+"beg": [
+[
+"zinsdeel",
+"Eén woord of een groepje woorden met een eigen functie in de zin; elk zinsdeel kan voor de persoonsvorm staan."
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "In deze gemeente / rijdt / de helft van de bewoners / in een Volvo.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zestig journalisten uit twaalf landen / onderzochten / maandenlang / het Europese voetbal.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2b",
+"check": true
+},
+{
+"k": "rko",
+"s": "In totaal / bevat / dit pakket / twee kilo kaas.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De Grieken / zijn / erg goed / in groenteschotels.",
+"l": [
+"ow",
+"pv",
+"x",
+"x"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2d",
+"check": true
+},
+{
+"k": "rko",
+"s": "De populaire animatieserie Buurman en Buurman / viert / haar veertigste verjaardag.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De Nederlandse estafetteploeg / heeft / in Canada / zilver / gewonnen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Via een oproep op Facebook / hebben / we / onze vermiste kat / teruggevonden.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 2h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / wil / met jou / wandelen / op vakantie.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 9"
+},
+{
+"k": "rko",
+"s": "Nadja / kocht / gisteren / een nieuwe broek / bij de H&M in Rotterdam.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 11"
+},
+{
+"k": "rko",
+"s": "De leerlingen / zijn / erg goed / in basketballen.",
+"l": [
+"ow",
+"pv",
+"x",
+"x"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 11"
+},
+{
+"k": "rko",
+"s": "In Nederland / mag / je / bijna alles / zeggen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "rko",
+"s": "De kleine man / stond / op de stoep.",
+"l": [
+"ow",
+"pv",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 5"
+},
+{
+"k": "rko",
+"s": "De aarde / warmt / op / als gevolg van menselijk handelen.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Gisteren / heeft / de politie / een inval / gedaan / in een hennepkwekerij.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De data / werden / razendsnel / geanalyseerd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een massa voetbalsupporters / gooide / vuurwerkbommen / op het veld.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Afrika / is / het gemiddeld aantal kinderen per vrouw / enorm / gedaald.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"split"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6h",
+"check": true
+},
+{
+"k": "mc",
+"q": "Hoe vind je de grenzen van een zinsdeel?",
+"opts": [
+"Kijk wat je samen vóór de persoonsvorm kunt zetten",
+"Tel het aantal woorden",
+"Zoek alle zelfstandige naamwoorden",
+"Kijk waar een komma staat"
+],
+"a": 0,
+"bk": "Lesboek blz. 82"
+},
+{
+"k": "tf",
+"q": "*Op vakantie wil ik wandelen met jou.* Hier staat *op vakantie* vóór de persoonsvorm, dus *op vakantie* is één zinsdeel.",
+"a": true,
+"x": "Elk zinsdeel kan voor de persoonsvorm staan."
+},
+{
+"k": "tf",
+"q": "*Erg goed in basketballen* is één zinsdeel in *De leerlingen zijn erg goed in basketballen.*",
+"a": false,
+"x": "Het zijn twee zinsdelen met elk een eigen functie: *erg goed* (hoe?) en *in basketballen* (waarin?)."
+},
+{
+"k": "mc",
+"q": "Wat is een zinsdeel?",
+"opts": [
+"Eén woord of een groepje woorden met een eigen functie in de zin",
+"Altijd precies één woord",
+"Een hele zin",
+"Een woordsoort, zoals een lidwoord"
+],
+"a": 0,
+"bk": "PPT dia 9"
+},
+{
+"k": "mc",
+"q": "Welke vraag hoort bij *gisteren* in: *Nadja kocht gisteren een nieuwe broek bij de H&M in Rotterdam*?",
+"opts": [
+"wanneer?",
+"wie?",
+"wat?",
+"waar?"
+],
+"a": 0,
+"bk": "PPT dia 11",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke vraag hoort bij *bij de H&M in Rotterdam*?",
+"opts": [
+"waar?",
+"wanneer?",
+"wie?",
+"wat?"
+],
+"a": 0,
+"ctx": "Nadja kocht gisteren een nieuwe broek bij de H&M in Rotterdam.",
+"bk": "PPT dia 11",
+"keep": true
+}
+]
+},
+{
+"id": "ow",
+"nav": "H20",
+"title": "Onderwerp",
+"pages": "Lesboek blz. 84-85",
+"bron": [
+{
+"src": "bronnen/b84.jpg",
+"cap": "Lesboek blz. 84"
+},
+{
+"src": "bronnen/b85.jpg",
+"cap": "Lesboek blz. 85"
+},
+{
+"src": "slides/s12.jpg",
+"cap": "PPT dia 12"
+},
+{
+"src": "slides/s33.jpg",
+"cap": "PPT dia 33"
+}
+],
+"doelen": [
+"Je leert hoe je de persoonsvorm en het onderwerp herkent in een zin."
+],
+"kern": [
+"Elke zin gaat over wat iets of iemand doet. Het onderwerp van een zin is het zinsdeel waarin staat wie of wat dat is.",
+"**Zo herken je het onderwerp:** stel de vraag **wie of wat + persoonsvorm?** Het antwoord is het onderwerp: *Rusland* schendt het luchtruim van Turkije. (Wie schendt?)",
+"Verander de persoonsvorm van enkelvoud naar meervoud, dan verandert het onderwerp mee: *Een auto* kost gemiddeld €600 per maand. / *Auto’s* kosten gemiddeld €600 per maand.",
+"Het onderwerp kan **één woord** zijn (*Hij* is de uncoolste artiest uit de popgeschiedenis) of een **woordgroep** (*De in Queens geboren 70-jarige Republikein* won de verkiezingen).",
+"Sommige zinnen hebben **geen onderwerp**: zinnen in de **gebiedende wijs** en sommige reclamezinnen: *Mix eerst de ingrediënten. Lekker makkelijk!*",
+"Het onderwerp is meestal de handelende ‘persoon’ in de zin (agens). Valentie: het is de **eerste rol (argument)** in de zin."
+],
+"let": [
+"Het onderwerp staat niet altijd vooraan: *Gisteren heeft **de politie** een inval gedaan.*",
+"Neem het hele zinsdeel: het onderwerp is *Een groot deel van de vluchtelingen*, niet alleen *de vluchtelingen*."
+],
+"beg": [
+[
+"onderwerp",
+"Het zinsdeel waarin staat wie of wat iets doet of is; vraag: wie of wat + persoonsvorm?"
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "De aarde / warmt / op / als gevolg van menselijk handelen.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Gisteren / heeft / de politie / een inval / gedaan / in een hennepkwekerij.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De data / werden / razendsnel / geanalyseerd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De hersenen van dementerenden / zijn / in kaart gebracht / door artsen van het UMCG.",
+"l": [
+"ow",
+"pv",
+"wg",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een groot deel van de vluchtelingen / maakt / weinig kans op asiel.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een massa voetbalsupporters / gooide / vuurwerkbommen / op het veld.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zijn verzameling oldtimers / is / een paar miljoen waard.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Afrika / is / het gemiddeld aantal kinderen per vrouw / enorm / gedaald.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De kleinere stenen van Stonehenge / blijken / afkomstig uit steengroeves in Wales.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Op maandag / zijn / alle musea / gesloten.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6j",
+"check": true
+},
+{
+"k": "rko",
+"s": "In het Groningse gasbevingsgebied / moeten / alle tot nu toe 1.450 geïnspecteerde panden / worden versterkt.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een portie vis per week / verlaagt / het risico op dementie.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Elk afzonderlijk / hebben / jullie / je eigen vragen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een onderdeel van 60 euro / verpestte / de Formule-1 race van Ferrari.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 1h",
+"check": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "De aarde warmt op als gevolg van menselijk handelen.",
+"x": "Het onderwerp is **De aarde**.",
+"bk": "Lesboek H20 opdr. 6a",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "Gisteren heeft de politie een inval gedaan in een hennepkwekerij.",
+"x": "Het onderwerp is **de politie**.",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 1,
+"ctx": "De data werden razendsnel geanalyseerd.",
+"x": "Het onderwerp is **De data**.",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 1,
+"ctx": "De hersenen van dementerenden zijn in kaart gebracht door artsen van het UMCG.",
+"x": "Het onderwerp is **De hersenen van dementerenden**.",
+"bk": "Lesboek H20 opdr. 6d",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "Een groot deel van de vluchtelingen maakt weinig kans op asiel.",
+"x": "Het onderwerp is **Een groot deel van de vluchtelingen**.",
+"bk": "Lesboek H20 opdr. 6e",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "Een massa voetbalsupporters gooide vuurwerkbommen op het veld.",
+"x": "Het onderwerp is **Een massa voetbalsupporters**.",
+"bk": "Lesboek H20 opdr. 6f",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "Zijn verzameling oldtimers is een paar miljoen waard.",
+"x": "Het onderwerp is **Zijn verzameling oldtimers**.",
+"bk": "Lesboek H20 opdr. 6g",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 0,
+"ctx": "In Afrika is het gemiddeld aantal kinderen per vrouw enorm gedaald.",
+"x": "Het onderwerp is **het gemiddeld aantal kinderen per vrouw**.",
+"bk": "Lesboek H20 opdr. 6h",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 1,
+"ctx": "De kleinere stenen van Stonehenge blijken afkomstig uit steengroeves in Wales.",
+"x": "Het onderwerp is **De kleinere stenen van Stonehenge**.",
+"bk": "Lesboek H20 opdr. 6i",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is het onderwerp enkelvoud of meervoud?",
+"opts": [
+"enkelvoud",
+"meervoud"
+],
+"a": 1,
+"ctx": "Op maandag zijn alle musea gesloten.",
+"x": "Het onderwerp is **alle musea**.",
+"bk": "Lesboek H20 opdr. 6j",
+"check": true,
+"keep": true
+},
+{
+"k": "rko",
+"s": "Die kat / spint / op je schoot / voor de gezelligheid.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 12"
+},
+{
+"k": "rko",
+"s": "Het KNMI / waarschuwt / voor extreem weer.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 12"
+},
+{
+"k": "rko",
+"s": "Haar moeder / is / ontzettend blij.",
+"l": [
+"ow",
+"pv",
+"x"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 12"
+},
+{
+"k": "rko",
+"s": "Rusland / schendt / het luchtruim van Turkije.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 84"
+},
+{
+"k": "rko",
+"s": "De in Queens geboren 70-jarige Republikein / won / de verkiezingen.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 84"
+},
+{
+"k": "rko",
+"s": "Mix / eerst / de ingrediënten.",
+"l": [
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"pv",
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 84",
+"why": {
+"ow": "Dit is een zin in de **gebiedende wijs**: die heeft geen onderwerp."
+}
+},
+{
+"k": "rko",
+"s": "Gisteren / heeft / de politie / een inval / gedaan / in een hennepkwekerij.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"ow"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true
+},
+{
+"k": "mc",
+"q": "Wat ontbreekt in deze zin?",
+"opts": [
+"de persoonsvorm",
+"het onderwerp",
+"allebei"
+],
+"a": 2,
+"ctx": "Inleveren vóór 12 uur.",
+"x": "*Inleveren* is geen persoonsvorm (het verandert niet bij de tijd- of getalproef) en er staat niet wie iets doet.",
+"bk": "Lesboek H20 opdr. 7a",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat ontbreekt in deze zin?",
+"opts": [
+"de persoonsvorm",
+"het onderwerp",
+"allebei"
+],
+"a": 2,
+"ctx": "Nu ook vissticks in familiepak.",
+"x": "Er staat geen werkwoord in, dus ook geen persoonsvorm en geen onderwerp.",
+"bk": "Lesboek H20 opdr. 7b",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat ontbreekt in deze zin?",
+"opts": [
+"de persoonsvorm",
+"het onderwerp",
+"allebei"
+],
+"a": 1,
+"ctx": "Pas op, glad oppervlak.",
+"x": "*Pas (op)* is een persoonsvorm in de gebiedende wijs. Zinnen in de gebiedende wijs hebben geen onderwerp.",
+"bk": "Lesboek H20 opdr. 7c",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat ontbreekt in deze zin?",
+"opts": [
+"de persoonsvorm",
+"het onderwerp",
+"allebei"
+],
+"a": 2,
+"ctx": "Gelukkig maar!",
+"x": "Er staat geen werkwoord in, dus ook geen persoonsvorm en geen onderwerp.",
+"bk": "Lesboek H20 opdr. 7d",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke vraag stel je om het onderwerp te vinden?",
+"opts": [
+"Wie of wat + persoonsvorm?",
+"Wie of wat + werkwoordelijk gezegde + onderwerp?",
+"Aan of voor wie + gezegde + onderwerp + lijdend voorwerp?",
+"Waar + onderwerp + gezegde?"
+],
+"a": 0,
+"bk": "Lesboek blz. 84"
+},
+{
+"k": "tf",
+"q": "Een zin in de gebiedende wijs heeft geen onderwerp.",
+"a": true,
+"x": "*Mix eerst de ingrediënten.* Ook sommige reclamezinnen hebben geen onderwerp: *Lekker makkelijk!*"
+},
+{
+"k": "mc",
+"q": "Welke rol (argument) is het onderwerp bij valentie?",
+"opts": [
+"de eerste rol",
+"de tweede rol",
+"de derde rol",
+"geen rol: het is een adjunct"
+],
+"a": 0,
+"bk": "PPT dia 33",
+"keep": true
+}
+],
+"n": 12
+},
+{
+"id": "wg",
+"nav": "H21.2",
+"title": "Werkwoordelijk gezegde",
+"pages": "Lesboek blz. 86-89",
+"bron": [
+{
+"src": "bronnen/b86.jpg",
+"cap": "Lesboek blz. 86"
+},
+{
+"src": "bronnen/b88.jpg",
+"cap": "Lesboek blz. 88"
+},
+{
+"src": "bronnen/b89.jpg",
+"cap": "Lesboek blz. 89"
+},
+{
+"src": "slides/s21.jpg",
+"cap": "PPT dia 21"
+},
+{
+"src": "slides/s22.jpg",
+"cap": "PPT dia 22"
+},
+{
+"src": "slides/s28.jpg",
+"cap": "PPT dia 28"
+},
+{
+"src": "slides/s29.jpg",
+"cap": "PPT dia 29"
+}
+],
+"doelen": [
+"Je leert welke soorten werkwoorden er zijn en hoe je het werkwoordelijk gezegde kunt herkennen."
+],
+"kern": [
+"Elke zin bevat een gezegde. Het werkwoordelijk gezegde ‘zegt’ wat het onderwerp doet. Het **werkwoordelijk gezegde** bestaat uit de **persoonsvorm en alle andere werkwoorden** in de zin, in de volgorde waarin ze in de zin staan.",
+"In een werkwoordelijk gezegde zit altijd maar **één zelfstandig werkwoord**, soms aangevuld met één of meer **hulpwerkwoorden**.",
+"Een **zelfstandig werkwoord** kan ‘zelfstandig’ in een zin staan en kan niet worden weggelaten: Ronald *schrijft* een brief. **Hulpwerkwoorden** ‘helpen’ de zin in een bepaalde tijd of vorm te zetten en komen niet ‘zelfstandig’ voor: Nienke *zal* een marathon lopen. Wesley *heeft* Chantal gebeld.",
+"Zoek de persoonsvorm en alle andere werkwoorden in de zin: Wij *hebben* hem nooit meer *gezien* (hebben = hww; gezien = zww). Als de persoonsvorm het enige werkwoord is, is de persoonsvorm óók het wg: Al Gore *maakt* een tweede klimaatfilm.",
+"Let op **scheidbare werkwoorden**: beide delen horen bij het wg: Sam *belde* mij gisteren nog heel laat *op*. Let op **wederkerende werkwoorden**: daar hoort een vorm van ‘zich’ bij: Ik *vergiste me* behoorlijk.",
+"De woorden **‘te’ en ‘aan het’** horen ook bij het wg: Kim *zit* al de hele avond *te appen*. Kim *is* al de hele avond *aan het appen*.",
+"Een vaste uitdrukking met een werkwoord (een **werkwoordelijke uitdrukking**) is in zijn geheel het wg: Ik *ga uit mijn dak*! Hij *is de kluts kwijt*."
+],
+"let": [
+"Neem alle werkwoorden, in de volgorde van de zin: *Dit weekend wil ik een spijkerbroek gaan kopen* → wg = **wil gaan kopen**.",
+"Vergeet het losse deel van een scheidbaar werkwoord (*op*, *uit*, *aan*, *af*) en *zich/me* niet: die staan vaak ver van de persoonsvorm.",
+"Bij een uitdrukking horen ook de andere woorden bij het wg: *De gymleraar kon de klas niet **in het gareel houden**.*"
+],
+"beg": [
+[
+"werkwoordelijk gezegde",
+"De persoonsvorm en alle andere werkwoorden in de zin; het ‘zegt’ wat het onderwerp doet."
+],
+[
+"zelfstandig werkwoord",
+"Een werkwoord dat ‘zelfstandig’ in een zin kan staan en niet kan worden weggelaten."
+],
+[
+"hulpwerkwoord",
+"Een werkwoord dat de zin ‘helpt’ in een bepaalde tijd of vorm te zetten en niet ‘zelfstandig’ voorkomt."
+],
+[
+"werkwoordelijke uitdrukking",
+"Een vaste uitdrukking met een werkwoord; die is in zijn geheel het werkwoordelijk gezegde."
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "Voor het eerst / is / een Nederlands huisdier / gekloond.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Veel mensen / kopen / tegenwoordig / een elektrische auto.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oudste menselijke voetafdrukken / zijn / buiten Afrika / gevonden.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / zou / graag / op die functie / hebben willen solliciteren.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"x",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Waarom / zit / jij / altijd / zo / te zeuren / over de macht van Google?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"wg",
+"x"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Siri, de stem van mijn iPhone, / vergist / zich / nooit!",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / zit / lekker in mijn vel.",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "De topman van Credit Suisse / ziet / bij nader inzien / af / van een deel van zijn bonus.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg",
+"x"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Het Glazen Huis / krijgt / te maken / met strenge beveiligingsmaatregelen.",
+"l": [
+"ow",
+"pv",
+"wg",
+"x"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Door klimaatverandering / is / het ijs op de poolkappen / in rap tempo / aan het smelten.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 6j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / moet / mijn broer / nodig / eens / aan de tand voelen / over zijn nieuwe vriendin.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"bwb",
+"wg",
+"x"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7a",
+"check": true
+},
+{
+"k": "rko",
+"s": "De gymleraar / kon / de klas / niet / in het gareel houden.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De bokser / zag / sterretjes / na de rake klap van zijn tegenstander.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Heb / jij / weleens / een blauwtje gelopen?",
+"l": [
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7d",
+"check": true
+},
+{
+"k": "rko",
+"s": "De frauderende penningmeester / was / met de noorderzon vertrokken.",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / zal / maar / direct / met de deur in huis vallen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb",
+"wg"
+],
+"steps": [
+"wg"
+],
+"q": "Werkwoordelijke uitdrukking. Zoek in deze zin:",
+"bk": "Lesboek H21 opdr. 7f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wij / hebben / hem / nooit meer / gezien.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Al Gore / maakt / een tweede klimaatfilm.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Sam / belde / mij / gisteren / nog heel laat / op.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Ik / vergiste / me / behoorlijk.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Kim / zit / al de hele avond / te appen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Kim / is / al de hele avond / aan het appen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Ik / ga / uit mijn dak!",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Hij / is / de kluts kwijt.",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "rko",
+"s": "Dit weekend / wil / ik / een spijkerbroek / gaan kopen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 22"
+},
+{
+"k": "rko",
+"s": "Mijn zusjes / zitten / hun huiswerk / te maken.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 22"
+},
+{
+"k": "rko",
+"s": "Ronald / zou / een brief / hebben willen schrijven.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"pv",
+"wg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 86"
+},
+{
+"k": "mc",
+"q": "Welk werkwoord is het **zelfstandig werkwoord**?",
+"opts": [
+"schrijven",
+"zou",
+"hebben",
+"willen"
+],
+"a": 0,
+"ctx": "Ronald zou een brief hebben willen schrijven.",
+"x": "Als er meer werkwoorden in de zin staan, is er slechts één het zelfstandig werkwoord.",
+"bk": "Lesboek blz. 86"
+},
+{
+"k": "mc",
+"q": "Welk werkwoord is het **zelfstandig werkwoord**?",
+"opts": [
+"gezien",
+"hebben"
+],
+"a": 0,
+"ctx": "Wij hebben hem nooit meer gezien.",
+"x": "*hebben* = hulpwerkwoord, *gezien* = zelfstandig werkwoord.",
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "mc",
+"q": "Wat doet het hulpwerkwoord in deze zin?",
+"opts": [
+"Het zet de zin in een bepaalde tijd",
+"Het zet de zin in een bepaalde vorm (lijdend)",
+"Het is het zelfstandig werkwoord",
+"Het is het onderwerp"
+],
+"a": 0,
+"ctx": "Nienke **zal** een marathon lopen.",
+"bk": "Lesboek blz. 86"
+},
+{
+"k": "mc",
+"q": "Wat doet het hulpwerkwoord in deze zin?",
+"opts": [
+"Het zet de zin in een bepaalde vorm (lijdend)",
+"Het zet de zin in een bepaalde tijd",
+"Het is het zelfstandig werkwoord",
+"Het is het onderwerp"
+],
+"a": 0,
+"ctx": "Chantal **is** door Wesley gebeld.",
+"bk": "Lesboek blz. 86"
+},
+{
+"k": "tf",
+"q": "In een werkwoordelijk gezegde zit altijd maar één zelfstandig werkwoord.",
+"a": true,
+"x": "Soms aangevuld met één of meer hulpwerkwoorden."
+},
+{
+"k": "tf",
+"q": "Als de persoonsvorm het enige werkwoord in de zin is, is de persoonsvorm ook het werkwoordelijk gezegde.",
+"a": true,
+"x": "*Al Gore **maakt** een tweede klimaatfilm.* (maakt = zww)"
+},
+{
+"k": "mc",
+"q": "Wat hoort er bij een **scheidbaar werkwoord** bij het wg?",
+"opts": [
+"Beide delen: *belde … op*",
+"Alleen de persoonsvorm: *belde*",
+"Alleen het losse deel: *op*",
+"Niets: het is een bwb"
+],
+"a": 0,
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "mc",
+"q": "Wat hoort er bij een **wederkerend werkwoord** bij het wg?",
+"opts": [
+"Een vorm van *zich*: *vergiste me*",
+"Alleen het werkwoord: *vergiste*",
+"Het onderwerp: *ik vergiste*",
+"Niets extra"
+],
+"a": 0,
+"bk": "Lesboek blz. 88"
+},
+{
+"k": "pick",
+"q": "Welke woorden horen ook bij het werkwoordelijk gezegde? Kies er drie.",
+"opts": [
+"te (zit te appen)",
+"aan het (is aan het appen)",
+"zich/me bij een wederkerend werkwoord",
+"het lidwoord van het lijdend voorwerp",
+"niet"
+],
+"ok": [
+"te (zit te appen)",
+"aan het (is aan het appen)",
+"zich/me bij een wederkerend werkwoord"
+]
+}
+],
+"n": 12
+},
+{
+"id": "pred",
+"nav": "Reader",
+"title": "Predicatie: wg of ng?",
+"pages": "Reader blz. 4-5 + PPT",
+"bron": [
+{
+"src": "bronnen/r4.jpg",
+"cap": "Reader blz. 4"
+},
+{
+"src": "bronnen/r5.jpg",
+"cap": "Reader blz. 5"
+},
+{
+"src": "slides/s14.jpg",
+"cap": "PPT dia 14"
+},
+{
+"src": "slides/s16.jpg",
+"cap": "PPT dia 16"
+},
+{
+"src": "slides/s18.jpg",
+"cap": "PPT dia 18"
+},
+{
+"src": "slides/s19.jpg",
+"cap": "PPT dia 19"
+},
+{
+"src": "slides/s20.jpg",
+"cap": "PPT dia 20"
+},
+{
+"src": "slides/s21.jpg",
+"cap": "PPT dia 21"
+},
+{
+"src": "slides/s23.jpg",
+"cap": "PPT dia 23"
+},
+{
+"src": "slides/s25.jpg",
+"cap": "PPT dia 25"
+},
+{
+"src": "slides/s27.jpg",
+"cap": "PPT dia 27"
+}
+],
+"doelen": [
+"Je kent de twee soorten predicatie: doen-predicatie en zijn-predicatie.",
+"Je weet het verschil tussen het werkwoordelijk gezegde (wg) en het naamwoordelijk gezegde (ng)."
+],
+"kern": [
+"Predicatie klinkt als een moeilijk woord, maar het komt op het volgende neer. In iedere zin wordt iets uitgedrukt, namelijk: iemand of iets **doet iets**, of iemand of iets **is iets**. Deze twee soorten noemen we predicatie.",
+"Er zijn dus twee soorten predicatie: **doen-predicatie**: *Papa gaat slapen.* (Papa doet iets, namelijk gaan slapen.) **zijn-predicatie**: *Mama is lief.* (Mama is iets, namelijk lief.)",
+"Voordat je gaat ontleden, kijk je eerst naar dit verschil: is het een ‘doen’ of een ‘zijn’? Daarna kun je volgende stappen zetten voor het ontleden.",
+"**Werkwoordelijk gezegde = doen-predicatie** (actie, handeling): alle werkwoorden in de zin. *Papa gaat slapen.* wg = gaat slapen",
+"**Naamwoordelijk gezegde = zijn-predicatie** (toestand, eigenschap): alle werkwoorden in de zin + **naamwoordelijk deel** (bijvoeglijk of zelfstandig naamwoord). *Mama is lief.* ng = is lief. *Die vrouw was een beroemde dokter.* ng = was een beroemde dokter",
+"Bij zinnen met een doen-kern is het kernwoord een **werkwoord** (zelfstandig werkwoord), dus wg. Bij zinnen met een zijn-kern is het kernwoord een **naamwoord** (bn of zn), dus ng.",
+"Zinnen met een ng hoef je niet helemaal te ontleden, maar je moet wel het verschil tussen wg en ng weten."
+],
+"let": [
+"Kijk naar de betekenis van de hele zin, niet alleen naar één woord: *Mijn tante **is aan het zingen*** is doen (wg), *Mijn oom **is arts geworden*** is zijn (ng).",
+"Bij een ng hoort het naamwoordelijk deel bij het gezegde: *Remco is voor altijd mijn vriend* → ng = **is mijn vriend** (*voor altijd* hoort er niet bij)."
+],
+"beg": [
+[
+"predicatie",
+"Datgene dat wordt uitgedrukt in een zin, namelijk: iemand of iets doet iets, of iemand of iets is iets. Bij zinnen heb je te maken met een ‘doen-predicatie’ of een ‘zijn-predicatie’."
+],
+[
+"naamwoordelijk gezegde",
+"Het gezegde bij een zijn-predicatie: alle werkwoorden in de zin + het naamwoordelijk deel (bijvoeglijk of zelfstandig naamwoord)."
+]
+],
+"qs": [
+{
+"k": "sort",
+"q": "Peuterzinnetjes: zit er tussen de twee woorden een doen-betekenis of een zijn-betekenis?",
+"cats": [
+"doen",
+"zijn"
+],
+"items": [
+[
+"mama lief",
+"zijn"
+],
+[
+"papa slapen",
+"doen"
+],
+[
+"popje stout",
+"zijn"
+],
+[
+"meloen bah",
+"zijn"
+],
+[
+"oma breien",
+"doen"
+],
+[
+"tante zingen",
+"doen"
+],
+[
+"broertje boos",
+"zijn"
+],
+[
+"treintje tsjoektsjoek",
+"doen"
+],
+[
+"auto rood",
+"zijn"
+],
+[
+"Tommie lachen",
+"doen"
+],
+[
+"hondje blaffen",
+"doen"
+],
+[
+"snoepje lekker",
+"zijn"
+]
+]
+},
+{
+"k": "sort",
+"q": "Doen-predicatie (wg) of zijn-predicatie (ng)?",
+"cats": [
+"doen (wg)",
+"zijn (ng)"
+],
+"items": [
+[
+"Mama is heel erg lief.",
+"zijn (ng)"
+],
+[
+"Papa gaat lekker slapen.",
+"doen (wg)"
+],
+[
+"De pop was stout.",
+"zijn (ng)"
+],
+[
+"De meloen is vies geworden.",
+"zijn (ng)"
+],
+[
+"Oma zit te breien in haar stoel.",
+"doen (wg)"
+],
+[
+"Mijn tante is aan het zingen.",
+"doen (wg)"
+],
+[
+"Mijn broertje wordt al een grote jongen.",
+"zijn (ng)"
+],
+[
+"De trein rijdt over het spoor.",
+"doen (wg)"
+],
+[
+"Onze auto is een wrak.",
+"zijn (ng)"
+],
+[
+"Tommie moet lachen.",
+"doen (wg)"
+],
+[
+"Dat hondje zal toch niet gaan blaffen?",
+"doen (wg)"
+],
+[
+"Dat snoepje lijkt mij heel lekker.",
+"zijn (ng)"
+]
+]
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = rent",
+"ng = rent hard",
+"wg = rent hard door het bos",
+"ng = is hard"
+],
+"a": 0,
+"ctx": "Linda rent hard door het bos.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 25"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = koop",
+"ng = koop lekkere gebakjes",
+"wg = koop ik",
+"ng = lekkere"
+],
+"a": 0,
+"ctx": "Bij de bakker koop ik lekkere gebakjes.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 25"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = is mijn vriend",
+"wg = is",
+"ng = is voor altijd",
+"wg = is mijn vriend"
+],
+"a": 0,
+"ctx": "Remco is voor altijd mijn vriend.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 25"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = was aan het lezen",
+"wg = was lezen",
+"ng = was een boek",
+"wg = aan het lezen"
+],
+"a": 0,
+"ctx": "Mascha was eergisteren de hele avond een boek aan het lezen.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 25"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = bleek architect te zijn geworden",
+"wg = bleek te zijn geworden",
+"ng = architect",
+"wg = bleek"
+],
+"a": 0,
+"ctx": "Tom bleek toch architect te zijn geworden.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 25"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = zal gaan bakken",
+"wg = zal bakken",
+"ng = zal een heerlijke appeltaart",
+"wg = gaan bakken"
+],
+"a": 0,
+"ctx": "Mijn broertje zal een heerlijke appeltaart gaan bakken.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = gaan hardlopen",
+"wg = gaan",
+"ng = gaan hardlopen",
+"wg = hardlopen"
+],
+"a": 0,
+"ctx": "Volgende week gaan we hardlopen in het park.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = schijnt heel aardig te zijn",
+"wg = schijnt te zijn",
+"ng = is aardig",
+"wg = schijnt"
+],
+"a": 0,
+"ctx": "Die nieuwe leraar muziek schijnt heel aardig te zijn.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = is arts geworden",
+"wg = is geworden",
+"ng = is sinds gisteren",
+"wg = is arts geworden"
+],
+"a": 0,
+"ctx": "Mijn oom is sinds gisteren arts geworden.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = leert",
+"ng = leert heel goed",
+"wg = leert altijd",
+"ng = goed"
+],
+"a": 0,
+"ctx": "Hij leert altijd heel goed voor zijn proefwerk.",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"wg = zullen gaan fietsen",
+"wg = gaan fietsen",
+"ng = zullen fietsen",
+"wg = zullen"
+],
+"a": 0,
+"ctx": "Zullen we vandaag gaan fietsen?",
+"x": "Doen-predicatie: alle werkwoorden in de zin.",
+"bk": "PPT dia 27"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = is autocoureur geworden",
+"wg = is geworden",
+"ng = is stoer",
+"wg = is autocoureur geworden"
+],
+"a": 0,
+"ctx": "Het stoere meisje is autocoureur geworden.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 23"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = is de allerliefste vader van de hele wereld",
+"wg = is",
+"ng = is mijn pa",
+"wg = is de allerliefste vader"
+],
+"a": 0,
+"ctx": "Mijn pa is de allerliefste vader van de hele wereld.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 23"
+},
+{
+"k": "mc",
+"q": "Wat is het gezegde?",
+"opts": [
+"ng = was een beroemde dokter",
+"wg = was",
+"ng = was beroemd",
+"wg = was een beroemde dokter"
+],
+"a": 0,
+"ctx": "Die vrouw was een beroemde dokter.",
+"x": "Zijn-predicatie: alle werkwoorden + het naamwoordelijk deel.",
+"bk": "PPT dia 21"
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Linda rent hard door het bos.",
+"bk": "PPT dia 25",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Bij de bakker koop ik lekkere gebakjes.",
+"bk": "PPT dia 25",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Remco is voor altijd mijn vriend.",
+"bk": "PPT dia 25",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Mascha was eergisteren de hele avond een boek aan het lezen.",
+"bk": "PPT dia 25",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Tom bleek toch architect te zijn geworden.",
+"bk": "PPT dia 25",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Mijn broertje zal een heerlijke appeltaart gaan bakken.",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Volgende week gaan we hardlopen in het park.",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Die nieuwe leraar muziek schijnt heel aardig te zijn.",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Mijn oom is sinds gisteren arts geworden.",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Hij leert altijd heel goed voor zijn proefwerk.",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"ctx": "Zullen we vandaag gaan fietsen?",
+"bk": "PPT dia 27",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Het stoere meisje is autocoureur geworden.",
+"bk": "PPT dia 23",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Mijn pa is de allerliefste vader van de hele wereld.",
+"bk": "PPT dia 23",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Is dit een doen-predicatie of een zijn-predicatie?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 1,
+"ctx": "Die vrouw was een beroemde dokter.",
+"bk": "PPT dia 21",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Uit welke twee delen bestaat een **naamwoordelijk gezegde**?",
+"opts": [
+"Alle werkwoorden + het naamwoordelijk deel (bn of zn)",
+"De persoonsvorm + het onderwerp",
+"Het zelfstandig werkwoord + de hulpwerkwoorden",
+"Het onderwerp + het lijdend voorwerp"
+],
+"a": 0,
+"bk": "Reader blz. 4"
+},
+{
+"k": "mc",
+"q": "Welke soort predicatie hoort bij het **werkwoordelijk** gezegde?",
+"opts": [
+"doen-predicatie",
+"zijn-predicatie"
+],
+"a": 0,
+"bk": "Reader blz. 4",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke woordsoort is het kernwoord bij een zin met een **zijn-kern**?",
+"opts": [
+"een naamwoord (bijvoeglijk of zelfstandig naamwoord)",
+"een zelfstandig werkwoord",
+"een hulpwerkwoord",
+"een voorzetsel"
+],
+"a": 0,
+"bk": "PPT dia 19"
+},
+{
+"k": "mc",
+"q": "Welke woordsoort is het kernwoord bij een zin met een **doen-kern**?",
+"opts": [
+"een werkwoord (zelfstandig werkwoord)",
+"een naamwoord",
+"een lidwoord",
+"een voorzetsel"
+],
+"a": 0,
+"bk": "PPT dia 19"
+},
+{
+"k": "tf",
+"q": "*Mijn tante is aan het zingen.* Dit is een zijn-predicatie, want er staat *is* in.",
+"a": false,
+"x": "De tante **doet** iets: zingen. wg = is aan het zingen. Kijk naar de betekenis van de hele zin.",
+"check": true
+},
+{
+"k": "mc",
+"q": "Wat wordt er in iedere zin uitgedrukt?",
+"opts": [
+"Iemand of iets doet iets, of iemand of iets is iets",
+"Wie of wat de persoonsvorm is",
+"Hoeveel zinsdelen er zijn",
+"In welke tijd de zin staat"
+],
+"a": 0,
+"bk": "Reader blz. 4"
+}
+],
+"fig": [
+[
+"slides/s18.jpg",
+"De kinderzinnetjes uitgewerkt tot volwassen zinnen: doen-kern of zijn-kern? (PPT dia 18)"
+]
+]
+},
+{
+"id": "lv",
+"nav": "H22",
+"title": "Lijdend voorwerp",
+"pages": "Lesboek blz. 90-91",
+"bron": [
+{
+"src": "bronnen/b90.jpg",
+"cap": "Lesboek blz. 90"
+},
+{
+"src": "bronnen/b91.jpg",
+"cap": "Lesboek blz. 91"
+},
+{
+"src": "slides/s34.jpg",
+"cap": "PPT dia 34"
+}
+],
+"doelen": [
+"Je leert hoe je het lijdend voorwerp en het meewerkend voorwerp herkent in een zin."
+],
+"kern": [
+"In sommige zinnen ondergaat iets of iemand de ‘werking’ van het gezegde. Dit zinsdeel wordt het **lijdend voorwerp** genoemd. ‘Lijden’ is een ouderwets woord voor ‘ondergaan’.",
+"**Zo herken je het lijdend voorwerp:** stel de vraag **wie of wat + werkwoordelijk gezegde + onderwerp?** De piloot hoorde *het gear-down signaal* op tijd. (Wat hoorde de piloot?)",
+"Het lijdend voorwerp kan één woord zijn of een woordgroep en **begint nooit met een voorzetsel**: Zij ziet *hem*. Máxima doet *iets* voor het kunstonderwijs. Boris eet graag *knapperige, gerookte varkensoren*.",
+"Als je van een actieve zin een passieve zin maakt, wordt het lijdend voorwerp het **onderwerp**: Ik eet *een appel*. → *Een appel* wordt door mij gegeten.",
+"Het lv is meestal de **patiëns**: de ‘persoon’ die de handeling ondergaat. Valentie: het is de **tweede rol (argument)** in de zin."
+],
+"let": [
+"Niet elke zin heeft een lijdend voorwerp: *Gisteren wandelde Sylvia langs het strand.*",
+"In een lijdende (passieve) zin is er geen lv: *In Noorwegen werd een zwaard gevonden.* Daar is *een zwaard* het onderwerp.",
+"Het lv kan vooraan staan: ***Een dieet** volg je nooit zomaar.* En *zich/je/me* bij een wederkerend werkwoord is geen lv, dat hoort bij het wg."
+],
+"beg": [
+[
+"lijdend voorwerp",
+"Het zinsdeel dat de ‘werking’ van het gezegde ondergaat; vraag: wie of wat + werkwoordelijk gezegde + onderwerp?"
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "Een ontsnapte hond / heeft / korte tijd / het verkeer / ontregeld.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Amsterdam / krijgt / het eerste mopshondencafé van Nederland.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1b",
+"check": true
+},
+{
+"k": "rko",
+"s": "Engelse baby met zeldzame hartafwijking / overleeft / drie zware operaties.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De gemeente / zal / extra vrouwentoiletten / op straat / plaatsen / tijdens carnaval.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Chinese miljonair / betaalt / bijna 9000 euro / voor een glas whisky.",
+"l": [
+"ow",
+"pv",
+"lv",
+"x"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De visboer / wast / zijn handen / na het werken / altijd / grondig.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"bwb",
+"bwb"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1f",
+"check": true
+},
+{
+"k": "rko",
+"s": "De actievoerders / deelden / flyers / uit / aan voorbijgangers.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Australische tiener / heeft / ternauwernood / een aanval van een witte haai / overleefd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Archeologen / hebben / in de Noordzee / het wrak van een Duitse onderzeeër uit de Eerste Wereldoorlog / ontdekt.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1i",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Noorwegen / werd / vorige week / een zwaard uit de tijd van de Vikingen / gevonden / door twee jagers.",
+"l": [
+"bwb",
+"pv",
+"bwb",
+"ow",
+"wg",
+"x"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 1j",
+"check": true,
+"why": {
+"lv": "Dit is een lijdende (passieve) zin: wat gevonden wordt, is hier het **onderwerp**. Er is geen lijdend voorwerp."
+}
+},
+{
+"k": "rko",
+"s": "Eindhoven / heeft / de carnavalsoptocht / afgezegd / vanwege exceptioneel harde windstoten.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Coca-Cola / stelt / een nieuwe CEO / aan.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Je / hebt / je / enorm / vergist / in die calculatie.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb",
+"wg",
+"x"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2d",
+"check": true,
+"why": {
+"lv": "*je* hoort bij het wederkerende werkwoord *zich vergissen*: het hoort bij het wg. Er is geen lijdend voorwerp."
+}
+},
+{
+"k": "rko",
+"s": "De vrouw van Herman Brood / herinnerde / zich / een mooi moment uit haar leven.",
+"l": [
+"ow",
+"pv",
+"wg",
+"lv"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De voor- en tegenstanders van het AZC / schelden / elkaar / uit / tijdens de inspraakavond.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Soms / heb / je / 's ochtends / onder de douche / de beste ideeën.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"lv"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wie van jullie / mag / ik / noteren / als teamleider?",
+"l": [
+"lv",
+"pv",
+"ow",
+"wg",
+"x"
+],
+"steps": [
+"wg",
+"ow",
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Onder de douche / zingt / hij / altijd / keihard / Satisfaction.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"lv"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 34"
+},
+{
+"k": "rko",
+"s": "Pieter / heeft / Anna / gisteren nog / gezien.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 34"
+},
+{
+"k": "rko",
+"s": "Pieter / heeft / haar / gisteren nog / gezien.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 34"
+},
+{
+"k": "rko",
+"s": "Iedereen / verdient / liefde.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 34"
+},
+{
+"k": "rko",
+"s": "De piloot / hoorde / het gear-down signaal / op tijd.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 90"
+},
+{
+"k": "rko",
+"s": "Boris / eet / graag / knapperige, gerookte varkensoren.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 90"
+},
+{
+"k": "rko",
+"s": "Gisteren / wandelde / Sylvia / langs het strand.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"lv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Reader blz. 6",
+"why": {
+"lv": "*wandelen* heeft valentie 1: iemand wandelt. Er is geen lijdend voorwerp."
+}
+},
+{
+"k": "mc",
+"q": "Wat gebeurt er met het lijdend voorwerp als je van een actieve zin een passieve zin maakt?",
+"opts": [
+"Het wordt het onderwerp",
+"Het verdwijnt",
+"Het wordt het meewerkend voorwerp",
+"Het wordt een bijwoordelijke bepaling"
+],
+"a": 0,
+"ctx": "Ik eet *een appel*. → *Een appel* wordt door mij gegeten.",
+"bk": "Lesboek blz. 90"
+},
+{
+"k": "tf",
+"q": "Een lijdend voorwerp kan met een voorzetsel beginnen.",
+"a": false,
+"x": "Een lijdend voorwerp begint nooit met een voorzetsel!"
+},
+{
+"k": "mc",
+"q": "Welke vraag stel je om het lijdend voorwerp te vinden?",
+"opts": [
+"Wie of wat + werkwoordelijk gezegde + onderwerp?",
+"Wie of wat + persoonsvorm?",
+"Aan of voor wie + gezegde + onderwerp + lijdend voorwerp?",
+"Wanneer + onderwerp + gezegde?"
+],
+"a": 0,
+"bk": "Lesboek blz. 90"
+},
+{
+"k": "pick",
+"q": "Wat kan een lijdend voorwerp zijn? Kies er drie.",
+"opts": [
+"een zelfstandig naamwoord",
+"een woordgroep met een zelfstandig naamwoord als kern",
+"een persoonlijk voornaamwoord (hem, haar)",
+"een woordgroep die met een voorzetsel begint"
+],
+"ok": [
+"een zelfstandig naamwoord",
+"een woordgroep met een zelfstandig naamwoord als kern",
+"een persoonlijk voornaamwoord (hem, haar)"
+]
+},
+{
+"k": "mc",
+"q": "Welke rol (argument) is het lijdend voorwerp bij valentie?",
+"opts": [
+"de tweede rol",
+"de eerste rol",
+"de derde rol",
+"geen rol: het is een adjunct"
+],
+"a": 0,
+"bk": "PPT dia 34",
+"keep": true
+}
+]
+},
+{
+"id": "mv",
+"nav": "H22",
+"title": "Meewerkend voorwerp",
+"pages": "Lesboek blz. 92-93",
+"bron": [
+{
+"src": "bronnen/b92.jpg",
+"cap": "Lesboek blz. 92"
+},
+{
+"src": "bronnen/b93.jpg",
+"cap": "Lesboek blz. 93"
+},
+{
+"src": "slides/s35.jpg",
+"cap": "PPT dia 35"
+}
+],
+"doelen": [
+"Je leert hoe je het lijdend voorwerp en het meewerkend voorwerp herkent in een zin."
+],
+"kern": [
+"In sommige zinnen is er naast een onderwerp en lijdend voorwerp ook nog een derde partij. Dit is iemand die iets krijgt of verneemt of iemand voor wie iets wordt gedaan. Dit zinsdeel wordt het **meewerkend voorwerp** genoemd, omdat het ‘meewerkt’ aan wat het onderwerp ‘doet’.",
+"**Zo herken je het meewerkend voorwerp:** noteer eerst het ow, wg en lv. Stel dan de vraag **aan of voor wie of wat + gezegde + onderwerp + lijdend voorwerp?** De makelaar gaf *de koper* drie dagen bedenktijd. Zal ik een kopje koffie *voor je* zetten?",
+"Het meewerkend voorwerp kan één woord zijn of een woordgroep: De Rijdende Rechter zegt *hun* de waarheid. Hij geeft *niemand* het voordeel van de twijfel.",
+"Trucje: als er geen ‘aan’ of ‘voor’ in het zinsdeel staat, moet je het erbij kunnen denken: Sanne is (aan) *mij* €100 schuldig. Hij schenkt (voor) *haar* een glas wijn in.",
+"Het mv is meestal een levend wezen of een instantie (de **recipiëns** = de ontvangende ‘persoon’), maar soms ook een ding of iets abstracts: Zij heeft *de kast* een lik verf gegeven. Zij geven prioriteit *aan samenwerking*.",
+"Valentie: het mv is de **derde rol (argument)** in de zin."
+],
+"let": [
+"Zonder *aan/voor* staat het mv vóór het lv: *De ober serveerde **de gasten** een zevengangendiner.* Draai je ze om, dan verandert de betekenis.",
+"Niet elk zinsdeel met *voor* is een mv: in *De oplichters verkochten **voor honderden euro's** neptickets* gaat het om hoeveel (bwb). Vraag: aan/voor **wie**?",
+"Ook *jezelf* kan mv zijn: *Je bespaart **jezelf** heel wat werk op die manier.*"
+],
+"beg": [
+[
+"meewerkend voorwerp",
+"Iemand die iets krijgt of verneemt of iemand voor wie iets wordt gedaan; vraag: aan of voor wie + gezegde + onderwerp + lijdend voorwerp?"
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "De ober / serveerde / de gasten / een zevengangendiner.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Kinderen / lezen / boeken / voor / aan honden en katten in het asiel.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De gearresteerde man / probeerde / de politie / het misverstand / uit te leggen.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oud-coureur / moet / 10 miljoen euro / terugbetalen / aan een voormalige sponsor.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Artsen in de VS / schrijven / hun patiënten / te snel / te zware pijnstillers / voor, / aldus experts.",
+"l": [
+"ow",
+"pv",
+"mv",
+"bwb",
+"lv",
+"wg",
+"x"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wil / je / mij / 5 euro / overmaken?",
+"l": [
+"pv",
+"ow",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4g",
+"check": true
+},
+{
+"k": "rko",
+"s": "De schaatsbond / heeft / het Nederlands kampioenschap skeeleren / toegewezen / aan Heerde.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oplichters / verkochten / voor honderden euro's / neptickets / aan nietsvermoedende klanten / op Marktplaats.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv",
+"bwb"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4i",
+"check": true
+},
+{
+"k": "rko",
+"s": "De techmagnaat / schenkt / ieder jaar / miljoenen dollars / aan goede doelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Het publiek in de AFAS Live / geeft / André Hazes jr. / een daverend applaus.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Hillary Clinton / stuurde / Angela Merkel / een e-mail / vanaf haar privé-account.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"bwb"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De nieuwe eigenaar van het restaurant / belooft / de werknemers / een contractverlenging.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zoiets stoms / zal / mij / nooit meer / gebeuren.",
+"l": [
+"ow",
+"pv",
+"mv",
+"bwb",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5d",
+"check": true
+},
+{
+"k": "rko",
+"s": "De schrijver Ottolenghi / heeft / een aantal succesvolle culinaire boeken / geschreven.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Daar / zit / een vlek / op je t-shirt.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5f",
+"check": true
+},
+{
+"k": "rko",
+"s": "De autoriteiten / weigeren / de vluchtelingen / toegang tot het land.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Voor de examenkandidaten / werd / een groot gala / georganiseerd.",
+"l": [
+"mv",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / doneer / af en toe / geld / aan Amnesty International.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een dieet / volg / je / nooit / zomaar.",
+"l": [
+"lv",
+"pv",
+"ow",
+"bwb",
+"bwb"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 5j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Julia en Kim / gaven / een cadeautje / aan hun moeder.",
+"l": [
+"ow",
+"pv",
+"lv",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 35"
+},
+{
+"k": "rko",
+"s": "Mijn vriend / geeft / de poes en de hond / hun eten.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 35"
+},
+{
+"k": "rko",
+"s": "Hij / laat / al zijn geld / na / aan goede doelen.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 35"
+},
+{
+"k": "rko",
+"s": "Denise / showde / haar moeder / haar nieuwe kleren.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 34"
+},
+{
+"k": "rko",
+"s": "Zij / heeft / de kast / een lik verf / gegeven.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 35"
+},
+{
+"k": "rko",
+"s": "De makelaar / gaf / de koper / drie dagen bedenktijd.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 92"
+},
+{
+"k": "rko",
+"s": "Hij / geeft / niemand / het voordeel van de twijfel.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 92"
+},
+{
+"k": "rko",
+"s": "Je / bespaart / jezelf / heel wat werk / op die manier.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"bwb"
+],
+"steps": [
+"lv",
+"mv"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 7",
+"check": true
+},
+{
+"k": "mc",
+"q": "In welke zin krijgt **het meisje** iets beloofd?",
+"opts": [
+"De jongen belooft het meisje gouden bergen.",
+"Het meisje belooft de jongen gouden bergen."
+],
+"a": 0,
+"x": "Zonder *aan* staat het meewerkend voorwerp vóór het lijdend voorwerp: *het meisje* is het mv in de eerste zin.",
+"bk": "Lesboek H22 opdr. 6a",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Hoe controleer je of een zinsdeel een meewerkend voorwerp is?",
+"opts": [
+"Je kunt er *aan* of *voor* bij denken, of het weglaten",
+"Het begint altijd met een lidwoord",
+"Het staat altijd aan het eind van de zin",
+"Het is altijd een persoon"
+],
+"a": 0,
+"bk": "Lesboek blz. 92"
+},
+{
+"k": "mc",
+"q": "Wat is het meewerkend voorwerp?",
+"opts": [
+"haar",
+"Sanne",
+"€100",
+"er is geen"
+],
+"a": 0,
+"ctx": "Sanne is (aan) haar €100 schuldig.",
+"bk": "Lesboek blz. 92",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat is het meewerkend voorwerp?",
+"opts": [
+"tegen haar",
+"niets",
+"Hij",
+"er is geen"
+],
+"a": 0,
+"ctx": "Hij zei niets tegen haar.",
+"x": "Je kunt ook zeggen: *Hij zei (aan) haar niets.* Zij krijgt (niets) te horen.",
+"bk": "Lesboek blz. 93",
+"check": true,
+"keep": true
+},
+{
+"k": "tf",
+"q": "Een meewerkend voorwerp is altijd een persoon.",
+"a": false,
+"x": "Meestal een levend wezen of een instantie, maar soms een ding of iets abstracts: *Zij heeft **de kast** een lik verf gegeven.*"
+},
+{
+"k": "mc",
+"q": "Welke rol (argument) is het meewerkend voorwerp bij valentie?",
+"opts": [
+"de derde rol",
+"de eerste rol",
+"de tweede rol",
+"geen rol: het is een adjunct"
+],
+"a": 0,
+"bk": "PPT dia 35",
+"keep": true
+}
+]
+},
+{
+"id": "bwb",
+"nav": "H37.2",
+"title": "Bijwoordelijke bepaling",
+"pages": "Lesboek blz. 152-153",
+"bron": [
+{
+"src": "bronnen/b152.jpg",
+"cap": "Lesboek blz. 152"
+},
+{
+"src": "bronnen/b153.jpg",
+"cap": "Lesboek blz. 153"
+},
+{
+"src": "slides/s36.jpg",
+"cap": "PPT dia 36"
+},
+{
+"src": "slides/s37.jpg",
+"cap": "PPT dia 37"
+}
+],
+"doelen": [
+"Je leert hoe je de bijwoordelijke bepaling herkent in een zin."
+],
+"kern": [
+"De **bijwoordelijke bepaling** geeft extra informatie bij het gezegde, bijvoorbeeld wanneer (tijd), waar (plaats) of waarom (reden) iets gebeurt. In een zin kunnen verschillende bijwoordelijke bepalingen voorkomen.",
+"**Zo herken je de bwb:** stel de vraag **waar(heen) / wanneer / waarom / met wie of wat + onderwerp + gezegde?** Netflix gaat *wereldwijd* televisieseries beoordelen. *Direct na afloop van de Gasterra Ladies Run* ontvingen de deelnemers een goodiebag. *Vanwege geldgebrek* stelde hij de reparatie uit. Henk gaat *met Ingrid* op vakantie.",
+"Er zijn nog meer vragen te bedenken: waardoor? waarmee? hoe? hoeveel? Ook het **vraagwoord** zelf kan een bwb zijn: *Wanneer* krijg je die nieuwe smartphone?",
+"Sommige woorden zijn altijd **afzonderlijke** bijwoordelijke bepalingen, bijvoorbeeld: *niet, soms, al, zelfs, misschien, toch, ook*.",
+"Bwb = meestal de zinsdelen die overblijven. Zoek dus eerst: pv, ow, wg, lv en mv.",
+"Metaconcept: de bwb is een **adjunct**: een extra rol, niet essentieel."
+],
+"let": [
+"*niet*, *nooit*, *soms*, *altijd* zijn elk een **aparte** bwb: *Mindfulness / helpt / niet / altijd.*",
+"*wie/wat*, *welke* en *wat voor een* zijn geen bwb (dat zijn vragende voornaamwoorden). *Waar, wanneer, waarom, hoe* wel.",
+"Kun je vragen *aan/voor wie?*, dan is het een meewerkend voorwerp, geen bwb."
+],
+"beg": [
+[
+"bijwoordelijke bepaling",
+"Een zinsdeel dat extra informatie geeft bij het gezegde, bijvoorbeeld wanneer (tijd), waar (plaats) of waarom (reden) iets gebeurt."
+]
+],
+"qs": [
+{
+"k": "rko",
+"s": "Je geluksmomenten / kun / je / delen / op Facebook of Instagram!",
+"l": [
+"lv",
+"pv",
+"ow",
+"wg",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "In het weekend / hangt / kunstenaar Jasper Krabbé / op de bank / met dochter Lotus.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Waarom / zegt / een kikker / 'kwak'?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mindfulness / helpt / niet / altijd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De berg de Mont Blanc / is / in de afgelopen twee jaar / een centimeter / gekrompen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb",
+"wg"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Belgisch koppel / heeft / per ongeluk / al hun contante spaargeld / weggegooid / in een vuilnisbak.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een wandelaar / is / dertig jaar na zijn dood / teruggevonden / in een Zwitserse gletsjer.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Vanwege een stroomstoring / was / 112 / korte tijd / niet / bereikbaar.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"x"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Netflix / gaat / wereldwijd / televisieseries / beoordelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152"
+},
+{
+"k": "rko",
+"s": "Direct na afloop van de Gasterra Ladies Run / ontvingen / de deelnemers / een goodiebag.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152"
+},
+{
+"k": "rko",
+"s": "Vanwege geldgebrek / stelde / hij / de reparatie / uit.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152"
+},
+{
+"k": "rko",
+"s": "Henk / gaat / met Ingrid / op vakantie.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152"
+},
+{
+"k": "rko",
+"s": "Wanneer / krijg / je / die nieuwe smartphone?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152"
+},
+{
+"k": "rko",
+"s": "Netflix / gaat / vanaf 1 oktober / wereldwijd / televisieseries / beoordelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 36"
+},
+{
+"k": "rko",
+"s": "Mindfulness / hielp / niet.",
+"l": [
+"ow",
+"pv",
+"bwb"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 36"
+},
+{
+"k": "rko",
+"s": "Max / hakte / de boom / aan het einde van de werkdag / om.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"bwb"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 38"
+},
+{
+"k": "pick",
+"q": "Welke vragen horen bij een bijwoordelijke bepaling? Kies er vier.",
+"opts": [
+"waar?",
+"wanneer?",
+"waarom?",
+"hoe?",
+"wie of wat + persoonsvorm?",
+"aan of voor wie?"
+],
+"ok": [
+"waar?",
+"wanneer?",
+"waarom?",
+"hoe?"
+]
+},
+{
+"k": "tf",
+"q": "*niet* is een aparte bijwoordelijke bepaling.",
+"a": true,
+"x": "Woorden als *niet, soms, al, zelfs, misschien, toch, ook* zijn altijd afzonderlijke bijwoordelijke bepalingen."
+},
+{
+"k": "tf",
+"q": "In een zin kan maar één bijwoordelijke bepaling staan.",
+"a": false,
+"x": "In een zin kunnen verschillende bijwoordelijke bepalingen voorkomen."
+},
+{
+"k": "tf",
+"q": "In *Wanneer krijg je die nieuwe smartphone?* is *Wanneer* een bijwoordelijke bepaling.",
+"a": true,
+"x": "Ook het vraagwoord zelf kan een bijwoordelijke bepaling zijn."
+},
+{
+"k": "mc",
+"q": "Welk vraagwoord is **géén** bijwoordelijke bepaling?",
+"opts": [
+"wie",
+"waar",
+"wanneer",
+"waarom"
+],
+"a": 0,
+"x": "Vragende voornaamwoorden als *wie/wat*, *welke* en *wat voor een* zijn geen bwb.",
+"bk": "PPT dia 37",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Wat is de bijwoordelijke bepaling volgens de metaconcepten?",
+"opts": [
+"een adjunct: een extra rol, niet essentieel",
+"een argument: een rol die nodig is",
+"het onderwerp",
+"het gezegde"
+],
+"a": 0,
+"bk": "PPT dia 36"
+}
+]
+},
+{
+"id": "val",
+"nav": "Reader",
+"title": "Valentie, argumenten en adjuncten",
+"pages": "Reader blz. 6-8 + PPT",
+"bron": [
+{
+"src": "bronnen/r6.jpg",
+"cap": "Reader blz. 6"
+},
+{
+"src": "bronnen/r7.jpg",
+"cap": "Reader blz. 7"
+},
+{
+"src": "bronnen/r8.jpg",
+"cap": "Reader blz. 8"
+},
+{
+"src": "slides/s31.jpg",
+"cap": "PPT dia 31"
+},
+{
+"src": "slides/s32.jpg",
+"cap": "PPT dia 32"
+},
+{
+"src": "slides/s38.jpg",
+"cap": "PPT dia 38"
+}
+],
+"doelen": [
+"Je weet wat valentie, argumenten en adjuncten zijn.",
+"Je kunt zeggen hoeveel argumenten een werkwoord nodig heeft.",
+"Je kunt in een zin de argumenten en de adjuncten aanwijzen."
+],
+"kern": [
+"In een zin staat een werkwoord. Bij een werkwoord hoort een woordgroep of horen woordgroepen om een grammaticaal kloppende zin te kunnen maken. Zulke vereiste woordgroepen noemen we **argumenten**.",
+"*Gisteren wandelde Sylvia langs het strand.* Bij het werkwoord *wandelen* hoort minimaal één deelnemer, want *iemand wandelt*. Zonder dit argument wordt de zin ongrammaticaal: ✗ *Gisteren wandelde langs het strand.*",
+"De woordgroepen *gisteren* en *langs het strand* zijn niet per se nodig. Ze geven extra informatie maar zijn niet vereist voor een juiste zin. Zulke woordgroepen noemen we **adjuncten**. Die kun je dus eventueel weglaten: *Sylvia wandelde.*",
+"Ieder werkwoord heeft een bepaald aantal argumenten bij zich. Bij *kopen* zijn er twee argumenten vereist, want iemand koopt iets: *Karel koopt een krant.* (✗ *Karel koopt.* ✗ *Koopt een krant.*) Het aantal argumenten dat hoort bij een werkwoord noemen we **valentie**.",
+"**Valentie 1:** *lopen*: Patrica loopt. Iemand (1) loopt. **Valentie 2:** *maken*: Desi maakt een tekening. Iemand (1) maakt iets (2). **Valentie 3:** *geven*: Mohammed geeft een bos bloemen aan zijn moeder. Iemand (1) geeft iets (2) aan iemand (3).",
+"Koppeling met de zinsdelen: het **onderwerp** is de eerste rol (argument), het **lijdend voorwerp** de tweede rol, het **meewerkend voorwerp** de derde rol. De **bijwoordelijke bepaling** is een **adjunct**: een extra rol, niet essentieel."
+],
+"let": [
+"Valentie telt alleen de **argumenten**, niet alle zinsdelen: *Gisteren wandelde Sylvia langs het strand* heeft vier zinsdelen, maar *wandelen* heeft valentie 1.",
+"Twijfel je? Laat het zinsdeel weg. Klopt de zin nog, dan is het een adjunct; klopt hij niet meer, dan is het een argument."
+],
+"beg": [
+[
+"argumenten",
+"Vereiste woordgroepen in een zin voor een grammaticaal kloppende zin."
+],
+[
+"adjuncten",
+"Woordgroepen in een zin voor extra informatie maar niet vereist voor een grammaticaal kloppende zin."
+],
+[
+"valentie",
+"Het aantal argumenten dat een werkwoord bij zich heeft om een grammaticaal kloppende zin te kunnen vormen."
+]
+],
+"qs": [
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *lopen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 0,
+"x": "Iemand (1) lopen.",
+"bk": "Reader blz. 7",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *wandelen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 0,
+"x": "Iemand (1) wandelen.",
+"bk": "Reader blz. 7",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *maken*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 1,
+"x": "Iemand (1) … iets (2).",
+"bk": "Reader blz. 7",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *kopen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 1,
+"x": "Iemand (1) … iets (2).",
+"bk": "Reader blz. 7",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *geven*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 2,
+"x": "Iemand (1) geeft iets (2) aan iemand (3).",
+"bk": "Reader blz. 7",
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *slapen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 0,
+"x": "Iemand (1) slapen.",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *lachen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 0,
+"x": "Iemand (1) lachen.",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *vernielen*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 1,
+"x": "Iemand (1) … iets (2).",
+"check": true,
+"keep": true
+},
+{
+"k": "mc",
+"q": "Welke valentie heeft het werkwoord *ontdekken*?",
+"opts": [
+"1",
+"2",
+"3"
+],
+"a": 1,
+"x": "Iemand (1) … iets (2).",
+"check": true,
+"keep": true
+},
+{
+"k": "tf",
+"q": "Is dit een grammaticaal kloppende zin?",
+"a": false,
+"x": "*kopen* heeft twee argumenten nodig: iemand koopt iets.",
+"ctx": "Karel koopt."
+},
+{
+"k": "tf",
+"q": "Is dit een grammaticaal kloppende zin?",
+"a": false,
+"x": "Het eerste argument ontbreekt: wie koopt?",
+"ctx": "Koopt een krant."
+},
+{
+"k": "tf",
+"q": "Is dit een grammaticaal kloppende zin?",
+"a": true,
+"x": "*wandelen* heeft valentie 1: Sylvia is genoeg.",
+"ctx": "Sylvia wandelde."
+},
+{
+"k": "tf",
+"q": "Is dit een grammaticaal kloppende zin?",
+"a": false,
+"x": "Zonder het argument *Sylvia* wordt de zin ongrammaticaal.",
+"ctx": "Gisteren wandelde langs het strand."
+},
+{
+"k": "rko",
+"s": "Gisteren / wandelde / Sylvia / langs het strand.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"arg",
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "Reader blz. 6"
+},
+{
+"k": "rko",
+"s": "Max / hakte / de boom / aan het einde van de werkdag / om.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"arg",
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "PPT dia 38"
+},
+{
+"k": "rko",
+"s": "Mohammed / geeft / een bos bloemen / aan zijn moeder.",
+"l": [
+"ow",
+"pv",
+"lv",
+"mv"
+],
+"steps": [
+"arg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Reader blz. 7"
+},
+{
+"k": "rko",
+"s": "Desi / maakt / een tekening.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"arg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Reader blz. 7"
+},
+{
+"k": "rko",
+"s": "Karel / koopt / een krant.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"arg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Reader blz. 7"
+},
+{
+"k": "rko",
+"s": "De ober / serveerde / de gasten / een zevengangendiner.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"arg"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 4a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mindfulness / helpt / niet / altijd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Vanwege geldgebrek / stelde / hij / de reparatie / uit.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"arg",
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Soms / heb / je / 's ochtends / onder de douche / de beste ideeën.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"lv"
+],
+"steps": [
+"arg",
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H22 opdr. 2g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Belgisch koppel / heeft / per ongeluk / al hun contante spaargeld / weggegooid / in een vuilnisbak.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"arg",
+"adj"
+],
+"q": "Zoek in deze zin:",
+"bk": "Lesboek H37 opdr. 6g",
+"check": true
+},
+{
+"k": "mc",
+"q": "Welk zinsdeel is een **adjunct**?",
+"opts": [
+"de bijwoordelijke bepaling",
+"het onderwerp",
+"het lijdend voorwerp",
+"het meewerkend voorwerp"
+],
+"a": 0,
+"bk": "PPT dia 36"
+},
+{
+"k": "mc",
+"q": "Hoe zie je of een woordgroep een adjunct is?",
+"opts": [
+"Je kunt hem weglaten en de zin klopt nog",
+"Hij staat altijd vooraan",
+"Hij begint altijd met een voorzetsel",
+"Het is altijd een werkwoord"
+],
+"a": 0,
+"bk": "Reader blz. 6"
+},
+{
+"k": "mc",
+"q": "Wat is **valentie**?",
+"opts": [
+"Het aantal argumenten dat een werkwoord bij zich heeft",
+"Het aantal woorden in een zin",
+"Het aantal werkwoorden in het gezegde",
+"Het aantal bijwoordelijke bepalingen"
+],
+"a": 0,
+"bk": "Reader blz. 7"
+},
+{
+"k": "mc",
+"q": "*Iemand (1) maakt iets (2).* Welke zinsdelen zijn hier de argumenten (1) en (2)?",
+"opts": [
+"(1) onderwerp, (2) lijdend voorwerp",
+"(1) lijdend voorwerp, (2) onderwerp",
+"(1) onderwerp, (2) bijwoordelijke bepaling",
+"(1) meewerkend voorwerp, (2) lijdend voorwerp"
+],
+"a": 0,
+"bk": "PPT dia 33-35",
+"check": true
+}
+]
+},
+{
+"id": "zin",
+"nav": "Alles",
+"title": "Hele zinnen ontleden",
+"pages": "alle zinsdelen",
+"bron": [
+{
+"src": "slides/s37.jpg",
+"cap": "PPT dia 37"
+}
+],
+"doelen": [
+"Je kunt een zin verdelen in zinsdelen en elk zinsdeel benoemen: pv, ow, wg, lv, mv en bwb."
+],
+"kern": [
+"Werk altijd in deze **volgorde**: 1. zet strepen tussen de **zinsdelen** (wat kan vóór de pv staan?); 2. zoek de **persoonsvorm** (tijd- of getalproef); 3. zoek het **onderwerp** (wie/wat + pv?); 4. zoek het **werkwoordelijk gezegde** (pv + alle andere werkwoorden);",
+"5. zoek het **lijdend voorwerp** (wie/wat + wg + ow?); 6. zoek het **meewerkend voorwerp** (aan/voor wie + wg + ow + lv?); 7. wat overblijft, is meestal een **bijwoordelijke bepaling** (waar? wanneer? waarom? hoe?).",
+"Niet elke zin heeft een lijdend voorwerp, meewerkend voorwerp of bijwoordelijke bepaling. Is er geen, kies dan **Er is geen …**."
+],
+"let": [
+"Het wg kan uit losse stukjes bestaan: *Dit weekend **wil** ik een spijkerbroek **gaan kopen**.*",
+"Een lv of mv kan ook vooraan staan: ***Een dieet** volg je nooit zomaar.* / ***Voor de examenkandidaten** werd een groot gala georganiseerd.*"
+],
+"beg": [],
+"qs": [
+{
+"k": "rko",
+"s": "In deze gemeente / rijdt / de helft van de bewoners / in een Volvo.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zestig journalisten uit twaalf landen / onderzochten / maandenlang / het Europese voetbal.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2b",
+"check": true
+},
+{
+"k": "rko",
+"s": "In totaal / bevat / dit pakket / twee kilo kaas.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De populaire animatieserie Buurman en Buurman / viert / haar veertigste verjaardag.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De Nederlandse estafetteploeg / heeft / in Canada / zilver / gewonnen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Via een oproep op Facebook / hebben / we / onze vermiste kat / teruggevonden.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 2h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De aarde / warmt / op / als gevolg van menselijk handelen.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Gisteren / heeft / de politie / een inval / gedaan / in een hennepkwekerij.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De data / werden / razendsnel / geanalyseerd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een massa voetbalsupporters / gooide / vuurwerkbommen / op het veld.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Afrika / is / het gemiddeld aantal kinderen per vrouw / enorm / gedaald.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H20 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Voor het eerst / is / een Nederlands huisdier / gekloond.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Veel mensen / kopen / tegenwoordig / een elektrische auto.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oudste menselijke voetafdrukken / zijn / buiten Afrika / gevonden.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Siri, de stem van mijn iPhone, / vergist / zich / nooit!",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / zit / lekker in mijn vel.",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Door klimaatverandering / is / het ijs op de poolkappen / in rap tempo / aan het smelten.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H21 opdr. 6j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een ontsnapte hond / heeft / korte tijd / het verkeer / ontregeld.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Amsterdam / krijgt / het eerste mopshondencafé van Nederland.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1b",
+"check": true
+},
+{
+"k": "rko",
+"s": "Engelse baby met zeldzame hartafwijking / overleeft / drie zware operaties.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De gemeente / zal / extra vrouwentoiletten / op straat / plaatsen / tijdens carnaval.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1d",
+"check": true
+},
+{
+"k": "rko",
+"s": "De visboer / wast / zijn handen / na het werken / altijd / grondig.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1f",
+"check": true
+},
+{
+"k": "rko",
+"s": "De actievoerders / deelden / flyers / uit / aan voorbijgangers.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Australische tiener / heeft / ternauwernood / een aanval van een witte haai / overleefd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Archeologen / hebben / in de Noordzee / het wrak van een Duitse onderzeeër uit de Eerste Wereldoorlog / ontdekt.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 1i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Eindhoven / heeft / de carnavalsoptocht / afgezegd / vanwege exceptioneel harde windstoten.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 2a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Coca-Cola / stelt / een nieuwe CEO / aan.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 2c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De vrouw van Herman Brood / herinnerde / zich / een mooi moment uit haar leven.",
+"l": [
+"ow",
+"pv",
+"wg",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 2e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De voor- en tegenstanders van het AZC / schelden / elkaar / uit / tijdens de inspraakavond.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 2f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Soms / heb / je / 's ochtends / onder de douche / de beste ideeën.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 2g",
+"check": true
+},
+{
+"k": "rko",
+"s": "De ober / serveerde / de gasten / een zevengangendiner.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Kinderen / lezen / boeken / voor / aan honden en katten in het asiel.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De gearresteerde man / probeerde / de politie / het misverstand / uit te leggen.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4c",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oud-coureur / moet / 10 miljoen euro / terugbetalen / aan een voormalige sponsor.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wil / je / mij / 5 euro / overmaken?",
+"l": [
+"pv",
+"ow",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4g",
+"check": true
+},
+{
+"k": "rko",
+"s": "De schaatsbond / heeft / het Nederlands kampioenschap skeeleren / toegewezen / aan Heerde.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4h",
+"check": true
+},
+{
+"k": "rko",
+"s": "De oplichters / verkochten / voor honderden euro's / neptickets / aan nietsvermoedende klanten / op Marktplaats.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4i",
+"check": true
+},
+{
+"k": "rko",
+"s": "De techmagnaat / schenkt / ieder jaar / miljoenen dollars / aan goede doelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 4j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Het publiek in de AFAS Live / geeft / André Hazes jr. / een daverend applaus.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Hillary Clinton / stuurde / Angela Merkel / een e-mail / vanaf haar privé-account.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5b",
+"check": true
+},
+{
+"k": "rko",
+"s": "De nieuwe eigenaar van het restaurant / belooft / de werknemers / een contractverlenging.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zoiets stoms / zal / mij / nooit meer / gebeuren.",
+"l": [
+"ow",
+"pv",
+"mv",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5d",
+"check": true
+},
+{
+"k": "rko",
+"s": "De schrijver Ottolenghi / heeft / een aantal succesvolle culinaire boeken / geschreven.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5e",
+"check": true
+},
+{
+"k": "rko",
+"s": "Daar / zit / een vlek / op je t-shirt.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5f",
+"check": true
+},
+{
+"k": "rko",
+"s": "De autoriteiten / weigeren / de vluchtelingen / toegang tot het land.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Voor de examenkandidaten / werd / een groot gala / georganiseerd.",
+"l": [
+"mv",
+"pv",
+"ow",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / doneer / af en toe / geld / aan Amnesty International.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5i",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een dieet / volg / je / nooit / zomaar.",
+"l": [
+"lv",
+"pv",
+"ow",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 5j",
+"check": true
+},
+{
+"k": "rko",
+"s": "Je geluksmomenten / kun / je / delen / op Facebook of Instagram!",
+"l": [
+"lv",
+"pv",
+"ow",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6b",
+"check": true
+},
+{
+"k": "rko",
+"s": "In het weekend / hangt / kunstenaar Jasper Krabbé / op de bank / met dochter Lotus.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6c",
+"check": true
+},
+{
+"k": "rko",
+"s": "Waarom / zegt / een kikker / 'kwak'?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6d",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mindfulness / helpt / niet / altijd.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6e",
+"check": true
+},
+{
+"k": "rko",
+"s": "De berg de Mont Blanc / is / in de afgelopen twee jaar / een centimeter / gekrompen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6f",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een Belgisch koppel / heeft / per ongeluk / al hun contante spaargeld / weggegooid / in een vuilnisbak.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Een wandelaar / is / dertig jaar na zijn dood / teruggevonden / in een Zwitserse gletsjer.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 6h",
+"check": true
+},
+{
+"k": "rko",
+"s": "Met veel risico / remde / Max Verstappen / vlak voor de bocht / op het natte asfalt / achter zijn voorganger.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 7a",
+"check": true
+},
+{
+"k": "rko",
+"s": "Schumacher / zou / het / nooit / op deze manier / hebben gedaan.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 7b",
+"check": true
+},
+{
+"k": "rko",
+"s": "Melania / heeft / een steenrijke man / getrouwd.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H37 opdr. 7g",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wij / hebben / hem / nooit meer / gezien.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 88",
+"check": true
+},
+{
+"k": "rko",
+"s": "Al Gore / maakt / een tweede klimaatfilm.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 88",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / vergiste / me / behoorlijk.",
+"l": [
+"ow",
+"pv",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 88",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / ga / uit mijn dak!",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 88",
+"check": true
+},
+{
+"k": "rko",
+"s": "Hij / is / de kluts kwijt.",
+"l": [
+"ow",
+"pv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 88",
+"check": true
+},
+{
+"k": "rko",
+"s": "Dit weekend / wil / ik / een spijkerbroek / gaan kopen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 22",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mijn zusjes / zitten / hun huiswerk / te maken.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 22",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ronald / zou / een brief / hebben willen schrijven.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 86",
+"check": true
+},
+{
+"k": "rko",
+"s": "Onder de douche / zingt / hij / altijd / keihard / Satisfaction.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"bwb",
+"bwb",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 34",
+"check": true
+},
+{
+"k": "rko",
+"s": "Iedereen / verdient / liefde.",
+"l": [
+"ow",
+"pv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 34",
+"check": true
+},
+{
+"k": "rko",
+"s": "De piloot / hoorde / het gear-down signaal / op tijd.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 90",
+"check": true
+},
+{
+"k": "rko",
+"s": "Boris / eet / graag / knapperige, gerookte varkensoren.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 90",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mijn vriend / geeft / de poes en de hond / hun eten.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 35",
+"check": true
+},
+{
+"k": "rko",
+"s": "Hij / laat / al zijn geld / na / aan goede doelen.",
+"l": [
+"ow",
+"pv",
+"lv",
+"wg",
+"mv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 35",
+"check": true
+},
+{
+"k": "rko",
+"s": "Denise / showde / haar moeder / haar nieuwe kleren.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 34",
+"check": true
+},
+{
+"k": "rko",
+"s": "Zij / heeft / de kast / een lik verf / gegeven.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 35",
+"check": true
+},
+{
+"k": "rko",
+"s": "De makelaar / gaf / de koper / drie dagen bedenktijd.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 92",
+"check": true
+},
+{
+"k": "rko",
+"s": "Hij / geeft / niemand / het voordeel van de twijfel.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 92",
+"check": true
+},
+{
+"k": "rko",
+"s": "Je / bespaart / jezelf / heel wat werk / op die manier.",
+"l": [
+"ow",
+"pv",
+"mv",
+"lv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek H22 opdr. 7",
+"check": true
+},
+{
+"k": "rko",
+"s": "Netflix / gaat / wereldwijd / televisieseries / beoordelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Direct na afloop van de Gasterra Ladies Run / ontvingen / de deelnemers / een goodiebag.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Vanwege geldgebrek / stelde / hij / de reparatie / uit.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Henk / gaat / met Ingrid / op vakantie.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Wanneer / krijg / je / die nieuwe smartphone?",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 152",
+"check": true
+},
+{
+"k": "rko",
+"s": "Netflix / gaat / vanaf 1 oktober / wereldwijd / televisieseries / beoordelen.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"bwb",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 36",
+"check": true
+},
+{
+"k": "rko",
+"s": "Mindfulness / hielp / niet.",
+"l": [
+"ow",
+"pv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 36",
+"check": true
+},
+{
+"k": "rko",
+"s": "Max / hakte / de boom / aan het einde van de werkdag / om.",
+"l": [
+"ow",
+"pv",
+"lv",
+"bwb",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 38",
+"check": true
+},
+{
+"k": "rko",
+"s": "Ik / wil / met jou / wandelen / op vakantie.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"wg",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 9",
+"check": true
+},
+{
+"k": "rko",
+"s": "Nadja / kocht / gisteren / een nieuwe broek / bij de H&M in Rotterdam.",
+"l": [
+"ow",
+"pv",
+"bwb",
+"lv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 11",
+"check": true
+},
+{
+"k": "rko",
+"s": "In Nederland / mag / je / bijna alles / zeggen.",
+"l": [
+"bwb",
+"pv",
+"ow",
+"lv",
+"wg"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "Lesboek blz. 82",
+"check": true
+},
+{
+"k": "rko",
+"s": "De kleine man / stond / op de stoep.",
+"l": [
+"ow",
+"pv",
+"bwb"
+],
+"steps": [
+"split",
+"pv",
+"ow",
+"wg",
+"lv",
+"mv",
+"bwb"
+],
+"q": "Ontleed de zin.",
+"bk": "PPT dia 5",
+"check": true
+}
+],
+"n": 5,
+"bronTitle": "PPT dia 37"
+}
+],
+"bronnen": {
+"pages": [
+{
+"src": "bronnen/b82.jpg",
+"cap": "Lesboek blz. 82"
+},
+{
+"src": "bronnen/b83.jpg",
+"cap": "Lesboek blz. 83"
+},
+{
+"src": "bronnen/b84.jpg",
+"cap": "Lesboek blz. 84"
+},
+{
+"src": "bronnen/b85.jpg",
+"cap": "Lesboek blz. 85"
+},
+{
+"src": "bronnen/b86.jpg",
+"cap": "Lesboek blz. 86"
+},
+{
+"src": "bronnen/b87.jpg",
+"cap": "Lesboek blz. 87"
+},
+{
+"src": "bronnen/b88.jpg",
+"cap": "Lesboek blz. 88"
+},
+{
+"src": "bronnen/b89.jpg",
+"cap": "Lesboek blz. 89"
+},
+{
+"src": "bronnen/b90.jpg",
+"cap": "Lesboek blz. 90"
+},
+{
+"src": "bronnen/b91.jpg",
+"cap": "Lesboek blz. 91"
+},
+{
+"src": "bronnen/b92.jpg",
+"cap": "Lesboek blz. 92"
+},
+{
+"src": "bronnen/b93.jpg",
+"cap": "Lesboek blz. 93"
+},
+{
+"src": "bronnen/b150.jpg",
+"cap": "Lesboek blz. 150"
+},
+{
+"src": "bronnen/b151.jpg",
+"cap": "Lesboek blz. 151"
+},
+{
+"src": "bronnen/b152.jpg",
+"cap": "Lesboek blz. 152"
+},
+{
+"src": "bronnen/b153.jpg",
+"cap": "Lesboek blz. 153"
+},
+{
+"src": "bronnen/r3.jpg",
+"cap": "Reader blz. 3"
+},
+{
+"src": "bronnen/r4.jpg",
+"cap": "Reader blz. 4"
+},
+{
+"src": "bronnen/r5.jpg",
+"cap": "Reader blz. 5"
+},
+{
+"src": "bronnen/r6.jpg",
+"cap": "Reader blz. 6"
+},
+{
+"src": "bronnen/r7.jpg",
+"cap": "Reader blz. 7"
+},
+{
+"src": "bronnen/r8.jpg",
+"cap": "Reader blz. 8"
+}
+],
+"files": [
+{
+"title": "PowerPoint Grammatica redekundig ontleden (PDF)",
+"href": "bronnen/grammatica-rko.pdf",
+"note": "43 dia's"
+}
+]
+}
+}

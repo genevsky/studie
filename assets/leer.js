@@ -105,6 +105,16 @@ function accBar(box){let inp=$('.ti',box);$$('.ti',box).forEach(i=>i.addEventLis
   const a=inp.selectionStart??inp.value.length,z=inp.selectionEnd??a;inp.value=inp.value.slice(0,a)+b.dataset.ac+inp.value.slice(z);inp.focus();inp.setSelectionRange(a+1,a+1)})})}
 
 /* ---- vraagtypes: elk rendert in box en roept done(score 0..1) aan ---- */
+/* redekundig ontleden: welke functies horen bij een stap, hoe heet hij, mag het antwoord 'geen' zijn, en de hint bij een fout */
+const RKO={pv:{of:['pv'],t:'de persoonsvorm',ab:'pv',h:'Tijdproef of getalproef: zet de zin in een andere tijd of verander enkelvoud/meervoud. Het werkwoord dat verandert, is de persoonsvorm.'},
+ ow:{of:['ow'],t:'het onderwerp',ab:'ow',geen:1,h:'Vraag: wie of wat + persoonsvorm? Verander je de pv van enkelvoud naar meervoud, dan verandert het onderwerp mee.'},
+ wg:{of:['pv','wg'],t:'alle woorden van het werkwoordelijk gezegde',ab:'wg',h:'Het wg = de persoonsvorm + alle andere werkwoorden. Ook het tweede deel van een scheidbaar werkwoord, zich/me bij een wederkerend werkwoord, te / aan het en een hele werkwoordelijke uitdrukking horen erbij.'},
+ lv:{of:['lv'],t:'het lijdend voorwerp',ab:'lv',geen:1,h:'Vraag: wie of wat + werkwoordelijk gezegde + onderwerp? Een lijdend voorwerp begint nooit met een voorzetsel.'},
+ mv:{of:['mv'],t:'het meewerkend voorwerp',ab:'mv',geen:1,h:'Vraag: aan of voor wie + gezegde + onderwerp + lijdend voorwerp? Je kunt aan/voor toevoegen of weglaten.'},
+ bwb:{of:['bwb'],t:'alle bijwoordelijke bepalingen',ab:'bwb',geen:1,h:'Een bwb geeft extra informatie: waar, wanneer, waarom, hoe, waarmee? Woordjes als niet, soms, altijd, nooit zijn aparte bwb’s.'},
+ arg:{of:['ow','lv','mv'],t:'alle argumenten',ab:'argumenten',h:'Argumenten zijn de woordgroepen die het werkwoord nodig heeft. Zonder een argument klopt de zin niet meer.'},
+ adj:{of:['bwb'],t:'alle adjuncten',ab:'adjuncten',geen:1,h:'Adjuncten geven extra informatie. Je kunt ze weglaten en dan klopt de zin nog steeds.'},
+ split:{ab:'zinsdelen',h:'Alles wat je samen vóór de persoonsvorm kunt zetten, is één zinsdeel.'}};
 function part(p,box,done){
   /* gen: een verse som uit window.LEER_GEN (per module in gen.js) */
   if(p.k==='gen'){const g=window.LEER_GEN[p.g]();window.__lastGen=g;return part(Object.assign({bk:p.bk},g,{key:p.key}),box,done)}
@@ -162,6 +172,34 @@ function part(p,box,done){
     $('#fr',box).onclick=()=>{pos=0;$$('.slot',box).forEach(s=>{s.textContent='';s.className='slot'});$$('[data-w]',box).forEach(b=>b.disabled=false)};
     $('#fk',box).onclick=()=>{const v=$$('.slot',box).map(s=>s.textContent),same=(a,b)=>a.slice().sort().join()===b.slice().sort().join(),g=same(v.slice(0,L.length),L)&&same(v.slice(L.length),R);
       $$('.slot',box).forEach((s,i)=>s.classList.add((i<L.length?L:R).includes(s.textContent)?'yok':'yno'));$('#fk',box).remove();$('#fr',box).remove();fb(g,g?'Goed!':'Het is: <b>'+esc(L.join(' + ')+' → '+R.join(' + '))+'</b>');done(g?1:0)};return}
+  /* rko (redekundig ontleden): p.s = zin met ' / ' tussen de zinsdelen, p.l = functie per zinsdeel (pv ow wg lv mv bwb),
+     p.steps = stappen na elkaar: 'split' (strepen tussen de zinsdelen zetten) of een functie (woorden aantikken), ook 'arg' en 'adj'.
+     p.why = {stap: uitleg} (optioneel). Score = gemiddelde van de stappen. */
+  if(p.k==='rko'){const Z=p.s.split(' / ').map(c=>c.trim().split(/\s+/)),W=[],zi=[];Z.forEach((c,i)=>c.forEach(w=>{W.push(w);zi.push(i)}));
+    const want=st=>W.map((_,j)=>j).filter(j=>RKO[st].of.includes(p.l[zi[j]])),bare=w=>w.replace(/[.!?,:;]+$/,'');
+    const show=(js,st)=>js.length?js.map((j,n)=>{const pr=js[n-1],wg=st==='wg';return (n===0?'':pr===j-1?(zi[pr]===zi[j]||wg?' ':' / '):(wg?' … ':' / '))+bare(W[j])}).join(''):'geen';
+    const gaps=W.slice(0,-1).map((_,j)=>j).filter(j=>zi[j]!==zi[j+1]);
+    let k=0,tot=0;const got=[];
+    const step=()=>{const st=p.steps[k],R=RKO[st],split=st==='split';
+      box.innerHTML=`${head}<p class="q"><b>${md(p.q||'Ontleed de zin.')}</b></p>${p.steps.length>1?`<p class="small mut">Stap ${k+1} van ${p.steps.length}</p>`:''}
+        ${got.length?`<div class="rk-got small">${got.map(g=>`<span><b>${RKO[g[0]].ab}</b> = ${esc(g[1])}</span>`).join('')}</div>`:''}
+        <p><b>${split?'Zet strepen tussen de zinsdelen: tik tussen twee woorden.':'Tik '+R.t+' aan.'}</b></p>
+        <div class="rko${split?' split':''}">${W.map((w,j)=>`<button class="rw" data-j="${j}"${split?' disabled':''}>${esc(w)}</button>${j<W.length-1?(split?`<button class="rg" data-g="${j}" aria-label="streep na ${esc(w)}"></button>`:(p.steps.includes('split')&&p.steps.indexOf('split')<k&&gaps.includes(j)?'<span class="rs">/</span>':'')):''}`).join('')}</div>
+        <div class="btns"><button class="btn" id="rk">Controleer</button>${R.geen?`<button class="btn ghost" id="rn">Er is geen ${R.ab}</button>`:''}</div>`;
+      on('.rw',e=>{if(!$('#rk',box))return;e.classList.toggle('sel')},box);on('.rg',e=>{if(!$('#rk',box))return;e.classList.toggle('sel')},box);
+      const check=none=>{if(!$('#rk',box))return;let sc,txt;
+        if(split){const sel=$$('.rg.sel',box).map(b=>+b.dataset.g),err=sel.filter(g=>!gaps.includes(g)).length+gaps.filter(g=>!sel.includes(g)).length;
+          sc=err===0?1:err===1?.5:0;$$('.rg',box).forEach(b=>{const g=+b.dataset.g,s=b.classList.contains('sel'),ok=gaps.includes(g);b.disabled=true;if(ok)b.classList.add(s?'ok':'miss');else if(s)b.classList.add('no')});
+          txt=p.s.replace(/[.!?]+$/,'')}
+        else{const sel=none?[]:$$('.rw.sel',box).map(b=>+b.dataset.j),w=want(st),same=sel.length===w.length&&sel.every(j=>w.includes(j));sc=same?1:0;
+          $$('.rw',box).forEach(b=>{const j=+b.dataset.j,s=b.classList.contains('sel'),ok=w.includes(j);b.disabled=true;if(ok)b.classList.add(s&&!none?'ok':'miss');else if(s)b.classList.add('no')});
+          txt=show(w,st);got.push([st,txt])}
+        tot+=sc;$('#rk',box).remove();if($('#rn',box))$('#rn',box).remove();
+        box.insertAdjacentHTML('beforeend',`<div class="fb ${sc===1?'good':sc?'':'bad'}">${sc===1?'Goed! ':sc?'Bijna. ':''}${split?'Zo zijn de zinsdelen:':R.ab+' ='} <b>${esc(txt)}</b>${sc<1?`<small>${md((p.why&&p.why[st])||R.h)}</small>`:''}${k===p.steps.length-1?after():''}</div>`);
+        if(++k<p.steps.length){box.insertAdjacentHTML('beforeend','<button class="btn" id="rv" style="width:100%">Volgende stap</button>');$('#rv',box).onclick=step;$('#rv',box).focus({preventScroll:true})}
+        else done(tot/p.steps.length)};
+      $('#rk',box).onclick=()=>check(false);if($('#rn',box))$('#rn',box).onclick=()=>check(true)};
+    step();return}
   /* kaartvragen (topografie): D.map={src,w,h,pts:{naam:{t,x,y}}}, p.view=[x0,y0,x1,y1] in kaartpixels.
      map+mode 'name': plek is omcirkeld, kies de naam (p.opts, p.a) · map+mode 'tap': tik op p.a (p.cands = aantikbare plekken)
      maplab: alle plekken p.ids genummerd, kies bij elk nummer de naam */

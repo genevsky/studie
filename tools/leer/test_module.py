@@ -54,6 +54,22 @@ def answer(pg, q, wrong=False):
         P, (x0, y0, x1, y1) = D['map']['pts'][n], q['view']
         m = pg.locator('#pb .lr-map'); m.scroll_into_view_if_needed(); bb = m.bounding_box()
         pg.mouse.click(bb['x'] + (P['x'] - x0) / (x1 - x0) * bb['width'], bb['y'] + (P['y'] - y0) / (y1 - y0) * bb['height'])
+    elif k == 'rko':
+        Z = [c.split() for c in q['s'].split(' / ')]; zi = [i for i, c in enumerate(Z) for _ in c]
+        OF = {'pv': ['pv'], 'ow': ['ow'], 'wg': ['pv', 'wg'], 'lv': ['lv'], 'mv': ['mv'], 'bwb': ['bwb'], 'arg': ['ow', 'lv', 'mv'], 'adj': ['bwb']}
+        for n, st in enumerate(q['steps']):
+            bad = wrong and n == len(q['steps']) - 1
+            if st == 'split':
+                if not bad:
+                    for j in range(len(zi) - 1):
+                        if zi[j] != zi[j + 1]: pg.click(f'#pb .rg[data-g="{j}"]')
+                pg.click('#rk')
+            else:
+                js = [j for j in range(len(zi)) if q['l'][zi[j]] in OF[st]]
+                if bad: js = [] if js else [0]
+                for j in js: pg.click(f'#pb .rw[data-j="{j}"]')
+                pg.click('#rk' if js or bad else '#rn')
+            if n < len(q['steps']) - 1: pg.click('#rv')
     elif k == 'maplab':
         for i, n in enumerate(q['ids']): pg.select_option(f'#pb select[data-i="{i}"]', n)
         pg.click('#fk')
@@ -61,7 +77,7 @@ def answer(pg, q, wrong=False):
 
 def _click_opt(pg, text):
     # opties worden geschud en kunnen breuken bevatten: vergelijk de platte tekst
-    flat = lambda s: ''.join(s.replace('{', '').replace('}', '').replace('/', '').split())
+    flat = lambda s: ''.join(s.replace('{', '').replace('}', '').replace('/', '').replace('*', '').split())
     for b in pg.locator('#pb .opt').all():
         if flat(b.inner_text()) == flat(text): b.click(); return
     raise Exception('optie niet gevonden: ' + text)
@@ -70,7 +86,7 @@ def play(pg, wrong_first=False):
     n, wrong_done = 0, False
     while True:
         q = cur(pg)
-        w = wrong_first and not wrong_done and q['k'] in ('mc', 'tf', 'type', 'calc', 'map')
+        w = wrong_first and not wrong_done and q['k'] in ('mc', 'tf', 'type', 'calc', 'map', 'rko')
         try: answer(pg, q, wrong=w)
         except Exception: print('VRAAG:', json.dumps(q, ensure_ascii=False)[:400]); pg.screenshot(path=f'{OUT}/{tag}-fout.png', full_page=True); raise
         if w: assert pg.locator('#pb .fb.bad').count(), 'geen foutmelding'; wrong_done = True
