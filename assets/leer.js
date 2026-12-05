@@ -1,4 +1,4 @@
-/* Leer-app: sobere studie-app voor zaakvakken (biologie e.d.). Vier tabs: Vandaag (dagplan), Leren (kern per onderwerp), Oefenen (overhoren per onderwerp, fouten komen terug), Proefwerk (oefenproefwerk met cijfer). Leest window.EXAM (type 'leer'). */
+/* Leer-app: sobere studie-app voor zaakvakken (biologie e.d.). Drie tabs: Leren (kern per onderwerp), Oefenen (startscherm: overhoren per onderwerp, fouten komen terug), Proefwerk (oefenproefwerk met cijfer). Leest window.EXAM (type 'leer'). */
 (function(){
 'use strict';
 const D=window.EXAM,M=D.meta,T=D.topics;
@@ -9,14 +9,13 @@ const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*([^*]+?)\*/g
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const view=$('#view');document.title=M.title;$('#brand').textContent=M.brand;$('#sub').textContent=M.sub;
 const TOETS=M.toets||'toets',LW=M.lidw||'de',HT=LW+' '+TOETS; /* lidw: 'het' proefwerk, 'de' toets */
-let cleanup=()=>{},CUR='start';
+let cleanup=()=>{},CUR='oef';
 
 /* ---- voortgang (zelfde vorm als de andere apps, zodat sync.js kan samenvoegen) ---- */
 const store={get(){try{return JSON.parse(localStorage.getItem('studie:'+M.id))||{}}catch(e){return{}}},set(v){try{localStorage.setItem('studie:'+M.id,JSON.stringify(v))}catch(e){}if(window.StudieSync)StudieSync.changed()}};
 const DEF=()=>({lb:{},best:{},wrong:{},tday:{},exam:null});
 let S=Object.assign(DEF(),store.get());
 const DAYMS=864e5,today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/DAYMS);
-if(S.exam==null&&M.examDate)S.exam=Math.floor(Date.parse(M.examDate)/DAYMS);
 function mark(k,ok){const e=S.lb[k];S.lb[k]={b:ok?Math.min(4,(e?e.b:0)+1):0,d:today(),t:Date.now()};if(ok){if(S.wrong[k]>0)S.wrong[k]=-Date.now()}else S.wrong[k]=Date.now()}
 
 /* elk onderwerp: begrippen worden typ-vragen, plus de vragen uit de data (papier-opdrachten tellen niet mee) */
@@ -48,11 +47,10 @@ const num=s=>parseFloat(String(s).replace(',','.').replace(/[^0-9.\-]/g,''));
 $('#strata').innerHTML=['#3BB273','#8BC34A','#F2B01E','#E07B39','#B0418F'].map(c=>`<i style="background:${c}"></i>`).join('');
 
 /* ---- tabs ---- */
-const ICON={start:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
- leer:'<path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/>',
+const ICON={leer:'<path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/>',
  oef:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
  pw:'<path d="M5 3h11l3 3v15H5z"/><path d="M9 11l2 2 4-4"/>'};
-const TABS=[['start','Vandaag'],['leer','Leren'],['oef','Oefenen'],['pw',TOETS[0].toUpperCase()+TOETS.slice(1)]];
+const TABS=[['leer','Leren'],['oef','Oefenen'],['pw',TOETS[0].toUpperCase()+TOETS.slice(1)]];
 $('#tabs').innerHTML=TABS.map(t=>`<button class="tab" data-tab="${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[t[0]]}</svg>${t[1]}</button>`).join('');
 $$('.tab').forEach(b=>b.addEventListener('click',()=>go(b.dataset.tab)));
 const V={};
@@ -62,31 +60,11 @@ const act=()=>on('[data-go]',e=>{const [t,x]=e.dataset.go.split(':');go(t,x)});
 const tname=t=>t.nav===t.title?t.title:t.nav+' · '+t.title;
 const dot=id=>`<i class="lr-dot ${status(id)}" title="${SLABEL[status(id)]}"></i>`;
 
-/* ---- VANDAAG: dagplan. Nieuwe onderwerpen verdeeld over de dagen tot de dag vóór de toets; die dag: oefenproefwerk. ---- */
-function plan(){const n=S.exam!=null?S.exam-today():null,started=t=>mastery(t.id).seen>0,isToday=k=>S.tday[k]===today();
-  const fresh=T.filter(t=>!started(t)),doneT=T.filter(t=>isToday(t.id)),weak=T.filter(t=>started(t)&&status(t.id)!=='green'&&!isToday(t.id));
-  const base={n,doneT,rep:weak.length>0&&!isToday('mix')};
-  if(n==null)return Object.assign(base,{msg:'Vul de datum in. Dan maak ik een plan per dag.',topics:fresh.slice(0,2),pw:false});
-  if(n<0)return Object.assign(base,{msg:HT[0].toUpperCase()+HT.slice(1)+' is geweest. Goed gedaan!',topics:[],rep:false,pw:false});
-  if(n===0)return Object.assign(base,{msg:'Vandaag is '+HT+'. Lees alleen nog de kern van je rode en oranje onderwerpen.',topics:[],rep:false,pw:false,last:true});
-  if(n===1)return Object.assign(base,{msg:'Morgen is '+HT+'. Maak het oefen'+TOETS+' en herhaal wat je fout had.',topics:fresh,rep:!isToday('mix'),pw:!isToday('pw')});
-  /* nieuwe onderwerpen eerlijk verdeeld over de dagen vóór de laatste dag; wat vandaag al gedaan is telt mee */
-  const per=Math.ceil((fresh.length+doneT.filter(t=>T.includes(t)).length)/(n-1)),left=Math.max(0,per-doneT.length);
-  const topics=fresh.slice(0,left),pw=!fresh.length&&!isToday('pw');
-  return Object.assign(base,{rep:base.rep||(!topics.length&&T.some(started)&&!isToday('mix')),msg:'Nog '+n+' dagen. '+(topics.length?'Vandaag: nieuwe stof leren en oefenen.':fresh.length?'Je nieuwe stof voor vandaag is af! Herhalen kan altijd.':'Alles is een keer geoefend. Nu herhalen en het oefen'+TOETS+'.'),topics,pw})}
-V.start=function(){const P=plan();
-  const step=(no,title,sub,btns)=>`<div class="lr-step"><span class="fno">${no}</span><div class="stack" style="gap:8px;flex:1"><div><b>${title}</b>${sub?`<p class="small mut">${sub}</p>`:''}</div><div class="btns">${btns}</div></div></div>`;
-  let k=0;const steps=[...P.topics.map(t=>step(++k,esc(tname(t)),'Eerst de kern lezen, dan jezelf overhoren.',`<button class="btn ghost" data-go="leer:${t.id}">Lees</button><button class="btn" data-go="oef:${t.id}">Oefen</button>`)),
-    P.rep?step(++k,'Herhalen','Vragen die je eerder fout had, door elkaar.',`<button class="btn" data-go="oef:mix">Herhaal</button>`):'',
-    P.pw?step(++k,'Oefen'+TOETS,PWN+' vragen over alles, met cijfer.',`<button class="btn" data-go="pw:go">Start</button>`):'',
-    P.doneT.length||S.tday.mix===today()||S.tday.pw===today()?`<p class="small lr-done">✓ Vandaag al gedaan: ${[...P.doneT.map(t=>esc(t.nav)),...(S.tday.mix===today()?['herhalen']:[]),...(S.tday.pw===today()?['oefen'+esc(TOETS)]:[])].join(', ')}</p>`:''].join('');
-  view.innerHTML=`<section class="hero"><h1>${esc(M.title)}</h1><p>${esc(D.instructie)}</p></section>
-  <section class="card stack"><div class="eyebrow">Vandaag</div><p><b>${esc(P.msg)}</b></p>${steps||(P.last?'<div class="btns"><button class="btn" data-go="leer">Naar de kern</button></div>':'')}</section>
-  <section class="card stack"><div class="eyebrow">Hoe goed zit het erin?</div><div class="lr-grid">${T.map(t=>`<button class="lr-tile" data-go="leer:${t.id}">${dot(t.id)}<b>${esc(t.nav)}</b><span>${esc(t.title)}</span></button>`).join('')}</div>
-   <p class="small mut"><i class="lr-dot green"></i> zit erin · <i class="lr-dot amber"></i> bijna · <i class="lr-dot red"></i> nog veel fout · <i class="lr-dot new"></i> nog niet geoefend</p></section>
-  <section class="card stack"><div class="btns" style="align-items:center"><label for="exam" class="small" style="flex:0 0 auto;font-weight:800">Datum ${esc(TOETS)}</label><input type="date" id="exam" class="lr-date" value="${S.exam!=null?new Date(S.exam*DAYMS).toISOString().slice(0,10):''}"></div>
-   ${D.extra?`<p class="small mut">${esc(D.extra)}</p>`:''}</section>`;
-  act();$('#exam').addEventListener('change',e=>{const v=e.target.value;S.exam=v?Math.floor(Date.parse(v)/DAYMS):null;S.examT=Date.now();save();V.start()})};
+/* datumregel in de kop: meta.examDate, of meta.dateNote als de datum (nog) niet bekend is */
+const DAG=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],MND=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+function dateLine(){if(!M.examDate)return M.dateNote?`<p class="lr-when">📅 ${esc(M.dateNote)}</p>`:'';
+  const d=new Date(M.examDate+'T00:00'),n=Math.floor(Date.parse(M.examDate)/DAYMS)-today();
+  return `<p class="lr-when${n>=0&&n<=2?' soon':''}">📅 ${esc(TOETS[0].toUpperCase()+TOETS.slice(1))}: <b>${DAG[d.getDay()]} ${d.getDate()} ${MND[d.getMonth()]}</b> · ${n<0?'geweest':n===0?'vandaag':n===1?'morgen':'nog '+n+' dagen'}</p>`}
 
 /* ---- LEREN ---- */
 V.leer=function(id){const t=T.find(x=>x.id===id);
@@ -234,15 +212,25 @@ V.oef=function(id){
     /* begrippen en vragen door elkaar, zwakke en nieuwe eerst; papier-opdracht aan het eind */
     const qs=pickSession(b,4).concat(pickSession(r.filter(q=>q.k!=='paper'),t.n||10));const ordered=shuffle(qs).concat(r.filter(q=>q.k==='paper').slice(0,1));
     return session(tname(t),ordered,t.id)}
-  view.innerHTML=`<h2>Oefenen</h2><p class="small mut">Overhoor jezelf. Wat je fout hebt, komt aan het eind en bij Herhalen terug.</p>
-  <button class="gm lr-mix" data-go="oef:mix"><em>Door elkaar</em><b>Herhalen</b><span>Vragen uit alles wat je al geoefend hebt; je fouten eerst.</span></button>
-  <div class="lr-list">${T.map(t=>{const m=mastery(t.id);return `<button class="gm" data-go="oef:${t.id}"><em>${dot(t.id)} ${m.seen?m.ok+' van '+m.n+' goed':SLABEL.new}</em><b>${esc(tname(t))}</b></button>`}).join('')}</div>`;
+  /* overzicht = startscherm: per onderwerp oefenen of de kern lezen, plus herhalen en het oefenproefwerk */
+  const anySeen=T.some(t=>mastery(t.id).seen);
+  view.innerHTML=`<section class="hero"><h1>${esc(M.title)}</h1>${dateLine()}<p>${esc(D.instructie)}</p></section>
+  <div class="lr-quick">
+   <button class="gm lr-mix" data-go="oef:mix"${anySeen?'':' disabled'}><em>Door elkaar</em><b>Herhalen</b><span>${anySeen?'Je fouten eerst, uit alles wat je al geoefend hebt.':'Kan zodra je een onderwerp hebt geoefend.'}</span></button>
+   <button class="gm lr-mix" data-go="pw:go"><em>${PWN} vragen · cijfer</em><b>Oefen${esc(TOETS)}</b><span>Alles door elkaar, zoals op ${LW} echte ${esc(TOETS)}.</span></button>
+  </div>
+  <h2 class="lr-h">Per onderwerp</h2>
+  <div class="lr-list lr-topics">${T.map(t=>{const m=mastery(t.id);return `<div class="card lr-topic"><div><div class="lr-th">${dot(t.id)}<b>${esc(tname(t))}</b></div>
+    <p class="small mut">${m.seen?m.ok+' van '+m.n+' vragen goed · '+SLABEL[status(t.id)]:SLABEL.new+' · '+m.n+' vragen'}</p></div>
+    <div class="btns"><button class="btn" data-go="oef:${t.id}">Oefen</button><button class="btn ghost" data-go="leer:${t.id}">Lees de kern</button></div></div>`}).join('')}</div>
+  <p class="small mut"><i class="lr-dot green"></i> zit erin · <i class="lr-dot amber"></i> bijna · <i class="lr-dot red"></i> nog veel fout · <i class="lr-dot new"></i> nog niet geoefend</p>
+  ${D.extra?`<p class="small mut">${esc(D.extra)}</p>`:''}`;
   act()};
 function session(title,qs,tid){run(qs.slice(),{title,retry:true,onEnd:(p,res)=>{S.tday[tid]=today();S.best['o:'+tid]=Math.max(S.best['o:'+tid]||0,p);save();
   const wrong=res.filter(r=>r[1]<.99);
   view.innerHTML=`<div class="card stack" style="text-align:center"><div class="eyebrow">${esc(title)}</div><div class="score">${Math.round(p*100)}%</div><p class="small mut">${p>=.85?'Sterk! Herhaal dit over een paar dagen nog eens.':p>=.5?'Bijna. Lees de kern nog eens en oefen morgen opnieuw.':'Lees eerst de kern nog eens rustig, en oefen dan opnieuw.'}</p></div>
   ${wrong.length?`<div class="card stack"><h3>Dit had je fout</h3><ul class="tipl">${wrong.map(r=>`<li>${esc(r[0].q)}</li>`).join('')}</ul></div>`:''}
-  <div class="btns"><button class="btn" data-go="start">Terug naar vandaag</button>${tid!=='mix'?`<button class="btn ghost" data-go="leer:${tid}">Kern lezen</button>`:''}<button class="btn ghost" data-go="oef">Ander onderwerp</button></div>`;act()}})}
+  <div class="btns"><button class="btn" data-go="oef:${tid}">Nog een ronde</button>${tid!=='mix'?`<button class="btn ghost" data-go="leer:${tid}">Kern lezen</button>`:''}<button class="btn ghost" data-go="oef">Naar het overzicht</button></div>`;act()}})}
 
 /* ---- PROEFWERK: per onderwerp één begrip en twee vragen van verschillende soort, aangevuld tot 30, door elkaar ---- */
 /* meta.pwN: aantal vragen (standaard 30); meta.pwKinds: alleen deze vraagsoorten in het oefenproefwerk */
@@ -257,9 +245,9 @@ V.pw=function(arg){
     <div class="card stack"><h3>Per onderwerp</h3>${per.map(x=>`<div class="lr-row"><span>${esc(tname(x.t))}</span><b>${Math.round(x.p*100)}%</b>${x.p<1?`<button class="btn ghost lr-sm" data-go="leer:${x.t.id}">Kern</button>`:''}</div>`).join('')}</div>
     <div class="btns"><button class="btn" data-go="oef:mix">Herhaal je fouten</button><button class="btn ghost" data-go="pw:go">Nieuw oefen${esc(TOETS)}</button></div>`;act()}});
   view.innerHTML=`<h2>Oefen${esc(TOETS)}</h2><div class="card stack"><p>${PWN} vragen over alle onderwerpen door elkaar, zoals op ${LW} echte ${esc(TOETS)}. Neem er de tijd voor (±${PWN} minuten). Schrijf open antwoorden echt op en kijk ze daarna eerlijk na.</p>
-  <p class="small mut">${S.best.pw!=null?'Je beste cijfer tot nu toe: <b>'+grade(S.best.pw)+'</b>. ':''}Tip: maak dit pas als je alle onderwerpen een keer geoefend hebt, en nog een keer op de dag vóór ${esc(HT)}.</p>
+  <p class="small mut">${S.best.pw!=null?'Je beste cijfer tot nu toe: <b>'+grade(S.best.pw)+'</b>. ':''}Tip: maak dit als je alle onderwerpen een keer geoefend hebt, en nog een keer vlak vóór ${esc(HT)}. Je fouten oefen je daarna bij Herhalen.</p>
   <button class="btn" data-go="pw:go">Start</button></div>`;act()};
 
-window.__studieReload=ids=>{if(!ids.includes(M.id))return;S=Object.assign(DEF(),store.get());header();if(CUR==='start')go('start')};
-header();const [h,a]=(location.hash||'').slice(1).split(':');go(V[h]?h:'start',h==='pw'?undefined:a);
+window.__studieReload=ids=>{if(!ids.includes(M.id))return;S=Object.assign(DEF(),store.get());header();if($('.lr-topics'))go('oef')};
+header();const [h,a]=(location.hash||'').slice(1).split(':');go(V[h]?h:'oef',h==='pw'?undefined:a);
 })();

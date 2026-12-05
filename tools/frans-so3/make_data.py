@@ -217,7 +217,7 @@ topics.append({"id": "spel", "nav": "Let op: spelling", "title": "Kleine spellin
 ORDER = ["a", "b", "e", "lidw", "gram", "spel", "tabel"]
 topics.sort(key=lambda t: ORDER.index(t["id"]))
 data = {
-    "meta": {"id": "frans-so3", "type": "leer", "brand": "Frans", "sub": "SO · Chapitre 2", "title": "Frans SO chapitre 2", "toets": "SO", "lidw": "de", "examDate": "2026-12-02"},
+    "meta": {"id": "frans-so3", "type": "leer", "brand": "Frans", "sub": "SO · Chapitre 2", "title": "Frans SO chapitre 2", "toets": "SO", "lidw": "de", "dateNote": "Uitgesteld: nieuwe datum nog niet bekend"},
     "instructie": "Vocabulaire A, B en E (Frans → Nederlands en Nederlands → Frans) en Grammaire D: het regelmatige werkwoord op -er.",
     "instructieVerbatim": "LEREN!!!\n\n* VOCABULAIRE: A, B en E.\n\n* GRAMMAIRE: D.",
     "C": "Dit antwoord is zelf afgeleid uit de regel; het boek geeft hier geen antwoord. Check het met je docent.",

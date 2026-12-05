@@ -1,4 +1,4 @@
-"""Klikt een leer.js-module helemaal door (Playwright, 400x860, file://): Vandaag, alle Leren-pagina's en bronnen,
+"""Klikt een leer.js-module helemaal door (Playwright, 400x860, file://): overzicht (Oefenen), alle Leren-pagina's en bronnen,
 elk onderwerp foutloos oefenen, één sessie met een fout, Herhalen en een volledig oefenproefwerk.
 Gebruik: python test_module.py <repo-map> <modulemap, bv. frans/proefwerk-1> <screenshot-map>"""
 import json, sys
@@ -83,8 +83,9 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     overflow = lambda: pg.evaluate('document.documentElement.scrollWidth>innerWidth+1')
     pg.goto(URL); pg.wait_for_timeout(300)
-    assert pg.input_value('#exam') == D['meta']['examDate'], 'datum niet ingevuld'
-    assert not overflow(); pg.screenshot(path=f'{OUT}/{tag}-1-vandaag.png', full_page=True)
+    assert pg.locator('.lr-topic').count() == len(D['topics']) and not pg.locator('#exam').count(), 'overzicht klopt niet'
+    assert pg.locator('.lr-when').count() == bool(D['meta'].get('examDate') or D['meta'].get('dateNote')), 'datumregel'
+    assert not overflow(); pg.screenshot(path=f'{OUT}/{tag}-1-overzicht.png', full_page=True)
     for t in D['topics']:
         pg.goto(URL + '#leer:' + t['id']); pg.reload(); pg.wait_for_load_state('load'); pg.wait_for_timeout(150)
         bad = pg.evaluate('[...document.images].filter(i=>!i.complete||!i.naturalWidth).map(i=>i.src)')
@@ -108,7 +109,7 @@ with sync_playwright() as p:
     pg.goto(URL); pg.evaluate("location.hash='pw'"); pg.reload(); pg.click('[data-go="pw:go"]'); pg.wait_for_selector('#pb')
     n, sc = play(pg); print('oefentoets', n, 'vragen, cijfer', sc); assert n == D['meta'].get('pwN', 30) and sc == '10,0'
     pg.screenshot(path=f'{OUT}/{tag}-4-toets.png', full_page=True)
-    pg.goto(URL); pg.wait_for_timeout(200); pg.screenshot(path=f'{OUT}/{tag}-5-vandaag-na.png', full_page=True)
+    pg.goto(URL); pg.wait_for_timeout(200); pg.screenshot(path=f'{OUT}/{tag}-5-overzicht-na.png', full_page=True)
     b.close()
 print('pageerrors:', errors); assert not errors
 print('ALLES OK', MOD)
