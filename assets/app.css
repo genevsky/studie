@@ -350,3 +350,4 @@ pre.instr{white-space:pre-wrap;font:inherit;background:var(--soft);border-radius
 .lr-h{margin-top:6px}.lr-topic{display:flex;flex-direction:column;gap:10px;padding:14px 16px}
 .lr-th{display:flex;gap:8px;align-items:center}.lr-th b{font-family:var(--font-d);font-size:1.1rem;line-height:1.2}.lr-topic p{margin-top:2px}.lr-topic .btns>*{flex:1 1 110px}
 @media (max-width:360px){.lr-quick{grid-template-columns:1fr}}
+.lr-pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.lr-ptile{display:flex;flex-direction:column;gap:6px;padding:12px}.lr-ptile .lr-th b{font-size:1rem}.lr-ptile .btns{gap:6px}.lr-ptile .btns>*{flex:1 1 0;min-width:0;padding:6px 4px}

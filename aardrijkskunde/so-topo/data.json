@@ -6937,6 +6937,7047 @@
 "xw": "Het is een gebied in Limburg."
 }
 ]
+},
+{
+"id": "p-gr",
+"nav": "Groningen",
+"title": "Groningen",
+"pages": "4 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 4 plekken van Groningen op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Groningen (prov.).",
+"**Plaatsen**: Groningen (stad), Delfzijl, Veendam.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-gr.jpg",
+"Groningen: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Groningen (prov.)",
+"Drenthe",
+"Fryslân (Friesland)",
+"Overijssel"
+],
+"a": "Groningen (prov.)"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Groningen (prov.)**?",
+"a": "Groningen (prov.)",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Groningen (stad)",
+"Veendam",
+"Delfzijl",
+"Assen"
+],
+"a": "Groningen (stad)"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Waar ligt de plaats **Groningen (stad)**?",
+"a": "Groningen (stad)",
+"cands": [
+"Groningen (stad)",
+"Delfzijl",
+"Veendam",
+"Assen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Delfzijl",
+"Groningen (stad)",
+"Veendam",
+"Assen"
+],
+"a": "Delfzijl"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Waar ligt de plaats **Delfzijl**?",
+"a": "Delfzijl",
+"cands": [
+"Groningen (stad)",
+"Delfzijl",
+"Veendam",
+"Assen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Veendam",
+"Groningen (stad)",
+"Assen",
+"Delfzijl"
+],
+"a": "Veendam"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Waar ligt de plaats **Veendam**?",
+"a": "Veendam",
+"cands": [
+"Groningen (stad)",
+"Delfzijl",
+"Veendam",
+"Assen"
+]
+},
+{
+"k": "maplab",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Delfzijl",
+"Groningen (stad)",
+"Veendam"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Groningen (prov.)",
+"alts": [
+"Groningen",
+"Groningen provincie",
+"provincie Groningen"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Groningen (stad)",
+"alts": [
+"Groningen",
+"Groningen stad",
+"stad Groningen"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Delfzijl",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1395,
+527,
+1725,
+881
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Veendam",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-fr",
+"nav": "Friesland",
+"title": "Friesland",
+"pages": "12 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 12 plekken van Friesland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Fryslân (Friesland).",
+"**Plaatsen**: Leeuwarden, Sneek, Drachten, Heerenveen.",
+"**Wateren**: Waddenzee, IJsselmeer.",
+"**Gebieden**: Vlieland, Terschelling, Ameland, Schiermonnikoog, Afsluitdijk.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-fr.jpg",
+"Friesland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Waddenzee** (ook Noord-Holland); **IJsselmeer** (ook Flevoland en Noord-Holland); **Afsluitdijk** (ook Noord-Holland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Fryslân (Friesland)",
+"Noord-Holland",
+"Drenthe",
+"Flevoland"
+],
+"a": "Fryslân (Friesland)"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Fryslân (Friesland)**?",
+"a": "Fryslân (Friesland)",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Leeuwarden",
+"Sneek",
+"Drachten",
+"Heerenveen"
+],
+"a": "Leeuwarden"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt de plaats **Leeuwarden**?",
+"a": "Leeuwarden",
+"cands": [
+"Enkhuizen",
+"Leeuwarden",
+"Sneek",
+"Drachten",
+"Heerenveen",
+"Assen",
+"Hoogeveen",
+"Meppel",
+"Emmeloord"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Sneek",
+"Heerenveen",
+"Leeuwarden",
+"Drachten"
+],
+"a": "Sneek"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt de plaats **Sneek**?",
+"a": "Sneek",
+"cands": [
+"Enkhuizen",
+"Leeuwarden",
+"Sneek",
+"Drachten",
+"Heerenveen",
+"Assen",
+"Hoogeveen",
+"Meppel",
+"Emmeloord"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Drachten",
+"Heerenveen",
+"Leeuwarden",
+"Sneek"
+],
+"a": "Drachten"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt de plaats **Drachten**?",
+"a": "Drachten",
+"cands": [
+"Enkhuizen",
+"Leeuwarden",
+"Sneek",
+"Drachten",
+"Heerenveen",
+"Assen",
+"Hoogeveen",
+"Meppel",
+"Emmeloord"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Heerenveen",
+"Sneek",
+"Drachten",
+"Leeuwarden"
+],
+"a": "Heerenveen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt de plaats **Heerenveen**?",
+"a": "Heerenveen",
+"cands": [
+"Enkhuizen",
+"Leeuwarden",
+"Sneek",
+"Drachten",
+"Heerenveen",
+"Assen",
+"Hoogeveen",
+"Meppel",
+"Emmeloord"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Vlieland",
+"Terschelling",
+"Texel",
+"Afsluitdijk"
+],
+"a": "Vlieland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt **Vlieland**?",
+"a": "Vlieland",
+"cands": [
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Terschelling",
+"Vlieland",
+"Ameland",
+"Afsluitdijk"
+],
+"a": "Terschelling"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt **Terschelling**?",
+"a": "Terschelling",
+"cands": [
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Ameland",
+"Terschelling",
+"Vlieland",
+"Schiermonnikoog"
+],
+"a": "Ameland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt **Ameland**?",
+"a": "Ameland",
+"cands": [
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Schiermonnikoog",
+"Ameland",
+"Terschelling",
+"Vlieland"
+],
+"a": "Schiermonnikoog"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt **Schiermonnikoog**?",
+"a": "Schiermonnikoog",
+"cands": [
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk water is dit?",
+"opts": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal"
+],
+"a": "Waddenzee"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Waddenzee**?",
+"a": "Waddenzee",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk water is dit?",
+"opts": [
+"IJsselmeer",
+"Markermeer",
+"Waddenzee",
+"Noordzeekanaal"
+],
+"a": "IJsselmeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **IJsselmeer**?",
+"a": "IJsselmeer",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Afsluitdijk",
+"Texel",
+"Vlieland",
+"Terschelling"
+],
+"a": "Afsluitdijk"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Waar ligt **Afsluitdijk**?",
+"a": "Afsluitdijk",
+"cands": [
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk"
+]
+},
+{
+"k": "maplab",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Leeuwarden",
+"Drachten",
+"Sneek",
+"Heerenveen"
+]
+},
+{
+"k": "maplab",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Schiermonnikoog",
+"Ameland",
+"Terschelling",
+"Vlieland",
+"Waddenzee",
+"Fryslân (Friesland)",
+"Afsluitdijk",
+"IJsselmeer"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Fryslân (Friesland)",
+"alts": [
+"Fryslân",
+"Friesland"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Leeuwarden",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Sneek",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Drachten",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Heerenveen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Vlieland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Terschelling",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Ameland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Schiermonnikoog",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waddenzee",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJsselmeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+748,
+144,
+1486,
+1136
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Afsluitdijk",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-dr",
+"nav": "Drenthe",
+"title": "Drenthe",
+"pages": "5 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 5 plekken van Drenthe op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Drenthe.",
+"**Plaatsen**: Assen, Emmen, Hoogeveen, Meppel.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-dr.jpg",
+"Drenthe: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Drenthe",
+"Groningen (prov.)",
+"Overijssel",
+"Fryslân (Friesland)"
+],
+"a": "Drenthe"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Drenthe**?",
+"a": "Drenthe",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Assen",
+"Veendam",
+"Groningen (stad)",
+"Hoogeveen"
+],
+"a": "Assen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Waar ligt de plaats **Assen**?",
+"a": "Assen",
+"cands": [
+"Drachten",
+"Veendam",
+"Assen",
+"Emmen",
+"Hoogeveen",
+"Meppel"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Emmen",
+"Hoogeveen",
+"Assen",
+"Veendam"
+],
+"a": "Emmen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Waar ligt de plaats **Emmen**?",
+"a": "Emmen",
+"cands": [
+"Drachten",
+"Veendam",
+"Assen",
+"Emmen",
+"Hoogeveen",
+"Meppel"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Hoogeveen",
+"Meppel",
+"Emmen",
+"Assen"
+],
+"a": "Hoogeveen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Waar ligt de plaats **Hoogeveen**?",
+"a": "Hoogeveen",
+"cands": [
+"Drachten",
+"Veendam",
+"Assen",
+"Emmen",
+"Hoogeveen",
+"Meppel"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Meppel",
+"Hoogeveen",
+"Zwolle",
+"Kampen"
+],
+"a": "Meppel"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Waar ligt de plaats **Meppel**?",
+"a": "Meppel",
+"cands": [
+"Drachten",
+"Veendam",
+"Assen",
+"Emmen",
+"Hoogeveen",
+"Meppel"
+]
+},
+{
+"k": "maplab",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Assen",
+"Emmen",
+"Hoogeveen",
+"Meppel"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Drenthe",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Assen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Emmen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hoogeveen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1232,
+776,
+1731,
+1187
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Meppel",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-ov",
+"nav": "Overijssel",
+"title": "Overijssel",
+"pages": "9 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 9 plekken van Overijssel op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Overijssel.",
+"**Plaatsen**: Kampen, Zwolle, Deventer, Almelo, Hengelo, Enschede.",
+"**Wateren**: IJssel.",
+"**Gebieden**: Twente.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-ov.jpg",
+"Overijssel: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **IJssel** (ook Gelderland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Overijssel",
+"Drenthe",
+"Flevoland",
+"Gelderland"
+],
+"a": "Overijssel"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Overijssel**?",
+"a": "Overijssel",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Kampen",
+"Zwolle",
+"Emmeloord",
+"Meppel"
+],
+"a": "Kampen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Kampen**?",
+"a": "Kampen",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Zwolle",
+"Kampen",
+"Meppel",
+"Deventer"
+],
+"a": "Zwolle"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Zwolle**?",
+"a": "Zwolle",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Zwolle"
+],
+"a": "Deventer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Deventer**?",
+"a": "Deventer",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Almelo",
+"Hengelo",
+"Enschede",
+"Deventer"
+],
+"a": "Almelo"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Almelo**?",
+"a": "Almelo",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Hengelo",
+"Enschede",
+"Almelo",
+"Zutphen"
+],
+"a": "Hengelo"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Hengelo**?",
+"a": "Hengelo",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Enschede",
+"Hengelo",
+"Almelo",
+"Zutphen"
+],
+"a": "Enschede"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Waar ligt de plaats **Enschede**?",
+"a": "Enschede",
+"cands": [
+"Kampen",
+"Zwolle",
+"Deventer",
+"Zutphen",
+"Almelo",
+"Hengelo",
+"Enschede",
+"Apeldoorn"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Twente",
+"Veluwe",
+"Schiphol",
+"Afsluitdijk"
+],
+"a": "Twente"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Twente**?",
+"a": "Twente",
+"cands": [
+"Texel",
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch",
+"Veluwe",
+"Twente",
+"Zeeuws-Vlaanderen",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welk water is dit?",
+"opts": [
+"IJssel",
+"Neder-Rijn",
+"Markermeer",
+"IJsselmeer"
+],
+"a": "IJssel"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **IJssel**?",
+"a": "IJssel",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "maplab",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Kampen",
+"Zwolle",
+"Almelo",
+"Hengelo",
+"Deventer",
+"Enschede"
+]
+},
+{
+"k": "maplab",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Overijssel",
+"IJssel",
+"Twente"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Overijssel",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Kampen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zwolle",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Deventer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Almelo",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hengelo",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Enschede",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Twente",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+1111,
+1109,
+1741,
+1534
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJssel",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-fl",
+"nav": "Flevoland",
+"title": "Flevoland",
+"pages": "6 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 6 plekken van Flevoland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Flevoland.",
+"**Plaatsen**: Emmeloord, Lelystad, Almere.",
+"**Wateren**: IJsselmeer, Markermeer.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-fl.jpg",
+"Flevoland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **IJsselmeer** (ook Friesland en Noord-Holland); **Markermeer** (ook Noord-Holland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Flevoland",
+"Noord-Holland",
+"Overijssel",
+"Utrecht (prov.)"
+],
+"a": "Flevoland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Flevoland**?",
+"a": "Flevoland",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Emmeloord",
+"Kampen",
+"Lelystad",
+"Meppel"
+],
+"a": "Emmeloord"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Waar ligt de plaats **Emmeloord**?",
+"a": "Emmeloord",
+"cands": [
+"Enkhuizen",
+"Emmeloord",
+"Lelystad",
+"Almere",
+"Kampen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Lelystad",
+"Almere",
+"Enkhuizen",
+"Emmeloord"
+],
+"a": "Lelystad"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Waar ligt de plaats **Lelystad**?",
+"a": "Lelystad",
+"cands": [
+"Enkhuizen",
+"Emmeloord",
+"Lelystad",
+"Almere",
+"Kampen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Almere",
+"Hilversum",
+"Amsterdam",
+"Lelystad"
+],
+"a": "Almere"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Waar ligt de plaats **Almere**?",
+"a": "Almere",
+"cands": [
+"Enkhuizen",
+"Emmeloord",
+"Lelystad",
+"Almere",
+"Kampen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welk water is dit?",
+"opts": [
+"IJsselmeer",
+"Markermeer",
+"Waddenzee",
+"Noordzeekanaal"
+],
+"a": "IJsselmeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **IJsselmeer**?",
+"a": "IJsselmeer",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welk water is dit?",
+"opts": [
+"Markermeer",
+"IJsselmeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Markermeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Markermeer**?",
+"a": "Markermeer",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "maplab",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Emmeloord",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "maplab",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"IJsselmeer",
+"Markermeer",
+"Flevoland"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Flevoland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Emmeloord",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Lelystad",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Almere",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJsselmeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+805,
+946,
+1227,
+1426
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Markermeer",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-ge",
+"nav": "Gelderland",
+"title": "Gelderland",
+"pages": "11 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 11 plekken van Gelderland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Gelderland.",
+"**Plaatsen**: Apeldoorn, Zutphen, Arnhem, Wageningen, Doetinchem, Nijmegen.",
+"**Wateren**: IJssel, Neder-Rijn, Waal.",
+"**Gebieden**: Veluwe.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-ge.jpg",
+"Gelderland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **IJssel** (ook Overijssel); **Neder-Rijn** (ook Utrecht); **Waal** (ook Zuid-Holland en Noord-Brabant)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Gelderland",
+"Overijssel",
+"Flevoland",
+"Noord-Brabant"
+],
+"a": "Gelderland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Gelderland**?",
+"a": "Gelderland",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Apeldoorn",
+"Deventer",
+"Zutphen",
+"Arnhem"
+],
+"a": "Apeldoorn"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Apeldoorn**?",
+"a": "Apeldoorn",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Zutphen",
+"Deventer",
+"Apeldoorn",
+"Doetinchem"
+],
+"a": "Zutphen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Zutphen**?",
+"a": "Zutphen",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Arnhem",
+"Nijmegen",
+"Wageningen",
+"Doetinchem"
+],
+"a": "Arnhem"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Arnhem**?",
+"a": "Arnhem",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Wageningen",
+"Arnhem",
+"Nijmegen",
+"Oss"
+],
+"a": "Wageningen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Wageningen**?",
+"a": "Wageningen",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Doetinchem",
+"Zutphen",
+"Arnhem",
+"Nijmegen"
+],
+"a": "Doetinchem"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Doetinchem**?",
+"a": "Doetinchem",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Nijmegen",
+"Arnhem",
+"Wageningen",
+"Oss"
+],
+"a": "Nijmegen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt de plaats **Nijmegen**?",
+"a": "Nijmegen",
+"cands": [
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Almere",
+"Deventer",
+"Zutphen",
+"Apeldoorn",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen",
+"Oss"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Veluwe",
+"Twente",
+"Schiphol",
+"Haarlemmermeer"
+],
+"a": "Veluwe"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Veluwe**?",
+"a": "Veluwe",
+"cands": [
+"Texel",
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch",
+"Veluwe",
+"Twente",
+"Zeeuws-Vlaanderen",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit?",
+"opts": [
+"IJssel",
+"Neder-Rijn",
+"Markermeer",
+"IJsselmeer"
+],
+"a": "IJssel"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt **IJssel**?",
+"a": "IJssel",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit?",
+"opts": [
+"Neder-Rijn",
+"Lek",
+"Waal",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Neder-Rijn"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt **Neder-Rijn**?",
+"a": "Neder-Rijn",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit?",
+"opts": [
+"Waal",
+"Lek",
+"Neder-Rijn",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Waal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Waar ligt **Waal**?",
+"a": "Waal",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal"
+]
+},
+{
+"k": "maplab",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Apeldoorn",
+"Zutphen",
+"Arnhem",
+"Wageningen",
+"Doetinchem",
+"Nijmegen"
+]
+},
+{
+"k": "maplab",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"IJssel",
+"Veluwe",
+"Gelderland",
+"Neder-Rijn",
+"Waal"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Gelderland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Apeldoorn",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zutphen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Arnhem",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Wageningen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Doetinchem",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Nijmegen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Veluwe",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJssel",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Neder-Rijn",
+"alts": [
+"Nederrijn",
+"Neder Rijn"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+728,
+1264,
+1488,
+1832
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waal",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-nh",
+"nav": "Noord-Holland",
+"title": "Noord-Holland",
+"pages": "20 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 20 plekken van Noord-Holland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Noord-Holland.",
+"**Plaatsen**: Den Helder, Alkmaar, Enkhuizen, Purmerend, Zaandam, Haarlem, Amsterdam, Amstelveen, Hilversum.",
+"**Wateren**: Noordzeekanaal, Waddenzee, IJsselmeer, Markermeer, Amsterdam-Rijnkanaal.",
+"**Gebieden**: Texel, Schiphol, Haarlemmermeer, Afsluitdijk, Randstad.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-nh.jpg",
+"Noord-Holland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Waddenzee** (ook Friesland); **IJsselmeer** (ook Friesland en Flevoland); **Markermeer** (ook Flevoland); **Afsluitdijk** (ook Friesland); **Amsterdam-Rijnkanaal** (ook Utrecht); **Randstad** (ook Zuid-Holland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Noord-Holland",
+"Flevoland",
+"Utrecht (prov.)",
+"Fryslân (Friesland)"
+],
+"a": "Noord-Holland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Noord-Holland**?",
+"a": "Noord-Holland",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend"
+],
+"a": "Den Helder"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Den Helder**?",
+"a": "Den Helder",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Alkmaar",
+"Purmerend",
+"Zaandam",
+"Haarlem"
+],
+"a": "Alkmaar"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Alkmaar**?",
+"a": "Alkmaar",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Enkhuizen",
+"Lelystad",
+"Emmeloord",
+"Purmerend"
+],
+"a": "Enkhuizen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Enkhuizen**?",
+"a": "Enkhuizen",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Purmerend",
+"Zaandam",
+"Amsterdam",
+"Alkmaar"
+],
+"a": "Purmerend"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Purmerend**?",
+"a": "Purmerend",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Zaandam",
+"Amsterdam",
+"Purmerend",
+"Haarlem"
+],
+"a": "Zaandam"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Zaandam**?",
+"a": "Zaandam",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Haarlem",
+"Zaandam",
+"Amstelveen",
+"Amsterdam"
+],
+"a": "Haarlem"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Haarlem**?",
+"a": "Haarlem",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Amsterdam",
+"Amstelveen",
+"Zaandam",
+"Purmerend"
+],
+"a": "Amsterdam"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Amsterdam**?",
+"a": "Amsterdam",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Amstelveen",
+"Amsterdam",
+"Zaandam",
+"Haarlem"
+],
+"a": "Amstelveen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Amstelveen**?",
+"a": "Amstelveen",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Hilversum",
+"Almere",
+"Utrecht (stad)",
+"Amersfoort"
+],
+"a": "Hilversum"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt de plaats **Hilversum**?",
+"a": "Hilversum",
+"cands": [
+"Den Helder",
+"Alkmaar",
+"Enkhuizen",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Sneek",
+"Lelystad",
+"Almere"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Texel",
+"Afsluitdijk",
+"Vlieland",
+"Terschelling"
+],
+"a": "Texel"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Texel**?",
+"a": "Texel",
+"cands": [
+"Texel",
+"Vlieland",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Biesbosch"
+],
+"a": "Schiphol"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Schiphol**?",
+"a": "Schiphol",
+"cands": [
+"Texel",
+"Vlieland",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Haarlemmermeer",
+"Schiphol",
+"Randstad",
+"Rijnmond"
+],
+"a": "Haarlemmermeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Haarlemmermeer**?",
+"a": "Haarlemmermeer",
+"cands": [
+"Texel",
+"Vlieland",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit?",
+"opts": [
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Markermeer",
+"Lek"
+],
+"a": "Noordzeekanaal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Noordzeekanaal**?",
+"a": "Noordzeekanaal",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit?",
+"opts": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal"
+],
+"a": "Waddenzee"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Waddenzee**?",
+"a": "Waddenzee",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit?",
+"opts": [
+"IJsselmeer",
+"Markermeer",
+"Waddenzee",
+"Noordzeekanaal"
+],
+"a": "IJsselmeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **IJsselmeer**?",
+"a": "IJsselmeer",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit?",
+"opts": [
+"Markermeer",
+"IJsselmeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Markermeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Markermeer**?",
+"a": "Markermeer",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Afsluitdijk",
+"Texel",
+"Vlieland",
+"Terschelling"
+],
+"a": "Afsluitdijk"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Afsluitdijk**?",
+"a": "Afsluitdijk",
+"cands": [
+"Texel",
+"Vlieland",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit?",
+"opts": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Noordzeekanaal",
+"Markermeer"
+],
+"a": "Amsterdam-Rijnkanaal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Amsterdam-Rijnkanaal**?",
+"a": "Amsterdam-Rijnkanaal",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Randstad",
+"Haarlemmermeer",
+"Schiphol",
+"Rijnmond"
+],
+"a": "Randstad"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Waar ligt **Randstad**?",
+"a": "Randstad",
+"cands": [
+"Texel",
+"Vlieland",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad"
+]
+},
+{
+"k": "maplab",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Den Helder",
+"Enkhuizen",
+"Alkmaar",
+"Purmerend",
+"Zaandam",
+"Haarlem",
+"Amsterdam",
+"Amstelveen",
+"Hilversum"
+]
+},
+{
+"k": "maplab",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Waddenzee",
+"Texel",
+"Afsluitdijk",
+"IJsselmeer",
+"Noord-Holland",
+"Markermeer",
+"Noordzeekanaal",
+"Schiphol",
+"Haarlemmermeer",
+"Amsterdam-Rijnkanaal",
+"Randstad"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Noord-Holland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Den Helder",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Alkmaar",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Enkhuizen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Purmerend",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zaandam",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Haarlem",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amsterdam",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amstelveen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Hilversum",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Texel",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Schiphol",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Haarlemmermeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Noordzeekanaal",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waddenzee",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "IJsselmeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Markermeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Afsluitdijk",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Amsterdam-Rijnkanaal",
+"alts": [
+"Amsterdam Rijnkanaal",
+"Amsterdam-Rijn-kanaal"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+426,
+581,
+1100,
+1593
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Randstad",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-ut",
+"nav": "Utrecht",
+"title": "Utrecht",
+"pages": "6 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 6 plekken van Utrecht op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Utrecht (prov.).",
+"**Plaatsen**: Utrecht (stad), Amersfoort.",
+"**Wateren**: Amsterdam-Rijnkanaal, Lek, Neder-Rijn.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-ut.jpg",
+"Utrecht: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Amsterdam-Rijnkanaal** (ook Noord-Holland); **Lek** (ook Zuid-Holland); **Neder-Rijn** (ook Gelderland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Flevoland",
+"Noord-Brabant"
+],
+"a": "Utrecht (prov.)"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Utrecht (prov.)**?",
+"a": "Utrecht (prov.)",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Utrecht (stad)",
+"Hilversum",
+"Amersfoort",
+"Gouda"
+],
+"a": "Utrecht (stad)"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Waar ligt de plaats **Utrecht (stad)**?",
+"a": "Utrecht (stad)",
+"cands": [
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Wageningen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Amersfoort",
+"Hilversum",
+"Utrecht (stad)",
+"Almere"
+],
+"a": "Amersfoort"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Waar ligt de plaats **Amersfoort**?",
+"a": "Amersfoort",
+"cands": [
+"Amstelveen",
+"Hilversum",
+"Amersfoort",
+"Utrecht (stad)",
+"Wageningen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit?",
+"opts": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Noordzeekanaal",
+"Markermeer"
+],
+"a": "Amsterdam-Rijnkanaal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Waar ligt **Amsterdam-Rijnkanaal**?",
+"a": "Amsterdam-Rijnkanaal",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"Waal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit?",
+"opts": [
+"Lek",
+"Waal",
+"Amsterdam-Rijnkanaal",
+"Neder-Rijn"
+],
+"a": "Lek"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Waar ligt **Lek**?",
+"a": "Lek",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"Waal"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit?",
+"opts": [
+"Neder-Rijn",
+"Lek",
+"Waal",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Neder-Rijn"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Waar ligt **Neder-Rijn**?",
+"a": "Neder-Rijn",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"Waal"
+]
+},
+{
+"k": "maplab",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Amsterdam-Rijnkanaal",
+"Utrecht (prov.)",
+"Lek",
+"Neder-Rijn"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Utrecht (prov.)",
+"alts": [
+"Utrecht",
+"Utrecht provincie",
+"provincie Utrecht"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Utrecht (stad)",
+"alts": [
+"Utrecht",
+"Utrecht stad",
+"stad Utrecht"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Amersfoort",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Amsterdam-Rijnkanaal",
+"alts": [
+"Amsterdam Rijnkanaal",
+"Amsterdam-Rijn-kanaal"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Lek",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+695,
+1368,
+1138,
+1739
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Neder-Rijn",
+"alts": [
+"Nederrijn",
+"Neder Rijn"
+]
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-zh",
+"nav": "Zuid-Holland",
+"title": "Zuid-Holland",
+"pages": "15 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 15 plekken van Zuid-Holland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Zuid-Holland.",
+"**Plaatsen**: Leiden, Den Haag, Zoetermeer, Delft, Alphen a.d. Rijn, Gouda, Rotterdam, Dordrecht.",
+"**Wateren**: Nieuwe Waterweg, Lek, Waal.",
+"**Gebieden**: Rijnmond, Randstad, Biesbosch.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-zh.jpg",
+"Zuid-Holland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Randstad** (ook Noord-Holland); **Lek** (ook Utrecht); **Waal** (ook Gelderland en Noord-Brabant); **Biesbosch** (ook Noord-Brabant)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Zuid-Holland",
+"Utrecht (prov.)",
+"Noord-Brabant",
+"Zeeland"
+],
+"a": "Zuid-Holland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Zuid-Holland**?",
+"a": "Zuid-Holland",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Leiden",
+"Zoetermeer",
+"Alphen a.d. Rijn",
+"Den Haag"
+],
+"a": "Leiden"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Leiden**?",
+"a": "Leiden",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Den Haag",
+"Delft",
+"Zoetermeer",
+"Leiden"
+],
+"a": "Den Haag"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Den Haag**?",
+"a": "Den Haag",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Zoetermeer",
+"Leiden",
+"Delft",
+"Den Haag"
+],
+"a": "Zoetermeer"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Zoetermeer**?",
+"a": "Zoetermeer",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Delft",
+"Den Haag",
+"Zoetermeer",
+"Rotterdam"
+],
+"a": "Delft"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Delft**?",
+"a": "Delft",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Alphen a.d. Rijn",
+"Leiden",
+"Gouda",
+"Zoetermeer"
+],
+"a": "Alphen a.d. Rijn"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Alphen a.d. Rijn**?",
+"a": "Alphen a.d. Rijn",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Gouda",
+"Alphen a.d. Rijn",
+"Zoetermeer",
+"Rotterdam"
+],
+"a": "Gouda"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Gouda**?",
+"a": "Gouda",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Rotterdam",
+"Delft",
+"Dordrecht",
+"Zoetermeer"
+],
+"a": "Rotterdam"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Rotterdam**?",
+"a": "Rotterdam",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Dordrecht",
+"Rotterdam",
+"Gouda",
+"Breda"
+],
+"a": "Dordrecht"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt de plaats **Dordrecht**?",
+"a": "Dordrecht",
+"cands": [
+"Hilversum",
+"Utrecht (stad)",
+"Alphen a.d. Rijn",
+"Gouda",
+"Leiden",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Rijnmond",
+"Biesbosch",
+"Randstad",
+"Haarlemmermeer"
+],
+"a": "Rijnmond"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Rijnmond**?",
+"a": "Rijnmond",
+"cands": [
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit?",
+"opts": [
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Lek",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Nieuwe Waterweg"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Nieuwe Waterweg**?",
+"a": "Nieuwe Waterweg",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Waal",
+"Nieuwe Waterweg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Randstad",
+"Haarlemmermeer",
+"Schiphol",
+"Rijnmond"
+],
+"a": "Randstad"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Randstad**?",
+"a": "Randstad",
+"cands": [
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit?",
+"opts": [
+"Lek",
+"Waal",
+"Amsterdam-Rijnkanaal",
+"Neder-Rijn"
+],
+"a": "Lek"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Lek**?",
+"a": "Lek",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Waal",
+"Nieuwe Waterweg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit?",
+"opts": [
+"Waal",
+"Lek",
+"Neder-Rijn",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Waal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Waal**?",
+"a": "Waal",
+"cands": [
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Waal",
+"Nieuwe Waterweg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Biesbosch",
+"Rijnmond",
+"Randstad",
+"Haarlemmermeer"
+],
+"a": "Biesbosch"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Waar ligt **Biesbosch**?",
+"a": "Biesbosch",
+"cands": [
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch"
+]
+},
+{
+"k": "maplab",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Leiden",
+"Alphen a.d. Rijn",
+"Den Haag",
+"Zoetermeer",
+"Delft",
+"Gouda",
+"Rotterdam",
+"Dordrecht"
+]
+},
+{
+"k": "maplab",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Randstad",
+"Nieuwe Waterweg",
+"Lek",
+"Zuid-Holland",
+"Waal",
+"Rijnmond",
+"Biesbosch"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Zuid-Holland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Leiden",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Den Haag",
+"alts": [
+"'s-Gravenhage",
+"s-Gravenhage"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Zoetermeer",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Delft",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Alphen a.d. Rijn",
+"alts": [
+"Alphen aan den Rijn",
+"Alphen aan de Rijn",
+"Alphen ad Rijn",
+"Alphen"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Gouda",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Rotterdam",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Dordrecht",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Rijnmond",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Nieuwe Waterweg",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Randstad",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Lek",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waal",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+311,
+1389,
+918,
+1886
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Biesbosch",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-ze",
+"nav": "Zeeland",
+"title": "Zeeland",
+"pages": "7 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 7 plekken van Zeeland op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Zeeland.",
+"**Plaatsen**: Middelburg, Vlissingen, Terneuzen.",
+"**Wateren**: Oosterschelde, Westerschelde.",
+"**Gebieden**: Zeeuws-Vlaanderen.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-ze.jpg",
+"Zeeland: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Oosterschelde** (ook Noord-Brabant)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Zeeland",
+"Zuid-Holland",
+"Utrecht (prov.)",
+"Noord-Brabant"
+],
+"a": "Zeeland"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Zeeland**?",
+"a": "Zeeland",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Middelburg",
+"Vlissingen",
+"Terneuzen",
+"Bergen op Zoom"
+],
+"a": "Middelburg"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Waar ligt de plaats **Middelburg**?",
+"a": "Middelburg",
+"cands": [
+"Middelburg",
+"Vlissingen",
+"Terneuzen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Vlissingen",
+"Middelburg",
+"Terneuzen",
+"Bergen op Zoom"
+],
+"a": "Vlissingen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Waar ligt de plaats **Vlissingen**?",
+"a": "Vlissingen",
+"cands": [
+"Middelburg",
+"Vlissingen",
+"Terneuzen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Terneuzen",
+"Vlissingen",
+"Middelburg",
+"Bergen op Zoom"
+],
+"a": "Terneuzen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Waar ligt de plaats **Terneuzen**?",
+"a": "Terneuzen",
+"cands": [
+"Middelburg",
+"Vlissingen",
+"Terneuzen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Zeeuws-Vlaanderen",
+"Rijnmond",
+"Biesbosch",
+"Randstad"
+],
+"a": "Zeeuws-Vlaanderen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Zeeuws-Vlaanderen**?",
+"a": "Zeeuws-Vlaanderen",
+"cands": [
+"Texel",
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch",
+"Veluwe",
+"Twente",
+"Zeeuws-Vlaanderen",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk water is dit?",
+"opts": [
+"Oosterschelde",
+"Westerschelde",
+"Nieuwe Waterweg",
+"Waal"
+],
+"a": "Oosterschelde"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Oosterschelde**?",
+"a": "Oosterschelde",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk water is dit?",
+"opts": [
+"Westerschelde",
+"Oosterschelde",
+"Nieuwe Waterweg",
+"Waal"
+],
+"a": "Westerschelde"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Westerschelde**?",
+"a": "Westerschelde",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "maplab",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Middelburg",
+"Vlissingen",
+"Terneuzen"
+]
+},
+{
+"k": "maplab",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Oosterschelde",
+"Zeeland",
+"Westerschelde",
+"Zeeuws-Vlaanderen"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Zeeland",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Middelburg",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Vlissingen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Terneuzen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Zeeuws-Vlaanderen",
+"alts": [
+"Zeeuws Vlaanderen"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Oosterschelde",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+31,
+1771,
+402,
+2227
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Westerschelde",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-nb",
+"nav": "Noord-Brabant",
+"title": "Noord-Brabant",
+"pages": "12 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 12 plekken van Noord-Brabant op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Noord-Brabant.",
+"**Plaatsen**: Bergen op Zoom, Roosendaal, Breda, Tilburg, 's-Hertogenbosch, Oss, Eindhoven, Helmond.",
+"**Wateren**: Waal, Oosterschelde.",
+"**Gebieden**: Biesbosch.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-nb.jpg",
+"Noord-Brabant: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [
+"Ook bij andere provincies, want ze liggen over de grens: **Biesbosch** (ook Zuid-Holland); **Waal** (ook Gelderland en Zuid-Holland); **Oosterschelde** (ook Zeeland)."
+],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Noord-Brabant",
+"Limburg",
+"Zuid-Holland",
+"Utrecht (prov.)"
+],
+"a": "Noord-Brabant"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Noord-Brabant**?",
+"a": "Noord-Brabant",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Terneuzen"
+],
+"a": "Bergen op Zoom"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Bergen op Zoom**?",
+"a": "Bergen op Zoom",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Roosendaal",
+"Bergen op Zoom",
+"Breda",
+"Dordrecht"
+],
+"a": "Roosendaal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Roosendaal**?",
+"a": "Roosendaal",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Breda",
+"Roosendaal",
+"Tilburg",
+"Dordrecht"
+],
+"a": "Breda"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Breda**?",
+"a": "Breda",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Tilburg",
+"'s-Hertogenbosch",
+"Breda",
+"Eindhoven"
+],
+"a": "Tilburg"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Tilburg**?",
+"a": "Tilburg",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"'s-Hertogenbosch",
+"Oss",
+"Tilburg",
+"Eindhoven"
+],
+"a": "'s-Hertogenbosch"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **'s-Hertogenbosch**?",
+"a": "'s-Hertogenbosch",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Oss",
+"'s-Hertogenbosch",
+"Wageningen",
+"Nijmegen"
+],
+"a": "Oss"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Oss**?",
+"a": "Oss",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Eindhoven",
+"Helmond",
+"Tilburg",
+"'s-Hertogenbosch"
+],
+"a": "Eindhoven"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Eindhoven**?",
+"a": "Eindhoven",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Helmond",
+"Eindhoven",
+"'s-Hertogenbosch",
+"Oss"
+],
+"a": "Helmond"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt de plaats **Helmond**?",
+"a": "Helmond",
+"cands": [
+"Rotterdam",
+"Dordrecht",
+"Nijmegen",
+"Terneuzen",
+"Bergen op Zoom",
+"Roosendaal",
+"Breda",
+"Tilburg",
+"'s-Hertogenbosch",
+"Oss",
+"Eindhoven",
+"Helmond"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Biesbosch",
+"Rijnmond",
+"Randstad",
+"Haarlemmermeer"
+],
+"a": "Biesbosch"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Biesbosch**?",
+"a": "Biesbosch",
+"cands": [
+"Texel",
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch",
+"Veluwe",
+"Twente",
+"Zeeuws-Vlaanderen",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk water is dit?",
+"opts": [
+"Waal",
+"Lek",
+"Neder-Rijn",
+"Amsterdam-Rijnkanaal"
+],
+"a": "Waal"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt **Waal**?",
+"a": "Waal",
+"cands": [
+"Neder-Rijn",
+"Waal",
+"Oosterschelde",
+"Westerschelde"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk water is dit?",
+"opts": [
+"Oosterschelde",
+"Westerschelde",
+"Nieuwe Waterweg",
+"Waal"
+],
+"a": "Oosterschelde"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Waar ligt **Oosterschelde**?",
+"a": "Oosterschelde",
+"cands": [
+"Neder-Rijn",
+"Waal",
+"Oosterschelde",
+"Westerschelde"
+]
+},
+{
+"k": "maplab",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Oss",
+"'s-Hertogenbosch",
+"Breda",
+"Tilburg",
+"Roosendaal",
+"Bergen op Zoom",
+"Helmond",
+"Eindhoven"
+]
+},
+{
+"k": "maplab",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Waal",
+"Biesbosch",
+"Oosterschelde",
+"Noord-Brabant"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Noord-Brabant",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Bergen op Zoom",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Roosendaal",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Breda",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Tilburg",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "'s-Hertogenbosch",
+"alts": [
+"Den Bosch",
+"'s Hertogenbosch",
+"s-Hertogenbosch",
+"Hertogenbosch"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Oss",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Eindhoven",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Helmond",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Biesbosch",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Waal",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+149,
+1642,
+1182,
+2129
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Oosterschelde",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
+},
+{
+"id": "p-li",
+"nav": "Limburg",
+"title": "Limburg",
+"pages": "7 plekken",
+"n": 10,
+"doelen": [
+"Je kunt alle 7 plekken van Limburg op de kaart aanwijzen en de goede naam erbij kiezen."
+],
+"kern": [
+"**Provincies**: Limburg.",
+"**Plaatsen**: Venlo, Roermond, Maastricht, Heerlen.",
+"**Wateren**: Maas.",
+"**Gebieden**: Vaalserberg.",
+"Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."
+],
+"fig": [
+[
+"fig/p-li.jpg",
+"Limburg: alle plekken met hun naam. Bedek de namen en zeg ze hardop."
+]
+],
+"let": [],
+"bron": [
+{
+"src": "kaart.jpg",
+"cap": "De kaart zonder namen"
+}
+],
+"bronTitle": "Lege kaart",
+"qs": [
+{
+"k": "map",
+"mode": "name",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit?",
+"opts": [
+"Limburg",
+"Noord-Brabant",
+"Gelderland",
+"Zuid-Holland"
+],
+"a": "Limburg"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt de provincie **Limburg**?",
+"a": "Limburg",
+"cands": [
+"Noord-Holland",
+"Fryslân (Friesland)",
+"Groningen (prov.)",
+"Drenthe",
+"Overijssel",
+"Flevoland",
+"Gelderland",
+"Utrecht (prov.)",
+"Zuid-Holland",
+"Noord-Brabant",
+"Zeeland",
+"Limburg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Venlo",
+"Roermond",
+"Helmond",
+"Eindhoven"
+],
+"a": "Venlo"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Waar ligt de plaats **Venlo**?",
+"a": "Venlo",
+"cands": [
+"Eindhoven",
+"Helmond",
+"Venlo",
+"Roermond",
+"Maastricht",
+"Heerlen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Roermond",
+"Venlo",
+"Heerlen",
+"Helmond"
+],
+"a": "Roermond"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Waar ligt de plaats **Roermond**?",
+"a": "Roermond",
+"cands": [
+"Eindhoven",
+"Helmond",
+"Venlo",
+"Roermond",
+"Maastricht",
+"Heerlen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Maastricht",
+"Heerlen",
+"Roermond",
+"Venlo"
+],
+"a": "Maastricht"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Waar ligt de plaats **Maastricht**?",
+"a": "Maastricht",
+"cands": [
+"Eindhoven",
+"Helmond",
+"Venlo",
+"Roermond",
+"Maastricht",
+"Heerlen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit?",
+"opts": [
+"Heerlen",
+"Maastricht",
+"Roermond",
+"Venlo"
+],
+"a": "Heerlen"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Waar ligt de plaats **Heerlen**?",
+"a": "Heerlen",
+"cands": [
+"Eindhoven",
+"Helmond",
+"Venlo",
+"Roermond",
+"Maastricht",
+"Heerlen"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk gebied is dit?",
+"opts": [
+"Vaalserberg",
+"Biesbosch",
+"Zeeuws-Vlaanderen",
+"Rijnmond"
+],
+"a": "Vaalserberg"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Vaalserberg**?",
+"a": "Vaalserberg",
+"cands": [
+"Texel",
+"Vlieland",
+"Terschelling",
+"Ameland",
+"Schiermonnikoog",
+"Afsluitdijk",
+"Schiphol",
+"Haarlemmermeer",
+"Randstad",
+"Rijnmond",
+"Biesbosch",
+"Veluwe",
+"Twente",
+"Zeeuws-Vlaanderen",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "name",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk water is dit?",
+"opts": [
+"Maas",
+"Waal",
+"Neder-Rijn",
+"Lek"
+],
+"a": "Maas"
+},
+{
+"k": "map",
+"mode": "tap",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Waar ligt **Maas**?",
+"a": "Maas",
+"cands": [
+"Waddenzee",
+"IJsselmeer",
+"Markermeer",
+"Noordzeekanaal",
+"Amsterdam-Rijnkanaal",
+"Lek",
+"Neder-Rijn",
+"IJssel",
+"Waal",
+"Nieuwe Waterweg",
+"Oosterschelde",
+"Westerschelde",
+"Maas"
+]
+},
+{
+"k": "maplab",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (plaatsen).",
+"ids": [
+"Venlo",
+"Roermond",
+"Heerlen",
+"Maastricht"
+]
+},
+{
+"k": "maplab",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Hele kaart: zet bij elk nummer de goede naam (provincies, wateren en gebieden).",
+"ids": [
+"Limburg",
+"Maas",
+"Vaalserberg"
+]
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+40,
+160,
+1840,
+2630
+],
+"q": "Welke provincie is dit? Typ de naam.",
+"a": "Limburg",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Venlo",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Roermond",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Maastricht",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welke plaats is dit? Typ de naam.",
+"a": "Heerlen",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk gebied is dit? Typ de naam.",
+"a": "Vaalserberg",
+"alts": []
+},
+{
+"k": "map",
+"mode": "type",
+"view": [
+992,
+2001,
+1426,
+2670
+],
+"q": "Welk water is dit? Typ de naam.",
+"a": "Maas",
+"alts": []
+}
+],
+"group": "Per provincie",
+"pw": false
 }
 ],
 "bronnen": {

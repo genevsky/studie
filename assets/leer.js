@@ -57,6 +57,7 @@ const V={};
 function go(t,arg){CUR=t;cleanup();cleanup=()=>{};const tab=t==='bron'?'leer':t;$$('.tab').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===tab?'page':'false'));V[t](arg);window.scrollTo(0,0);try{history.replaceState(null,'','#'+t+(arg?':'+arg:''))}catch(e){}}
 const on=(sel,fn,root=view)=>$$(sel,root).forEach(e=>e.addEventListener('click',()=>fn(e)));
 const act=()=>on('[data-go]',e=>{const [t,x]=e.dataset.go.split(':');go(t,x)});
+const GROUPS=[...new Set(T.map(t=>t.group).filter(Boolean))]; /* t.group: extra onderwerpen in een eigen blok (bv. 'Per provincie') */
 const tname=t=>t.nav===t.title?t.title:t.nav+' · '+t.title;
 const dot=id=>`<i class="lr-dot ${status(id)}" title="${SLABEL[status(id)]}"></i>`;
 
@@ -69,7 +70,7 @@ function dateLine(){if(!M.examDate)return M.dateNote?`<p class="lr-when">📅 ${
 /* ---- LEREN ---- */
 V.leer=function(id){const t=T.find(x=>x.id===id);
   if(!t){view.innerHTML=`<h2>Leren</h2><p class="small mut">Per onderwerp: wat je moet kunnen, de kern uit de samenvatting van je boek en de belangrijkste afbeeldingen.</p>
-    <div class="lr-list">${T.map(t=>`<button class="gm" data-go="leer:${t.id}"><em>${dot(t.id)} ${esc(t.pages)}</em><b>${esc(tname(t))}</b></button>`).join('')}</div>
+    ${[null,...GROUPS].map(g=>`${g?`<h2 class="lr-h">${esc(g)}</h2>`:''}<div class="lr-list${g?' lr-pgrid':''}">${T.filter(t=>(t.group||null)===g).map(t=>`<button class="gm" data-go="leer:${t.id}"><em>${dot(t.id)} ${esc(t.pages)}</em><b>${esc(tname(t))}</b></button>`).join('')}</div>`).join('')}
     <div class="btns"><button class="btn ghost" data-go="bron">${esc(D.bronLabel||"Boekpagina’s en instructie")}</button></div>`;return act()}
   const i=T.indexOf(t),nx=T[i+1];
   view.innerHTML=`<button class="back-link" data-go="leer">← Alle onderwerpen</button>
@@ -220,9 +221,11 @@ V.oef=function(id){
    <button class="gm lr-mix" data-go="pw:go"><em>${PWN} vragen · cijfer</em><b>Oefen${esc(TOETS)}</b><span>Alles door elkaar, zoals op ${LW} echte ${esc(TOETS)}.</span></button>
   </div>
   <h2 class="lr-h">Per onderwerp</h2>
-  <div class="lr-list lr-topics">${T.map(t=>{const m=mastery(t.id);return `<div class="card lr-topic"><div><div class="lr-th">${dot(t.id)}<b>${esc(tname(t))}</b></div>
+  <div class="lr-list lr-topics">${T.filter(t=>!t.group).map(t=>{const m=mastery(t.id);return `<div class="card lr-topic"><div><div class="lr-th">${dot(t.id)}<b>${esc(tname(t))}</b></div>
     <p class="small mut">${m.seen?m.ok+' van '+m.n+' vragen goed · '+SLABEL[status(t.id)]:SLABEL.new+' · '+m.n+' vragen'}</p></div>
     <div class="btns"><button class="btn" data-go="oef:${t.id}">Oefen</button><button class="btn ghost" data-go="leer:${t.id}">Lees de kern</button></div></div>`}).join('')}</div>
+  ${GROUPS.map(g=>`<h2 class="lr-h">${esc(g)}</h2><div class="lr-pgrid">${T.filter(t=>t.group===g).map(t=>{const m=mastery(t.id);return `<div class="card lr-ptile"><div class="lr-th">${dot(t.id)}<b>${esc(tname(t))}</b></div>
+    <p class="small mut">${m.seen?m.ok+'/'+m.n+' goed':m.n+' vragen'}</p><div class="btns"><button class="btn lr-sm" data-go="oef:${t.id}">Oefen</button><button class="btn ghost lr-sm" data-go="leer:${t.id}">Kaart</button></div></div>`}).join('')}</div>`).join('')}
   <p class="small mut"><i class="lr-dot green"></i> zit erin · <i class="lr-dot amber"></i> bijna · <i class="lr-dot red"></i> nog veel fout · <i class="lr-dot new"></i> nog niet geoefend</p>
   ${D.extra?`<p class="small mut">${esc(D.extra)}</p>`:''}`;
   act()};
@@ -235,12 +238,12 @@ function session(title,qs,tid){run(qs.slice(),{title,retry:true,onEnd:(p,res)=>{
 /* ---- PROEFWERK: per onderwerp één begrip en twee vragen van verschillende soort, aangevuld tot 30, door elkaar ---- */
 /* meta.pwN: aantal vragen (standaard 30); meta.pwKinds: alleen deze vraagsoorten in het oefenproefwerk */
 const PWN=D.meta.pwN||30,inPw=q=>!D.meta.pwKinds||D.meta.pwKinds.includes(q.mode?q.k+':'+q.mode:q.k);
-function exam(){const qs=[];T.forEach(t=>{const it=scored(t.id).filter(inPw),b=shuffle(it.filter(q=>q.beg)),r=shuffle(it.filter(q=>!q.beg));
+function exam(){const qs=[],TP=T.filter(t=>t.pw!==false);TP.forEach(t=>{const it=scored(t.id).filter(inPw),b=shuffle(it.filter(q=>q.beg)),r=shuffle(it.filter(q=>!q.beg));
     if(b[0])qs.push(b[0]);const kinds=new Set();r.forEach(q=>{if(kinds.size<2&&!kinds.has(q.k)){kinds.add(q.k);qs.push(q)}})});
-  const rest=shuffle(T.flatMap(t=>scored(t.id)).filter(q=>inPw(q)&&!qs.includes(q)));return shuffle(qs.concat(rest.slice(0,Math.max(0,PWN-qs.length)))).slice(0,PWN)}
+  const rest=shuffle(TP.flatMap(t=>scored(t.id)).filter(q=>inPw(q)&&!qs.includes(q)));return shuffle(qs.concat(rest.slice(0,Math.max(0,PWN-qs.length)))).slice(0,PWN)}
 V.pw=function(arg){
   if(arg==='go')return run(exam(),{title:'Oefen'+TOETS,retry:false,onEnd:(p,res)=>{S.best.pw=Math.max(S.best.pw||0,p);S.tday.pw=today();save();
-    const per=T.map(t=>{const r=res.filter(x=>x[0].tid===t.id);return{t,p:r.length?r.reduce((a,x)=>a+x[1],0)/r.length:1}}).sort((a,b)=>a.p-b.p);
+    const per=T.filter(t=>t.pw!==false).map(t=>{const r=res.filter(x=>x[0].tid===t.id);return{t,p:r.length?r.reduce((a,x)=>a+x[1],0)/r.length:1}}).sort((a,b)=>a.p-b.p);
     view.innerHTML=`<div class="card stack" style="text-align:center"><div class="eyebrow">Oefen${esc(TOETS)}</div><div class="score">${grade(p)}</div><p class="small mut">${String(Math.round(p*res.length*10)/10).replace('.',',')} van de ${res.length} punten. Cijfer ter indicatie.</p></div>
     <div class="card stack"><h3>Per onderwerp</h3>${per.map(x=>`<div class="lr-row"><span>${esc(tname(x.t))}</span><b>${Math.round(x.p*100)}%</b>${x.p<1?`<button class="btn ghost lr-sm" data-go="leer:${x.t.id}">Kern</button>`:''}</div>`).join('')}</div>
     <div class="btns"><button class="btn" data-go="oef:mix">Herhaal je fouten</button><button class="btn ghost" data-go="pw:go">Nieuw oefen${esc(TOETS)}</button></div>`;act()}});

@@ -67,7 +67,7 @@ TAPQ = {'p': 'Waar ligt de plaats **{}**?', 'v': 'Waar ligt de provincie **{}**?
 font = lambda s: ImageFont.truetype(FONT, s)
 kaart = Image.open(f"{MOD}/kaart.jpg").convert("RGB")
 T = []; VIEWS = {}
-for rid, nav, title, names, let in R:
+def build(rid, nav, title, names, let, extra={}):
     v = view_of(names); VIEWS[rid] = v
     qs = []
     for n in names:
@@ -106,7 +106,9 @@ for rid, nav, title, names, let in R:
               "doelen": [f"Je kunt alle {len(names)} plekken van {title} op de kaart aanwijzen en de goede naam erbij kiezen."],
               "kern": kern + ["Op de kaart: **punt** = plaats, **driehoek** = provincie, **rondje** = water, **vierkant** = gebied."],
               "fig": [[f"fig/{rid}.jpg", f"{title}: alle plekken met hun naam. Bedek de namen en zeg ze hardop."]],
-              "let": let, "bron": [{"src": "kaart.jpg", "cap": "De kaart zonder namen"}], "bronTitle": "Lege kaart", "qs": qs})
+              "let": let, "bron": [{"src": "kaart.jpg", "cap": "De kaart zonder namen"}], "bronTitle": "Lege kaart", "qs": qs, **extra})
+for rid, nav, title, names, let in R: build(rid, nav, title, names, let)
+
 
 # Typ de naam: elke plek omcirkeld op de kaart van zijn gebied, de naam zelf intypen (ook goed: gangbare andere schrijfwijzen)
 ALTS = {"Groningen (stad)": ["Groningen", "Groningen stad", "stad Groningen"], "Groningen (prov.)": ["Groningen", "Groningen provincie", "provincie Groningen"],
@@ -126,6 +128,18 @@ T.append({"id": "typ", "nav": "Typ de naam", "title": "Typ de naam", "pages": "a
           "let": ["Lukt het niet? Kijk dan eerst bij **Leren** naar de kaart van dat gebied, en oefen daarna opnieuw."],
           "bron": [{"src": "kaart.jpg", "cap": "De kaart zonder namen"}], "bronTitle": "Lege kaart", "qs": tq})
 
+# per provincie: dezelfde oefeningen, ingezoomd op één provincie (niet in het oefen-SO: die plekken zitten al in de gebieden)
+exec(open(os.path.join(HERE, 'provincies.py')).read())
+SHORT = {"Groningen (prov.)": "Groningen", "Fryslân (Friesland)": "Friesland", "Utrecht (prov.)": "Utrecht"}
+for pid, pv, own in PROV:
+    names = [pv] + own; nm = SHORT.get(pv, pv)
+    build("p-" + pid, nm, nm, names,
+          ["Ook bij andere provincies, want ze liggen over de grens: " + "; ".join(f"**{n}** (ook {' en '.join(SHORT.get(q[1], q[1]) for q in PROV if q[0] != pid and n in q[2])})" for n in own if sum(n in q[2] for q in PROV) > 1) + "."]
+          if any(sum(n in q[2] for q in PROV) > 1 for n in own) else [],
+          {"group": "Per provincie", "pw": False, "n": 10})
+    T[-1]["qs"] += [{"k": "map", "mode": "type", "view": COUNTRY if PT[n]['t'] == 'v' else VIEWS["p-" + pid], "q": TYPEQ[PT[n]['t']] + " Typ de naam.",
+                     "a": n, "alts": ALTS.get(n, [])} for n in names]
+assert {n for p in PROV for n in [p[1]] + p[2]} == set(PT)
 # bronnen: lijst en de originele foto (rechtgedraaid)
 for src, dst, rot in ((LIJST, "lijst", 0), (KAARTFOTO, "kaart-foto", 180)):
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB").rotate(rot); im.thumbnail((1600, 1600)); im.save(f"{MOD}/bronnen/{dst}.jpg", quality=78, optimize=True)

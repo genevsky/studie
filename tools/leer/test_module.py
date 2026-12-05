@@ -83,7 +83,7 @@ with sync_playwright() as p:
     pg.on('pageerror', lambda e: errors.append(str(e)))
     overflow = lambda: pg.evaluate('document.documentElement.scrollWidth>innerWidth+1')
     pg.goto(URL); pg.wait_for_timeout(300)
-    assert pg.locator('.lr-topic').count() == len(D['topics']) and not pg.locator('#exam').count(), 'overzicht klopt niet'
+    assert pg.locator('.lr-topic, .lr-ptile').count() == len(D['topics']) and not pg.locator('#exam').count(), 'overzicht klopt niet'
     assert pg.locator('.lr-when').count() == bool(D['meta'].get('examDate') or D['meta'].get('dateNote')), 'datumregel'
     assert not overflow(); pg.screenshot(path=f'{OUT}/{tag}-1-overzicht.png', full_page=True)
     for t in D['topics']:
